@@ -1,0 +1,2 @@
+const {chromium}=require('playwright')
+;(async()=>{let b=await chromium.launch({args:['--enable-unsafe-swiftshader']}),p=await b.newPage({viewport:{width:1360,height:820}});await p.goto('http://localhost:4173');await p.waitForTimeout(2700);await p.screenshot({path:'upgrade-qa/before/original.png'});console.log(await p.title(),await p.evaluate(()=>document.querySelector('script[type=module]').src));await b.close()})()

@@ -9,3 +9,26 @@ node_modules/
 .DS_Store
 Thumbs.db
 .vite/
+
+# Local exports, credentials and build diagnostics
+*.zip
+*.err
+*.p12
+*.jks
+*.kdbx
+.npmrc
+.netrc
+.git-credentials
+**/.ssh/
+**/.aws/
+**/credentials.json
+**/service-account*.json
+**/Arcana-memory-*.json
+**/Arcana-journal-*.json
+**/arcana-*.backup.json
+**/storageState.json
+**/playwright/.auth/
+**/user-data-dir/
+**/browser-profile/
+/upgrade-qa/before/matrix-interrupted.json
+/upgrade-qa/before/selector-collision.json

@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-12T06:35:31.324Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "serviceWorkers": "block"
+  },
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "Service Worker registration blocked by Playwright"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x528400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x528400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x528400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x528400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "/Âm thanh đang tắt/"
+    ],
+    [
+      "button",
+      "/Âm thanh đang bật/"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "topic detected without clarification"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Chia 2 chồng"
+    ],
+    [
+      "button",
+      "Chia 3 chồng"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "C1-cancel"
+    ],
+    [
+      "button",
+      "/Đang đọc bài/"
+    ],
+    [
+      "cancel",
+      [
+        "Cái Chết",
+        "Át Gậy",
+        "Tòa Tháp"
+      ],
+      [
+        "Cái Chết",
+        "Át Gậy",
+        "Tòa Tháp"
+      ],
+      "flip"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "retry",
+      "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau. Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Cái Chết (ngược)\nNỗi tiếc công sức đã bỏ ra dễ kéo dài một giai đoạn quá hạn. Nhìn lại điều bạn coi là một cam kết, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Át Gậy (ngược)\nGậy nảy mầm gợi “chưa sẵn sàng”. Ý tưởng có thể cần thời gian ủ trước khi thành hình. Hãy nhìn vào những lần họ tự tìm đến bạn mà không cần một cái cớ.\n\nKhả năng phía trước · Tòa Tháp (xuôi)\nMột giả định lung lay có thể làm lộ điểm yếu của cả kế hoạch. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nÁt Gậy là điểm tựa ở vị trí hiện tại. Mình đọc “chưa sẵn sàng” trong bối cảnh những lần đối phương tự bắt chuyện. Cái Chết (“níu giữ”), Tòa Tháp (“đổ vỡ”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.\n\nĐặt cạnh Tòa Tháp, chiều ngược của Át Gậy khiến mình muốn kiểm tra “chưa sẵn sàng” trước khi diễn giải xa hơn. Người thích trò chuyện khi được hỏi và người tự tìm dịp để gặp bạn đang thể hiện hai mức chủ động khác nhau.\n\nHai bạn từng nói rõ mình muốn mối quan hệ này đi đến đâu chưa?"
+    ],
+    [
+      "button",
+      "Trải bài"
+    ],
+    [
+      "nav",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 0,
+        "messages": 0,
+        "preferences": 1,
+        "sessionContexts": 0,
+        "sessions": 0
+      }
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Hôm nay"
+    ],
+    [
+      "fresh-private",
+      "Hãy tắt phiên riêng tư để giữ lá bài theo ngày."
+    ],
+    [
+      "button",
+      "Phiên riêng tư"
+    ],
+    [
+      "button",
+      "Đóng"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "C1-cancel",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nTụi em nhắn nhau đều mà anh ấy ít chủ động, có nên tiến thêm?\n\nĐang đọc bài · Hủy\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu"
+    }
+  ],
+  "audio": [
+    {
+      "contextId": "80323ebb-558c-45c2-b269-f7a87cc057ea",
+      "contextType": "realtime",
+      "contextState": "suspended",
+      "callbackBufferSize": 480,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 48000,
+      "renderQuantumSize": 128
+    },
+    "AudioDestination",
+    {
+      "contextId": "80323ebb-558c-45c2-b269-f7a87cc057ea",
+      "contextType": "realtime",
+      "contextState": "running",
+      "callbackBufferSize": 480,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 48000,
+      "renderQuantumSize": 128
+    },
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain"
+  ],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 54455.200058
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 16
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 500
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 518
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 863
+    },
+    {
+      "name": "Resources",
+      "value": 16
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 14
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 0
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 1
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 157
+    },
+    {
+      "name": "LayoutCount",
+      "value": 49
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 407
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.061414
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.179172
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.138231
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.372511
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000035
+    },
+    {
+      "name": "TaskDuration",
+      "value": 1.533942
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 0.782579
+    },
+    {
+      "name": "ThreadTime",
+      "value": 0.977334
+    },
+    {
+      "name": "ProcessTime",
+      "value": 2.625837
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 10871136
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 19808256
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 54447.255204
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 54447.184815
+    },
+    {
+      "name": "NavigationStart",
+      "value": 54447.099378
+    }
+  ],
+  "external": []
+}

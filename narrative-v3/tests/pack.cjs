@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict')
+require('./base.cjs')('pack',async({p,c,click,root,wait,snap,db,step})=>{
+await p.goto(root);await click('Cài đặt');await p.getByText(/Sẵn sàng sử dụng offline/).waitFor();await p.getByText('Chế độ nhẹ').click()
+const marker='Hôm nay hãy chọn một việc có thể hoàn thành trước bữa trưa.'
+const items=Array.from({length:10000},(_,i)=>({id:'qa-'+i,text:i?'Nội dung thử nghiệm số '+i:marker,topics:[i?'Gia đình':'Hằng ngày'],function:'ContextualMeaning'}))
+const summary=p.locator('.packs summary')
+await summary.click()
+const load=arr=>p.locator('.packs input').setInputFiles({name:'qa.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({version:'QA',fragments:arr}))})
+let now=Date.now();await load(items)
+await summary.filter({hasText:'10000 đoạn'}).waitFor({timeout:35000});step('importMs',Date.now()-now);await snap('K1-import')
+await load([items[0],items[0]]);await p.getByText(/Trùng ID/).waitFor();assert.match(await summary.innerText(),/10000 đoạn/);await snap('K2-reject')
+await click('Đóng');await c.setOffline(true);await p.reload();await click('Hôm nay');await click('Xào tay');await click('Cắt bài');await click('Trải ra bàn');await p.locator('.hit').last().press('Enter');await click('Lật lá tiếp theo');await click('Xem luận giải')
+let response=await p.locator('.answer').innerText();step('offline',response);assert(response.includes(marker));await snap('K3-offline')
+await p.locator('.chat textarea').fill('Ghi chú ngoại tuyến');await wait(400);await p.reload();await click('Hôm nay');assert.equal(await p.locator('.chat textarea').inputValue(),'Ghi chú ngoại tuyến');step('note recovered',true)
+await click('Cài đặt');await summary.click();await click('Gỡ gói bổ sung');await summary.filter({hasText:'Tích hợp sẵn'}).waitFor();step('removed',await db())
+},{reducedMotion:'reduce'})

@@ -1,5 +1,5 @@
 import { openDB } from "idb";
-import { schema, type Session } from "./engine";
+import { schema, sessionPlan, type Session } from "./engine";
 const stores = [
   "sessions",
   "sessionContexts",
@@ -16,22 +16,43 @@ export const db = openDB("arcana", 2, {
       if (!db.objectStoreNames.contains(s)) db.createObjectStore(s);
   },
 });
+let privateSession = false;
+export function setPrivateSession(value: boolean) {
+  privateSession = value;
+}
 export async function save(s: Session, del = false) {
+  if (privateSession) throw Error("Phiên riêng tư");
+  const storage = await db;
+  if (privateSession) throw Error("Phiên riêng tư");
   schema.parse(s);
-  const t = (await db).transaction(stores, "readwrite");
+  const plan = del ? undefined : sessionPlan(s);
   const data: Record<string, unknown> = {
     sessions: s,
-    sessionContexts: { topic: s.topic, roles: s.roles, used: s.used },
+    sessionContexts: {
+      turns: plan?.turns,
+      memory: plan?.memory,
+      people: plan?.relationships,
+      unanswered: plan?.unanswered,
+      unknowns: plan?.unknowns,
+      drawn: s.picked,
+      events: plan?.events,
+      topic: s.topic,
+      roles: s.roles,
+      used: s.used,
+    },
     messages: s.messages,
     journalEntries: s.note,
   };
   if (s.daily) data.dailyReadings = s.id;
-  for (const [store, value] of Object.entries(data)) {
-    let os = t.objectStore(store);
-    if (del) await os.delete(s.id);
-    else await os.put(value, s.id);
-  }
-  await t.done;
+  // Queue every write before yielding. Navigation can otherwise cancel the
+  // transaction between the first request and the final journal entry.
+  const t = storage.transaction(Object.keys(data), "readwrite");
+  const writes = Object.entries(data).map(([store, value]) => {
+    const os = t.objectStore(store);
+    return del ? os.delete(s.id) : os.put(value, s.id);
+  });
+  t.commit?.();
+  await Promise.all([...writes, t.done]);
 }
 export async function clearAll() {
   let t = (await db).transaction(stores, "readwrite");

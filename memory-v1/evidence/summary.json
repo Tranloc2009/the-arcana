@@ -1,0 +1,128 @@
+{
+  "distinctInputs": 144,
+  "cases": 144,
+  "sessions": 432,
+  "turns": 936,
+  "changed": 396,
+  "counts": {
+    "sameCards": 936,
+    "userOnly": 936,
+    "relevant": 936,
+    "answers": 936,
+    "pending": 60,
+    "identity": 48,
+    "event": 24,
+    "corpus": 24,
+    "decision": 48,
+    "unrelated": 60,
+    "size": 144,
+    "denied": 12,
+    "distinct": 12,
+    "multiple": 12,
+    "chosen": 12,
+    "job": 24,
+    "mood": 24,
+    "stalePlan": 24,
+    "parents": 12,
+    "studyDecision": 12,
+    "staleFamily": 12,
+    "forget": 24,
+    "edited": 12,
+    "openQuestion": 12,
+    "newEnding": 12,
+    "switch": 12,
+    "private": 12,
+    "daily": 12,
+    "namesakePending": 12,
+    "namesakeNew": 12,
+    "twoNames": 12,
+    "secondName": 12,
+    "namedReturn": 12,
+    "correction": 12,
+    "revisedReturn": 12
+  },
+  "privateDbAccess": 0,
+  "probes": [
+    {
+      "text": "Nếu họ rủ tôi đi chơi thì sao?",
+      "facts": []
+    },
+    {
+      "text": "Có lẽ họ đã chủ động nhắn tin.",
+      "facts": []
+    },
+    {
+      "text": "Tarot nói tôi đã nghỉ việc.",
+      "facts": []
+    },
+    {
+      "text": "Họ muốn chờ tôi.",
+      "facts": []
+    },
+    {
+      "text": "Người ấy vừa nghỉ việc.",
+      "facts": []
+    },
+    {
+      "text": "Tôi nghĩ họ đã quay lại.",
+      "facts": []
+    },
+    {
+      "text": "Anh Minh vừa nghỉ việc.",
+      "facts": []
+    },
+    {
+      "text": "Nếu họ rủ tôi đi chơi, tôi sẽ cân nhắc.",
+      "facts": []
+    },
+    {
+      "text": "Tôi mong họ chủ động nhắn tin.",
+      "facts": []
+    },
+    {
+      "text": "Họ nói tôi buồn.",
+      "facts": []
+    },
+    {
+      "text": "Lá bài nói họ đã chia tay.",
+      "facts": []
+    },
+    {
+      "text": "Tôi chủ động nhắn tin.",
+      "facts": []
+    },
+    {
+      "text": "Họ đã quay lại chưa?",
+      "facts": []
+    },
+    {
+      "text": "Tôi sợ họ đã chia tay.",
+      "facts": []
+    },
+    {
+      "text": "Tôi không muốn đổi việc.",
+      "facts": []
+    },
+    {
+      "text": "Tôi chưa từng chủ động nhắn tin.",
+      "facts": []
+    },
+    {
+      "text": "Bố mẹ đã đóng học phí.",
+      "facts": []
+    },
+    {
+      "text": "Anh An đã chia tay.",
+      "facts": []
+    },
+    {
+      "text": "Không phải họ đã chủ động nhắn tin.",
+      "facts": []
+    },
+    {
+      "text": "Tôi lo họ đã chủ động nhắn tin.",
+      "facts": []
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,2023 @@
+{
+  "date": "2026-12-12T06:34:43.229Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "isMobile": true,
+    "hasTouch": true,
+    "deviceScaleFactor": 1
+  },
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "[.WebGL-0x443400624200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x443400624200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x443400624200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x443400624200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ]
+  ],
+  "errors": [],
+  "fail": [
+    [
+      "http://localhost:4173/",
+      {
+        "errorText": "net::ERR_INTERNET_DISCONNECTED"
+      }
+    ]
+  ],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/pack.worker-DlimtmC3.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "cold",
+      "page.goto: net::ERR_INTERNET_DISCONNECTED at http://localhost:4173/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4173/\", waiting until \"load\"\u001b[22m\n"
+    ],
+    [
+      "shot",
+      "M320"
+    ],
+    [
+      "bounds",
+      320,
+      [
+        [
+          "THE ARCANA",
+          11.1875,
+          9.5,
+          160.125,
+          34
+        ],
+        [
+          "Trải bài",
+          13.28125,
+          505,
+          60.515625,
+          63
+        ],
+        [
+          "Hôm nay",
+          87.09375,
+          505,
+          66.9375,
+          63
+        ],
+        [
+          "Nhật ký",
+          167.328125,
+          505,
+          61.40625,
+          63
+        ],
+        [
+          "Thư viện",
+          242.015625,
+          505,
+          64.671875,
+          63
+        ],
+        [
+          "Âm thanh",
+          232.8125,
+          9,
+          35,
+          35
+        ],
+        [
+          "Cài đặt",
+          273.8125,
+          9,
+          35,
+          35
+        ],
+        [
+          "Ba lá",
+          14.40625,
+          245.28125,
+          128.75,
+          40
+        ],
+        [
+          "Bắt đầu trải bài",
+          151.15625,
+          245.28125,
+          154.4375,
+          40
+        ],
+        [
+          "Không gian ASMR",
+          91.171875,
+          467.5,
+          137.65625,
+          33
+        ],
+        [
+          "Dữ liệu lưu trên thiết bị",
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "shot",
+      "M844"
+    ],
+    [
+      "bounds",
+      844,
+      [
+        [
+          "THE ARCANA",
+          29.53125,
+          9.5,
+          168.125,
+          34
+        ],
+        [
+          "Trải bài",
+          256.7578125,
+          0,
+          91.890625,
+          53
+        ],
+        [
+          "Hôm nay",
+          348.6484375,
+          0,
+          99.484375,
+          53
+        ],
+        [
+          "Nhật ký",
+          448.1328125,
+          0,
+          92.9375,
+          53
+        ],
+        [
+          "Thư viện",
+          541.0703125,
+          0,
+          96.796875,
+          53
+        ],
+        [
+          "Âm thanh",
+          720.46875,
+          6,
+          41,
+          41
+        ],
+        [
+          "Cài đặt",
+          773.46875,
+          6,
+          41,
+          41
+        ],
+        [
+          "Ba lá",
+          142,
+          191.0546875,
+          248.4375,
+          40
+        ],
+        [
+          "Bắt đầu trải bài",
+          403.4375,
+          191.0546875,
+          298.5625,
+          40
+        ],
+        [
+          "Không gian ASMR",
+          29.53125,
+          348.5,
+          178.859375,
+          45
+        ],
+        [
+          "Dữ liệu lưu trên thiết bị",
+          625.5625,
+          351.5,
+          188.90625,
+          39
+        ]
+      ]
+    ],
+    [
+      "shot",
+      "M768"
+    ],
+    [
+      "bounds",
+      768,
+      [
+        [
+          "THE ARCANA",
+          26.875,
+          22.5,
+          168.125,
+          34
+        ],
+        [
+          "Trải bài",
+          216.4765625,
+          0,
+          91.890625,
+          79
+        ],
+        [
+          "Hôm nay",
+          308.3671875,
+          0,
+          99.484375,
+          79
+        ],
+        [
+          "Nhật ký",
+          407.8515625,
+          0,
+          92.9375,
+          79
+        ],
+        [
+          "Thư viện",
+          500.7890625,
+          0,
+          96.796875,
+          79
+        ],
+        [
+          "Âm thanh",
+          647.125,
+          19,
+          41,
+          41
+        ],
+        [
+          "Cài đặt",
+          700.125,
+          19,
+          41,
+          41
+        ],
+        [
+          "Ba lá",
+          104,
+          455.3046875,
+          248.4375,
+          50
+        ],
+        [
+          "Bắt đầu trải bài",
+          365.4375,
+          455.3046875,
+          298.5625,
+          50
+        ],
+        [
+          "Không gian ASMR",
+          26.875,
+          964,
+          178.859375,
+          45
+        ],
+        [
+          "Dữ liệu lưu trên thiết bị",
+          552.21875,
+          967,
+          188.90625,
+          39
+        ]
+      ]
+    ],
+    [
+      "shot",
+      "M390"
+    ],
+    [
+      "bounds",
+      390,
+      [
+        [
+          "THE ARCANA",
+          13.640625,
+          12.5,
+          160.125,
+          34
+        ],
+        [
+          "Trải bài",
+          27.28125,
+          781,
+          60.515625,
+          63
+        ],
+        [
+          "Hôm nay",
+          115.09375,
+          781,
+          66.9375,
+          63
+        ],
+        [
+          "Nhật ký",
+          209.328125,
+          781,
+          61.40625,
+          63
+        ],
+        [
+          "Thư viện",
+          298.015625,
+          781,
+          64.671875,
+          63
+        ],
+        [
+          "Âm thanh",
+          300.359375,
+          12,
+          35,
+          35
+        ],
+        [
+          "Cài đặt",
+          341.359375,
+          12,
+          35,
+          35
+        ],
+        [
+          "Ba lá",
+          17.5546875,
+          361.2421875,
+          157.0625,
+          44
+        ],
+        [
+          "Bắt đầu trải bài",
+          182.6171875,
+          361.2421875,
+          189.828125,
+          44
+        ],
+        [
+          "Không gian ASMR",
+          126.171875,
+          737.5,
+          137.65625,
+          33
+        ],
+        [
+          "Dữ liệu lưu trên thiết bị",
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "button",
+      "Hôm nay"
+    ],
+    [
+      "shot",
+      "M-day"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Chia 2 chồng"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "shot",
+      "M-fan"
+    ],
+    [
+      "shot",
+      "M-pick"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "M-read"
+    ],
+    [
+      "button",
+      "Hôm nay"
+    ],
+    [
+      "day-stable",
+      true,
+      "note",
+      "Chưa nhấn lưu",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 1,
+        "journalEntries": 1,
+        "messages": 1,
+        "preferences": 0,
+        "sessionContexts": 1,
+        "sessions": 1
+      }
+    ],
+    [
+      "button",
+      "THE ARCANA"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "shot",
+      "M-settings"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Hôm nay"
+    ],
+    [
+      "shot",
+      "M-private-day"
+    ],
+    [
+      "private-day",
+      "home",
+      0
+    ],
+    [
+      "button",
+      "THE ARCANA"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "privateStillOn",
+      true
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Một lá 1 lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "shot",
+      "M-light"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "private-save-button",
+      0
+    ],
+    [
+      "shot",
+      "M-private"
+    ],
+    [
+      "button",
+      "+ Rút thêm"
+    ],
+    [
+      "shot",
+      "M-clarifier"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "M-extra-read"
+    ],
+    [
+      "private-end",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 1,
+        "journalEntries": 1,
+        "messages": 1,
+        "preferences": 1,
+        "sessionContexts": 1,
+        "sessions": 1
+      },
+      [
+        "Mình sẽ đọc trải bài này như một cách chọn điều đáng chú ý trong hôm nay.\n\nTrọng tâm · Chín Gậy (xuôi)\nBăng trán gợi “bền chí”. Kinh nghiệm vượt khó giúp bạn biết cách đề phòng. Nếu chỉ làm được một việc trước giờ nghỉ, bạn sẽ bắt đầu từ đâu?\n\nChín Gậy đặt trọng tâm vào việc nên bắt tay làm trước. Bạn nhận ra dấu hiệu nào của “bền chí” khi nhìn lại việc nên bắt tay làm trước?\n\nCó việc cần làm sớm, cũng có việc chỉ cần nhận ra để khỏi mang theo cả ngày.\n\nMình sẽ lấy hình ảnh băng trán làm điểm để quay lại khi mạch suy nghĩ bị rối. Đặt một mốc dừng rõ ràng cho việc bạn định bắt đầu hôm nay.\n\nĐến cuối ngày bạn muốn thấy điều gì đã nhẹ đi một chút?",
+        "Lá bổ sung Kẻ Khờ (xuôi) đưa thêm hình ảnh vách đá. Một bước thử mở ra trải nghiệm ngoài dự tính. Hai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Chín Gậy (trọng tâm) gợi chủ đề “bền chí”, còn Kẻ Khờ (làm rõ) hướng đến “khởi đầu”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không? Bạn có thể thử thay đổi nhỏ ở ưu tiên của hôm nay."
+      ]
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Thư viện"
+    ],
+    [
+      "shot",
+      "M-library"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Nhật ký"
+    ],
+    [
+      "shot",
+      "M-journal"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "M320",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR"
+    },
+    {
+      "n": "M844",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị"
+    },
+    {
+      "n": "M768",
+      "size": {
+        "width": 768,
+        "height": 1024
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị"
+    },
+    {
+      "n": "M390",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR"
+    },
+    {
+      "n": "M-day",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nHÔM NAY✦78 LÁ\nXào bộ bài\nXào tay\nXào xen kẽ\nGom bài & về đầu"
+    },
+    {
+      "n": "M-fan",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nHÔM NAY✦0 / 1\nChọn lá cho “Hôm nay”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "M-pick",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nHÔM NAY✦77 LÁ\nChạm vào từng lá để lật\nLật lá tiếp theo\nGom bài & về đầu"
+    },
+    {
+      "n": "M-read",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLá bài hôm nay\n\nThông điệp hôm nay\n\nMình sẽ đọc trải bài này như một cách chọn điều đáng chú ý trong hôm nay.\n\nHôm nay · Nhà Ảo Thuật (xuôi)\nBốn bảo vật gợi “chủ động”. Những kỹ năng rời rạc có thể kết hợp thành một kế hoạch. Chọn một việc hôm nay để tối về bạn thấy ngày này có ý nghĩa.\n\nNhà Ảo Thuật đặt trọng tâm vào ưu tiên của hôm nay. Bạn có thể thử thay đổi nhỏ ở ưu tiên của hôm nay.\n\nCó việc cần làm sớm, cũng có việc chỉ cần nhận ra để khỏi mang theo cả ngày.\n\nMình sẽ lấy hình ảnh bốn bảo vật làm điểm để quay lại khi mạch suy nghĩ bị rối. Hôm nay có thể dễ thở hơn nếu một việc quan trọng được chọn trước khi những việc vụn lấp đầy lịch.\n\nĐến cuối ngày bạn muốn thấy điều gì đã nhẹ đi một chút?\n\nLưu\nChia sẻ"
+    },
+    {
+      "n": "M-settings",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nTiếp tục phiên\nKhông gian ASMR\nCài đặt\n\nTHE ARCANA diễn giải Tarot bằng quy tắc trên thiết bị để bạn suy ngẫm. Bài không thể tiên tri hay đọc suy nghĩ.\n\nPhong cách\nDịu dàng\nHuyền bí\nTrực tiếp\nLạc quan\nPhân tích\nĐộ dài\nNgắn gọn\nTiêu chuẩn\nChuyên sâu\nCho phép bài ngược từ phiên sau\nChế độ nhẹ\nPhiên riêng tư (chọn ở màn hình đầu)\nÂm thanh đang tắt\nGió đêm\nNến\nMưa\nGiấy\nKho tri thức · Tích hợp sẵn\n\nSẵn sàng sử dụng offline · 94/94 tệp · khoảng 11 MB\n\nKiểm tra và xin lưu bền vững\n\nDữ liệu trình duyệt có thể bị xóa và không được ứng dụng mã hóa. Hãy sao lưu nhật ký.\n\nXóa dữ liệu cá nhân"
+    },
+    {
+      "n": "M-private-day",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nHãy tắt phiên riêng tư để giữ lá bài theo ngày."
+    },
+    {
+      "n": "M-light",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nMỘT LÁ✦0 / 1\nChọn lá cho “Trọng tâm”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "M-private",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nThông điệp dành cho tôi hôm nay\n\nMình sẽ đọc trải bài này như một cách chọn điều đáng chú ý trong hôm nay.\n\nTrọng tâm · Chín Gậy (xuôi)\nBăng trán gợi “bền chí”. Kinh nghiệm vượt khó giúp bạn biết cách đề phòng. Nếu chỉ làm được một việc trước giờ nghỉ, bạn sẽ bắt đầu từ đâu?\n\nChín Gậy đặt trọng tâm vào việc nên bắt tay làm trước. Bạn nhận ra dấu hiệu nào của “bền chí” khi nhìn lại việc nên bắt tay làm trước?\n\nCó việc cần làm sớm, cũng có việc chỉ cần nhận ra để khỏi mang theo cả ngày.\n\nMình sẽ lấy hình ảnh băng trán làm điểm để quay lại khi mạch suy nghĩ bị rối. Đặt một mốc dừng rõ ràng cho việc bạn định bắt đầu hôm nay.\n\nĐến cuối ngày bạn muốn thấy điều gì đã nhẹ đi một chút?\n\n+ Rút thêm\nChia sẻ"
+    },
+    {
+      "n": "M-clarifier",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nMỘT LÁ✦1 / 2\nChọn lá cho “Làm rõ”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "M-extra-read",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nThông điệp dành cho tôi hôm nay\n\nMình sẽ đọc trải bài này như một cách chọn điều đáng chú ý trong hôm nay.\n\nTrọng tâm · Chín Gậy (xuôi)\nBăng trán gợi “bền chí”. Kinh nghiệm vượt khó giúp bạn biết cách đề phòng. Nếu chỉ làm được một việc trước giờ nghỉ, bạn sẽ bắt đầu từ đâu?\n\nChín Gậy đặt trọng tâm vào việc nên bắt tay làm trước. Bạn nhận ra dấu hiệu nào của “bền chí” khi nhìn lại việc nên bắt tay làm trước?\n\nCó việc cần làm sớm, cũng có việc chỉ cần nhận ra để khỏi mang theo cả ngày.\n\nMình sẽ lấy hình ảnh băng trán làm điểm để quay lại khi mạch suy nghĩ bị rối. Đặt một mốc dừng rõ ràng cho việc bạn định bắt đầu hôm nay.\n\nĐến cuối ngày bạn muốn thấy điều gì đã nhẹ đi một chút?\n\nLá bổ sung\n\nLá bổ sung Kẻ Khờ (xuôi) đưa thêm hình ảnh vách đá. Một bước thử mở ra trải nghiệm ngoài dự tính. Hai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Chín Gậy (trọng tâm) gợi chủ đề “bền chí”, còn Kẻ Khờ (làm rõ) hướng đến “khởi đầu”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không? Bạn có thể thử thay đổi nhỏ ở ưu tiên của hôm nay.\n\n+ Rút thêm\nChia sẻ"
+    },
+    {
+      "n": "M-library",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nTiếp tục phiên\nKhông gian ASMR\nThư viện\nTất cả\nẨn chính\nCốc\nTiền\nKiếm\nGậy\nKẻ Khờ\nNhà Ảo Thuật\nNữ Tư Tế\nHoàng Hậu\nHoàng Đế\nGiáo Hoàng\nĐôi Tình Nhân\nCỗ Xe\nSức Mạnh\nẨn Sĩ\nBánh Xe Số Phận\nCông Lý\nNgười Treo Ngược\nCái Chết\nTiết Chế\nÁc Quỷ\nTòa Tháp\nNgôi Sao\nMặt Trăng\nMặt Trời\nPhán Xét\nThế Giới\nÁt Cốc\nHai Cốc\nBa Cốc\nBốn Cốc\nNăm Cốc\nSáu Cốc\nBảy Cốc\nTám Cốc\nChín Cốc\nMười Cốc\nTiểu Đồng Cốc\nKỵ Sĩ Cốc\nHoàng Hậu Cốc\nVua Cốc\nÁt Tiền\nHai Tiền\nBa Tiền\nBốn Tiền\nNăm Tiền\nSáu Tiền\nBảy Tiền\nTám Tiền\nChín Tiền\nMười Tiền\nTiểu Đồng Tiền\nKỵ Sĩ Tiền\nHoàng Hậu Tiền\nVua Tiền\nÁt Kiếm\nHai Kiếm\nBa Kiếm\nBốn Kiếm\nNăm Kiếm\nSáu Kiếm\nBảy Kiếm\nTám Kiếm\nChín Kiếm\nMười Kiếm\nTiểu Đồng Kiếm\nKỵ Sĩ Kiếm\nHoàng Hậu Kiếm\nVua Kiếm\nÁt Gậy\nHai Gậy\nBa Gậy\nBốn Gậy\nNăm Gậy\nSáu Gậy\nBảy Gậy\nTám Gậy\nChín Gậy\nMười Gậy\nTiểu Đồng Gậy\nKỵ Sĩ Gậy\nHoàng Hậu Gậy\nVua Gậy"
+    },
+    {
+      "n": "M-journal",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nTiếp tục phiên\nKhông gian ASMR\nPhiên riêng tư đang bật. Hãy tắt trong Cài đặt trước khi mở nhật ký."
+    }
+  ],
+  "audio": [],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 54431.145264
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 472
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 499
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 540
+    },
+    {
+      "name": "Resources",
+      "value": 90
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 7
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 1
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 2
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 1
+    },
+    {
+      "name": "LayoutCount",
+      "value": 54
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 743
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.107748
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.880879
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.566333
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.944105
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000044
+    },
+    {
+      "name": "TaskDuration",
+      "value": 6.16126
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 3.662151
+    },
+    {
+      "name": "ThreadTime",
+      "value": 2.188492
+    },
+    {
+      "name": "ProcessTime",
+      "value": 9.358608
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 9363560
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 13852672
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 54414.344143
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 54414.182299
+    },
+    {
+      "name": "NavigationStart",
+      "value": 54414.002499
+    }
+  ],
+  "external": []
+}

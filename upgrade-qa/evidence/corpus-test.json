@@ -1,0 +1,9 @@
+{
+  "records": 10000,
+  "validationMs": 175.51570000000004,
+  "indexMs": 2.4004999999999654,
+  "lookup100Ms": 15.229000000000042,
+  "excluded": 12,
+  "invalid": 10,
+  "synthetic": true
+}

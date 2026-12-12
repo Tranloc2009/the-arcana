@@ -1,0 +1,106 @@
+{
+  "count": 210,
+  "clarification": 4,
+  "boundary": 0,
+  "orientation": 144,
+  "before": {
+    "banned": 83,
+    "keywords": 206,
+    "all": 206,
+    "repeat": 0,
+    "range": 206,
+    "unique": 209,
+    "top": [
+      [
+        "Mình không thể biết chắc tình cảm của họ từ những lá này.",
+        103
+      ],
+      [
+        "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau.",
+        54
+      ],
+      [
+        "Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.",
+        54
+      ],
+      [
+        "Bạn có thể hỏi họ muốn tiếp tục tìm hiểu theo hướng nào, trước khi tự đặt thêm kỳ vọng.",
+        45
+      ],
+      [
+        "Điểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.",
+        35
+      ],
+      [
+        "Hãy thử tách điều bạn nghĩ về nghề khỏi trải nghiệm ở nơi đang làm.",
+        33
+      ],
+      [
+        "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.",
+        33
+      ],
+      [
+        "Có thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.",
+        32
+      ],
+      [
+        "Hai bạn từng nói rõ mình muốn mối quan hệ này đi đến đâu chưa?",
+        32
+      ],
+      [
+        "Sau chia tay, nhớ một người và muốn bắt đầu lại với họ có thể là hai cảm giác rất khác nhau.",
+        30
+      ]
+    ]
+  },
+  "after": {
+    "banned": 0,
+    "keywords": 0,
+    "all": 210,
+    "repeat": 0,
+    "range": 210,
+    "unique": 210,
+    "top": [
+      [
+        "Bạn có thể từ chối một phần mà vẫn giữ lại điều quan trọng.",
+        28
+      ],
+      [
+        "Có một khác biệt đáng để ý giữa hai khả năng.",
+        25
+      ],
+      [
+        "Có thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.",
+        24
+      ],
+      [
+        "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau.",
+        24
+      ],
+      [
+        "Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.",
+        24
+      ],
+      [
+        "Một giới hạn rõ có thể làm lộ ra điều người khác vẫn mặc định bạn sẽ nhận.",
+        20
+      ],
+      [
+        "Một bước thử vẫn có thể đi cùng một giới hạn rõ ràng.",
+        19
+      ],
+      [
+        "Bạn được phép đổi ý sau khi có thêm thông tin.",
+        19
+      ],
+      [
+        "Có khi tạm dừng cũng là cách xem điều gì vẫn tiếp diễn mà không cần bạn thúc đẩy.",
+        18
+      ],
+      [
+        "Một lời phản đối có thể đến từ lo lắng hoặc từ kỳ vọng đã thành thói quen trong nhà.",
+        17
+      ]
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "count": 210,
+  "clarification": 0,
+  "boundary": 0,
+  "orientation": 144,
+  "before": {
+    "banned": 83,
+    "keywords": 206,
+    "all": 206,
+    "repeat": 0,
+    "range": 206,
+    "unique": 209,
+    "top": [
+      [
+        "Mình không thể biết chắc tình cảm của họ từ những lá này.",
+        103
+      ],
+      [
+        "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau.",
+        54
+      ],
+      [
+        "Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.",
+        54
+      ],
+      [
+        "Bạn có thể hỏi họ muốn tiếp tục tìm hiểu theo hướng nào, trước khi tự đặt thêm kỳ vọng.",
+        45
+      ],
+      [
+        "Điểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.",
+        35
+      ],
+      [
+        "Hãy thử tách điều bạn nghĩ về nghề khỏi trải nghiệm ở nơi đang làm.",
+        33
+      ],
+      [
+        "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.",
+        33
+      ],
+      [
+        "Có thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.",
+        32
+      ],
+      [
+        "Hai bạn từng nói rõ mình muốn mối quan hệ này đi đến đâu chưa?",
+        32
+      ],
+      [
+        "Sau chia tay, nhớ một người và muốn bắt đầu lại với họ có thể là hai cảm giác rất khác nhau.",
+        30
+      ]
+    ]
+  },
+  "after": {
+    "banned": 0,
+    "keywords": 0,
+    "all": 210,
+    "repeat": 0,
+    "range": 210,
+    "unique": 210,
+    "top": [
+      [
+        "Nói rõ một việc bạn không muốn làm sẽ giúp bạn nhìn ra cách giới hạn ấy được đón nhận.",
+        26
+      ],
+      [
+        "Một lời mời có thời gian cụ thể cho người kia cơ hội đáp lại bằng hành động.",
+        22
+      ],
+      [
+        "Có thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.",
+        22
+      ],
+      [
+        "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau.",
+        22
+      ],
+      [
+        "Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.",
+        22
+      ],
+      [
+        "Một lời phản đối có thể đến từ lo lắng hoặc từ kỳ vọng đã thành thói quen trong nhà.",
+        19
+      ],
+      [
+        "Trong chuyện nhà, điều dễ bị bỏ qua là ai sẽ thực sự sống với hệ quả của quyết định.",
+        19
+      ],
+      [
+        "Chọn lúc cả hai còn đủ thời gian nghe hết câu có thể thay đổi cách lời đề nghị được đón nhận.",
+        15
+      ],
+      [
+        "Đôi khi điều giữ mình ở lại là hình dung về một ngày hai người sẽ khác đi.",
+        14
+      ],
+      [
+        "Việc một người tự nhớ đến điều bạn cần có sức nặng khác với đồng ý khi được nhờ.",
+        14
+      ]
+    ]
+  }
+}

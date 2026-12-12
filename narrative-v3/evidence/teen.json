@@ -1,0 +1,946 @@
+{
+  "date": "2026-12-12T07:10:57.632Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "isMobile": true,
+    "hasTouch": true,
+    "reducedMotion": "reduce"
+  },
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "[.WebGL-0x121c00609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x121c00609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x121c00609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x121c00609400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BdNZMkMe.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BWdeBL8R.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/pack.worker-B8QMDGac.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BdNZMkMe.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BdNZMkMe.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BWdeBL8R.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "initial",
+      "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nĐọc Năm Tiền ở phần quá khứ, mình nghĩ đến một điều có thể vẫn ảnh hưởng tới những lúc gần rồi lại xa. Việc một người tự nhớ đến điều bạn cần có sức nặng khác với đồng ý khi được nhờ. Cho người khác biết họ có thể giúp gì. Điều khiến mình dừng lại ở Thế Giới là vòng nguyệt quế. Một lần cư xử khác trước đáng ghi nhận, nhưng để tin vào thay đổi còn cần thấy nó ở những ngày không thuận lợi.\n\nNếu nhịp hiện tại tiếp diễn, Át Tiền là lời nhắc về hệ quả có thể xảy ra. Thử đặt lời họ nói cạnh lần gần nhất họ có cơ hội thực hiện điều đó.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt Năm Tiền cạnh Thế Giới, mình sẽ ưu tiên việc ghi nhận điều bạn đã học được về mình. Át Tiền đưa ra một cách thử. Xem mình còn thời gian để giữ lời hẹn không.\n\nQuá khứ · Năm Tiền (ngược)   /   Hiện tại · Thế Giới (xuôi)   /   Khả năng phía trước · Át Tiền (ngược)\n\nSo với lúc mới quen, điều gì đã thay đổi một cách đều đặn?"
+    ],
+    [
+      "shot",
+      "V3-mobile"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "ho it khi chu dong nt",
+      "Bạn vừa bổ sung rằng họ ít chủ động nhắn. Có một khác biệt giữa nhiệt tình trả lời và tự tìm đến bạn. Ngoài tin nhắn, họ có tự rủ bạn gặp mặt không?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "hom qua ho ru toi di choi",
+      "Lời rủ đi chơi lần này là một ngoại lệ đáng chú ý so với chuyện họ ít khi chủ động nhắn. Một lời mời vẫn chưa nói rõ họ muốn hẹn hò hay gặp như bạn bè. Họ đã cùng bạn chốt ngày giờ chưa?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "mik k muon cho them nua",
+      "Bạn đã nói mình không muốn chờ nữa. Mình sẽ đọc các lá theo hướng lấy lại quyền chủ động. Một lời rủ đi chơi không buộc bạn phải để ngỏ kế hoạch riêng. Nếu cần nói với họ, bạn có thể nói “Mình sẽ tiếp tục kế hoạch của mình. Mình muốn nói rõ để hai bên khỏi đoán ý nhau.”"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "gio nen lm j",
+      "Mình giữ quyết định dừng chờ mà bạn đã nói. Việc nào bạn muốn dành thời gian cho bản thân ngay sau quyết định này?"
+    ],
+    [
+      "shot",
+      "V3-mobile-continuation"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "V3-mobile",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nngta luc nong luc lanh, co thik mik ko?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nĐọc Năm Tiền ở phần quá khứ, mình nghĩ đến một điều có thể vẫn ảnh hưởng tới những lúc gần rồi lại xa. Việc một người tự nhớ đến điều bạn cần có sức nặng khác với đồng ý khi được nhờ. Cho người khác biết họ có thể giúp gì. Điều khiến mình dừng lại ở Thế Giới là vòng nguyệt quế. Một lần cư xử khác trước đáng ghi nhận, nhưng để tin vào thay đổi còn cần thấy nó ở những ngày không thuận lợi.\n\nNếu nhịp hiện tại tiếp diễn, Át Tiền là lời nhắc về hệ quả có thể xảy ra. Thử đặt lời họ nói cạnh lần gần nhất họ có cơ hội thực hiện điều đó.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt Năm Tiền cạnh Thế Giới, mình sẽ ưu tiên việc ghi nhận điều bạn đã học được về mình. Át Tiền đưa ra một cách thử. Xem mình còn thời gian để giữ lời hẹn không.\n\nQuá khứ · Năm Tiền (ngược)   /   Hiện tại · Thế Giới (xuôi)   /   Khả năng phía trước · Át Tiền (ngược)\n\nSo với lúc mới quen, điều gì đã thay đổi một cách đều đặn?\n\n+ Rút thêm\nLưu\nChia sẻ"
+    },
+    {
+      "n": "V3-mobile-continuation",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nngta luc nong luc lanh, co thik mik ko?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nĐọc Năm Tiền ở phần quá khứ, mình nghĩ đến một điều có thể vẫn ảnh hưởng tới những lúc gần rồi lại xa. Việc một người tự nhớ đến điều bạn cần có sức nặng khác với đồng ý khi được nhờ. Cho người khác biết họ có thể giúp gì. Điều khiến mình dừng lại ở Thế Giới là vòng nguyệt quế. Một lần cư xử khác trước đáng ghi nhận, nhưng để tin vào thay đổi còn cần thấy nó ở những ngày không thuận lợi.\n\nNếu nhịp hiện tại tiếp diễn, Át Tiền là lời nhắc về hệ quả có thể xảy ra. Thử đặt lời họ nói cạnh lần gần nhất họ có cơ hội thực hiện điều đó.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt Năm Tiền cạnh Thế Giới, mình sẽ ưu tiên việc ghi nhận điều bạn đã học được về mình. Át Tiền đưa ra một cách thử. Xem mình còn thời gian để giữ lời hẹn không.\n\nQuá khứ · Năm Tiền (ngược)   /   Hiện tại · Thế Giới (xuôi)   /   Khả năng phía trước · Át Tiền (ngược)\n\nSo với lúc mới quen, điều gì đã thay đổi một cách đều đặn?\n\nho it khi chu dong nt\n\nBạn vừa bổ sung rằng họ ít chủ động nhắn. Có một khác biệt giữa nhiệt tình trả lời và tự tìm đến bạn. Ngoài tin nhắn, họ có tự rủ bạn gặp mặt không?\n\nhom qua ho ru toi di choi\n\nLời rủ đi chơi lần này là một ngoại lệ đáng chú ý so với chuyện họ ít khi chủ động nhắn. Một lời mời vẫn chưa nói rõ họ muốn hẹn hò hay gặp như bạn bè. Họ đã cùng bạn chốt ngày giờ chưa?\n\nmik k muon cho them nua\n\nBạn đã nói mình không muốn chờ nữa. Mình sẽ đọc các lá theo hướng lấy lại quyền chủ động. Một lời rủ đi chơi không buộc bạn phải để ngỏ kế hoạch riêng. Nếu cần nói với họ, bạn có thể nói “Mình sẽ tiếp tục kế hoạch của mình. Mình muốn nói rõ để hai bên khỏi đoán ý nhau.”\n\ngio nen lm j\n\nMình giữ quyết định dừng chờ mà bạn đã nói. Việc nào bạn muốn dành thời gian cho bản thân ngay sau quyết định này?\n\n+ Rút thêm\nLưu\nChia sẻ"
+    }
+  ],
+  "audio": [],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 56578.969026
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 6
+    },
+    {
+      "name": "Frames",
+      "value": 7
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 1601
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 693
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 823
+    },
+    {
+      "name": "Resources",
+      "value": 133
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 19
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 6
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 2
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 9
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 4
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 595
+    },
+    {
+      "name": "LayoutCount",
+      "value": 38
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 92
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.042144
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.023107
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.077153
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.128054
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000032
+    },
+    {
+      "name": "TaskDuration",
+      "value": 0.520908
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 0.250418
+    },
+    {
+      "name": "ThreadTime",
+      "value": 0.378911
+    },
+    {
+      "name": "ProcessTime",
+      "value": 1.973032
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 15142672
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 30629888
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 56574.835378
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 56574.79801
+    },
+    {
+      "name": "NavigationStart",
+      "value": 56574.748284
+    }
+  ],
+  "external": []
+}

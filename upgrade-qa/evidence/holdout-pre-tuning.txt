@@ -1,0 +1,9 @@
+Mình vừa kết thúc chuyện tình kéo dài ba năm. → Không xác định / Tình yêu
+Hình mẫu nửa kia sau này của mình là gì? → Không xác định / Người yêu tương lai
+Có cách nào qua môn giải tích không? → Không xác định / Học tập
+Mình đang cân nhắc xin nghỉ ở chỗ làm hiện tại. → Không xác định / Sự nghiệp
+Mẹ tôi muốn tôi về sống cùng bà. → Bản thân / Gia đình
+Đứa bạn chơi từ nhỏ chẳng còn tìm mình nữa. → Không xác định / Tình bạn
+Mình thật sự không rõ mình là ai nữa. → Không xác định / Bản thân
+Cho tớ rút một lá đầu ngày. → Không xác định / Hằng ngày
+{ ok: 22, total: 30 }

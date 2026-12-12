@@ -1,3 +1,5 @@
+import { MemoryPanel } from "./memory/Panel";
+import { manage } from "./memory/store";
 import React, { useState as S, useEffect as E, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -52,6 +54,7 @@ import {
   save,
   db,
   clearAll,
+  setPrivateSession,
   date,
   download,
   share,
@@ -92,6 +95,42 @@ async function installContent() {
 const storeError =
   "Không thể lưu trên thiết bị này. Hãy xuất bản sao nếu có thể.";
 function App() {
+  const [packName, setPackName] = S(""),
+    [importing, setImporting] = S(false);
+  const packLoader = useRef<Worker | null>(null);
+  E(() => {
+    db.then((d) => d.get("contentMetadata", "external"))
+      .then((m) => {
+        if (m) setPackName(m.version + " · " + m.count + " đoạn");
+      })
+      .catch(() => {});
+    return () => packLoader.current?.terminate();
+  }, []);
+  function importPack(file: File) {
+    if (importing) return;
+    const job = new Worker(new URL("./pack.worker.ts", import.meta.url), {
+      type: "module",
+    });
+    packLoader.current = job;
+    setImporting(true);
+    function done() {
+      job.terminate();
+      setImporting(false);
+      packLoader.current = null;
+    }
+    job.onmessage = (e) => {
+      done();
+      if (!e.data.ok) return tell(e.data.message);
+      const m = e.data.meta;
+      setPackName(m.version + " · " + m.count + " đoạn");
+      tell("Đã kiểm tra và nhập " + m.count + " đoạn");
+    };
+    job.onerror = () => {
+      done();
+      tell("Không thể nhập gói. Gói đang dùng vẫn được giữ nguyên.");
+    };
+    job.postMessage(file);
+  }
   const [chosen, setChosen] = S("");
   const [phase, P] = S("home"),
     [panel, B] = S(""),
@@ -111,7 +150,15 @@ function App() {
     [filter, G] = S(""),
     [inspect, I] = S<Draw>(),
     [settings, V] = S(defaults),
-    [privateMode, M] = S(false),
+    [privateMode, M] = S(() => {
+      try {
+        const value = sessionStorage.getItem("arcana-private") === "1";
+        setPrivateSession(value);
+        return value;
+      } catch {
+        return false;
+      }
+    }),
     [sound, Z] = S(false),
     [daily, Day] = S(false),
     [asmr, Relax] = S(false),
@@ -142,7 +189,125 @@ function App() {
     Y(false);
     clearTimeout(timer.current);
   }
-  function reset() {
+  // A draft never crosses a privacy boundary and is never serialized.
+  function snapshot() {
+    return {
+      phase: mix ? "cut" : phase,
+      deck,
+      picked,
+      shown,
+      revealed,
+      piles,
+      roles,
+      session,
+      follow,
+      daily,
+      spread,
+      chosen,
+      q,
+      free,
+      privateMode,
+    };
+  }
+  const [drafts, setDrafts] = S<ReturnType<typeof snapshot>[]>([]);
+  const previousDraft = drafts
+    .map((d) => d.privateMode)
+    .lastIndexOf(privateMode);
+  const privacy = useRef(privateMode),
+    pending = useRef(0),
+    latestNote = useRef("");
+  latestNote.current = session?.note ?? "";
+  function protect(v: boolean) {
+    pending.current++;
+    privacy.current = v;
+    setPrivateSession(v);
+    try {
+      if (v) sessionStorage.setItem("arcana-private", "1");
+      else sessionStorage.removeItem("arcana-private");
+    } catch {
+      tell("Trình duyệt không giữ được lựa chọn riêng tư khi tải lại.");
+    }
+    M(v);
+    if (!v) {
+      Q("");
+      setDrafts((a) => a.filter((d) => !d.privateMode));
+    }
+  }
+  function park() {
+    if (asmr || (!q && !picked.length && !session)) return;
+    const d = snapshot();
+    if (busy && !d.session?.messages.length) d.phase = "flip";
+    setDrafts((a) => [
+      ...a.filter((x) => !d.session || x.session?.id !== d.session.id),
+      d,
+    ]);
+  }
+  function restore() {
+    const d = drafts[previousDraft];
+    if (!d || d.privateMode !== privateMode) return;
+    if (q) park();
+    setDrafts((a) => a.filter((x) => x !== d));
+    cancel();
+    pending.current++;
+    P(d.phase);
+    D(d.deck);
+    K(d.picked);
+    H(d.shown);
+    Reveal(d.revealed);
+    L(d.piles);
+    R(d.roles);
+    T(d.session);
+    F(d.follow);
+    Day(d.daily);
+    A(d.spread);
+    setChosen(d.chosen);
+    Q(d.q);
+    Free(d.free);
+    Fold(false);
+  }
+  E(() => {
+    if (!q && !drafts.length && !session) return;
+    function prevent(e: BeforeUnloadEvent) {
+      e.preventDefault();
+      e.returnValue = true;
+    }
+    window.addEventListener("beforeunload", prevent);
+    return () => window.removeEventListener("beforeunload", prevent);
+  }, [q, drafts, session]);
+  E(() => {
+    if (!panel && !inspect) return;
+    const dialog =
+      document.querySelector<HTMLElement>(".veil:last-of-type section") ??
+      Array.from(document.querySelectorAll<HTMLElement>(".veil section")).at(
+        -1,
+      );
+    if (!dialog) return;
+    const old = document.activeElement as HTMLElement | null;
+    const targets = () =>
+      Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          "button:not(:disabled),select,input:not([hidden]):not(:disabled),textarea",
+        ),
+      );
+    targets()[0]?.focus({ preventScroll: true });
+    function trap(e: KeyboardEvent) {
+      if (e.key !== "Tab") return;
+      let a = targets(),
+        i = a.indexOf(document.activeElement as HTMLElement);
+      if (i < 0 || (e.shiftKey ? i === 0 : i === a.length - 1)) {
+        e.preventDefault();
+        a[e.shiftKey ? a.length - 1 : 0]?.focus();
+      }
+    }
+    document.addEventListener("keydown", trap);
+    return () => {
+      document.removeEventListener("keydown", trap);
+      old?.focus({ preventScroll: true });
+    };
+  }, [panel, inspect]);
+  function reset(preserve = true) {
+    if (preserve) park();
+    pending.current++;
     cancel();
     A("Ba lá");
     P("home");
@@ -162,6 +327,10 @@ function App() {
     I(undefined);
   }
   function open(s: string) {
+    if (s === "Nhật ký" && privacy.current)
+      return tell(
+        "Phiên riêng tư đang bật. Hãy tắt trong Cài đặt trước khi mở nhật ký.",
+      );
     if (s === "Cài đặt") status();
     B(s);
     U("");
@@ -237,13 +406,16 @@ function App() {
         else if (panel) B("");
         else if (hide) Hide(false);
         else if (read) Fold(!fold);
-        else reset();
+        else if (!home)
+          tell("Đã giữ nguyên phiên. Dùng nút về đầu để tạm dừng.");
       }
     }
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
   });
   function start(mode = "", topic = "") {
+    pending.current++;
+    if (mode) park();
     let daily = mode === "daily",
       relax = mode === "asmr",
       question = daily
@@ -281,6 +453,12 @@ function App() {
     if (relax && !sound) toggle();
   }
   function resume(s: Session) {
+    if (privacy.current) return;
+    if (s.id === session?.id) {
+      B("");
+      Fold(false);
+      return;
+    }
     reset();
     if (!s.messages.length) {
       P("flip");
@@ -291,7 +469,7 @@ function App() {
       Q(s.question);
       Day(s.daily);
       T(s);
-      M(false);
+
       return;
     }
     T(s);
@@ -304,11 +482,15 @@ function App() {
     Q(s.question);
     P("read");
     Day(s.daily);
-    M(false);
   }
   async function today() {
+    if (privacy.current)
+      return tell("Hãy tắt phiên riêng tư để giữ lá bài theo ngày.");
+    if (daily) return Fold(false);
+    const ticket = ++pending.current;
     try {
       let s = await (await db).get("sessions", "day-" + date());
+      if (ticket !== pending.current || privacy.current) return;
       if (s) return resume(schema.parse(s));
       if (privateMode)
         return tell("Hãy tắt phiên riêng tư để giữ lá bài theo ngày.");
@@ -364,9 +546,12 @@ function App() {
     Y(true);
     F("");
     T(data);
-    const w = new Worker(new URL("./worker.ts", import.meta.url), {
-      type: "module",
-    });
+    const w =
+      worker.current ??
+      new Worker(new URL("./worker.ts", import.meta.url), {
+        type: "module",
+      });
+    if (!worker.current) w.postMessage({ type: "INITIALIZE" });
     worker.current = w;
     function error() {
       tell("Không thể diễn giải. Hãy thử lại.");
@@ -375,11 +560,15 @@ function App() {
     }
     w.onerror = error;
     w.onmessage = (e) => {
+      if (worker.current !== w) return;
       if (e.data.type === "READY") return;
       if (e.data.type !== "RESULT" || typeof e.data.value !== "string")
         return error();
+      if (e.data.memoryError)
+        tell("Bộ nhớ không khả dụng. Lượt này chỉ dùng thông tin trong phiên.");
       let next = {
         ...data,
+        note: latestNote.current,
         messages: [
           ...data.messages,
           ...(text ? [text] : data.messages.length ? ["Lá bổ sung"] : []),
@@ -388,18 +577,20 @@ function App() {
         used: [
           ...new Set([
             ...data.used,
+            ...(e.data.used || []),
             ...picked.map((d) => "rws-" + d.id + "-" + Number(d.rev)),
           ]),
         ],
       };
       T(next);
-      cancel();
-      if (daily) save(next).catch(() => tell(storeError));
+      Y(false);
+      if (daily && !privacy.current) save(next).catch(() => tell(storeError));
     };
-    w.postMessage({ type: "INITIALIZE" });
+
     w.postMessage({
       type: text ? "PROCESS_FOLLOW_UP" : "INTERPRET_SPREAD",
       session: data,
+      allowMemory: !privacy.current && !privateMode && !daily,
       text,
     });
   }
@@ -424,7 +615,7 @@ function App() {
       play();
       if (picked.length + 1 === roles.length) {
         P("flip");
-        if (daily) {
+        if (daily && !privacy.current) {
           let data: Session = {
             date: date(),
             id: "day-" + date(),
@@ -539,7 +730,7 @@ function App() {
       {!hide && (
         <>
           <header>
-            <button className="brand" onClick={reset}>
+            <button className="brand" onClick={() => reset()}>
               <MoonStar />
               THE ARCANA
             </button>
@@ -655,7 +846,7 @@ function App() {
                     asmr ? (
                       <button onClick={() => P("shuffle")}>Gom bài</button>
                     ) : (
-                      <p>Chạm hoặc kéo một lá ra khỏi bộ</p>
+                      <p>Chạm hoặc kéo lá vào ô vàng</p>
                     )
                   ) : flip ? (
                     <button
@@ -712,7 +903,13 @@ function App() {
                   <textarea
                     placeholder="Ghi chú riêng…"
                     value={session.note}
-                    onChange={(e) => T({ ...session, note: e.target.value })}
+                    onChange={(e) => {
+                      const next = { ...session, note: e.target.value };
+                      latestNote.current = next.note;
+                      T(next);
+                      if (daily && !privacy.current)
+                        save(next).catch(() => tell(storeError));
+                    }}
                   />
                 </div>
                 <div className="mini">
@@ -752,6 +949,12 @@ function App() {
                 </form>
               </aside>
             ))}
+          {home && previousDraft >= 0 && (
+            <button className="resume" onClick={restore}>
+              <RotateCcw />
+              Tiếp tục phiên
+            </button>
+          )}
           <footer>
             {home ? (
               <button onClick={() => start("asmr")}>
@@ -759,7 +962,7 @@ function App() {
                 Không gian ASMR
               </button>
             ) : (
-              <button aria-label="Gom bài và về đầu" onClick={reset}>
+              <button aria-label="Gom bài và về đầu" onClick={() => reset()}>
                 <RotateCcw />
                 <span>Gom bài & về đầu</span>
               </button>
@@ -880,7 +1083,7 @@ function App() {
                 type="checkbox"
                 disabled={!home}
                 checked={privateMode}
-                onChange={() => M(!privateMode)}
+                onChange={() => protect(!privateMode)}
               />
             </label>
             <button className="line" onClick={toggle}>
@@ -901,6 +1104,54 @@ function App() {
                 />
               </label>
             ))}
+            <MemoryPanel
+              key={String(privateMode)}
+              privateMode={privateMode}
+              busy={busy}
+            />
+            <details className="packs">
+              <summary>Kho tri thức · {packName || "Tích hợp sẵn"}</summary>
+              <p>
+                Chỉ nhập tệp JSON đã được kiểm duyệt. Gói hợp lệ sẽ thay thế gói
+                bổ sung trước đó trên thiết bị này.
+              </p>
+              <label>
+                {importing ? "Đang kiểm tra…" : "Nhập corpus JSON"}
+                <input
+                  type="file"
+                  accept=".json"
+                  disabled={importing}
+                  onChange={(e) => {
+                    const file = e.target.files?.[0];
+                    if (file) importPack(file);
+                    e.target.value = "";
+                  }}
+                />
+              </label>
+              {packName && (
+                <button
+                  disabled={importing}
+                  onClick={async () => {
+                    try {
+                      const t = (await db).transaction(
+                        ["contentMetadata", "contentPacks"],
+                        "readwrite",
+                      );
+                      await Promise.all([
+                        t.objectStore("contentMetadata").delete("external"),
+                        t.objectStore("contentPacks").delete("external"),
+                        t.done,
+                      ]);
+                      setPackName("");
+                    } catch {
+                      tell(storeError);
+                    }
+                  }}
+                >
+                  Gỡ gói bổ sung
+                </button>
+              )}
+            </details>
             <p>{offline} · khoảng 11 MB</p>
             <button
               className="line"
@@ -926,9 +1177,27 @@ function App() {
             </p>
             <button
               onClick={async () => {
-                if (confirm("Xóa toàn bộ nhật ký và tùy chọn?")) {
-                  await clearAll();
-                  reset();
+                if (privacy.current)
+                  return tell(
+                    "Tắt phiên riêng tư trước khi xóa toàn bộ dữ liệu.",
+                  );
+                if (
+                  confirm(
+                    "Xóa toàn bộ nhật ký, bộ nhớ dài hạn, gói bổ sung và tùy chọn?",
+                  )
+                ) {
+                  if (importing) return tell("Hãy đợi nhập gói xong.");
+                  cancel();
+                  pending.current++;
+                  try {
+                    await manage("purge");
+                    await clearAll();
+                  } catch {
+                    return tell(storeError);
+                  }
+                  setPackName("");
+                  setDrafts([]);
+                  reset(false);
                   J([]);
                   V(defaults);
                 }

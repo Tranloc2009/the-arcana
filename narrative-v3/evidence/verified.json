@@ -1,0 +1,39 @@
+{
+  "build": "assets/index-BdNZMkMe.js",
+  "checks": {
+    "teen": {
+      "browser": "160.0.8195.19",
+      "complete": true,
+      "shots": 2,
+      "errors": [],
+      "failed": [],
+      "external": []
+    },
+    "matrix": {
+      "browser": "160.0.8195.19",
+      "complete": true,
+      "shots": 8,
+      "errors": [],
+      "failed": [],
+      "external": []
+    },
+    "pack": {
+      "browser": "160.0.8195.19",
+      "complete": true,
+      "shots": 3,
+      "errors": [],
+      "failed": [],
+      "external": []
+    },
+    "regression": {
+      "browser": "160.0.8195.19",
+      "complete": true,
+      "shots": 2,
+      "errors": [],
+      "failed": [],
+      "external": []
+    }
+  },
+  "viewer": 255,
+  "traceOffsetsChecked": 210
+}

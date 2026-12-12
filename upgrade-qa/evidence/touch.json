@@ -1,0 +1,1218 @@
+{
+  "date": "2026-12-12T06:35:40.406Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "isMobile": true,
+    "hasTouch": true
+  },
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "[.WebGL-0x434c00624e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x434c00624e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x434c00624e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x434c00624e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/pack.worker-DlimtmC3.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "touch raf",
+      "fan",
+      34.80139205568222,
+      [
+        4986.9,
+        5036.9,
+        5086.9,
+        5136.9,
+        5203.6,
+        5253.6,
+        5303.7,
+        5370.3,
+        5420.3,
+        5470.3,
+        5536.9,
+        5586.9,
+        5686.9,
+        5736.9,
+        5770.3,
+        5820.2,
+        5870.2,
+        5920.2,
+        5953.6,
+        5986.9,
+        6036.9,
+        6070.3,
+        6120.2,
+        6153.6,
+        6186.9,
+        6220.2,
+        6253.6,
+        6286.9,
+        6336.9,
+        6370.2,
+        6403.5,
+        6436.9,
+        6470.3,
+        6503.5,
+        6553.5,
+        6586.9,
+        6620.2,
+        6653.6,
+        6670.2,
+        6686.9,
+        6703.5,
+        6720.2,
+        6736.9,
+        6753.5,
+        6770.2,
+        6786.9,
+        6803.5,
+        6820.3,
+        6836.9,
+        6853.6,
+        6870.2,
+        6886.9,
+        6903.5,
+        6920.2,
+        6936.8,
+        6953.5,
+        6970.2,
+        6986.9,
+        7003.5,
+        7020.2,
+        7036.8,
+        7053.5,
+        7070.2,
+        7086.9,
+        7103.5,
+        7120.2,
+        7136.8,
+        7153.5,
+        7170.2,
+        7186.8,
+        7203.5,
+        7220.2,
+        7236.8,
+        7253.5,
+        7270.2,
+        7286.9,
+        7303.6,
+        7320.2,
+        7336.9,
+        7353.5,
+        7370.2,
+        7386.9,
+        7403.5,
+        7420.2,
+        7436.9,
+        7453.5,
+        7470.2,
+        7486.8
+      ]
+    ],
+    [
+      "touch raf",
+      "drag",
+      64.80370306874678,
+      [
+        7503.6,
+        7503.6,
+        7520.2,
+        7520.2,
+        7553.5,
+        7553.5,
+        7603.5,
+        7603.5,
+        7653.6,
+        7653.6,
+        7686.9,
+        7686.9,
+        7736.9,
+        7736.9,
+        7786.8,
+        7786.8,
+        7820.1,
+        7820.1,
+        7870.1,
+        7870.1,
+        7903.5,
+        7903.5,
+        7953.5,
+        7953.5,
+        7986.8,
+        7986.8,
+        8036.8,
+        8036.8,
+        8070.2,
+        8070.2,
+        8120.1,
+        8120.1,
+        8153.5,
+        8153.5,
+        8203.5,
+        8203.5,
+        8236.8,
+        8236.8,
+        8286.9,
+        8286.9,
+        8320.1,
+        8320.1,
+        8370.2,
+        8370.2,
+        8403.4,
+        8403.4,
+        8453.5,
+        8453.5,
+        8486.8,
+        8486.8,
+        8536.9,
+        8536.9,
+        8570.1,
+        8570.1,
+        8620.2,
+        8620.2,
+        8653.5,
+        8653.5,
+        8703.4,
+        8703.4,
+        8753.4,
+        8753.4,
+        8786.8,
+        8786.8,
+        8836.8,
+        8836.8,
+        8870.2,
+        8870.2,
+        8920.2,
+        8920.2,
+        8953.5,
+        8953.5,
+        9003.5,
+        9003.5,
+        9036.8,
+        9036.8,
+        9070.1,
+        9070.1,
+        9120.2,
+        9120.2,
+        9153.4,
+        9153.4,
+        9203.4,
+        9203.4,
+        9236.8,
+        9236.8,
+        9270.1,
+        9270.1,
+        9320.1,
+        9320.1,
+        9353.5,
+        9353.5,
+        9403.4,
+        9403.4,
+        9436.8,
+        9436.8,
+        9486.8,
+        9486.8,
+        9520.1,
+        9520.1,
+        9570.1,
+        9570.1,
+        9620.1,
+        9620.1,
+        9670.1,
+        9670.1,
+        9703.5,
+        9703.5,
+        9753.5,
+        9753.5,
+        9770.1,
+        9770.1,
+        9786.7,
+        9786.7,
+        9803.4,
+        9803.4,
+        9820.1,
+        9820.1,
+        9836.8,
+        9836.8,
+        9853.4,
+        9853.4,
+        9870.1,
+        9870.1,
+        9886.8,
+        9886.8,
+        9903.5,
+        9903.5,
+        9920.1,
+        9920.1,
+        9936.8,
+        9936.8,
+        9953.4,
+        9953.4,
+        9970.1,
+        9970.1,
+        9986.8,
+        9986.8,
+        10003.5,
+        10003.5,
+        10020.1,
+        10020.1,
+        10036.8,
+        10036.8,
+        10053.4,
+        10053.4,
+        10070.1,
+        10070.1,
+        10086.8,
+        10086.8,
+        10103.4,
+        10103.4,
+        10120.1,
+        10120.1,
+        10136.8,
+        10136.8,
+        10153.4,
+        10153.4,
+        10170.1,
+        10170.1,
+        10186.7,
+        10186.7,
+        10203.4,
+        10203.4,
+        10220.1,
+        10220.1,
+        10236.7,
+        10236.7,
+        10253.4,
+        10253.4,
+        10270.1,
+        10270.1,
+        10286.7,
+        10286.7,
+        10303.5,
+        10303.5,
+        10320.1,
+        10320.1,
+        10336.7,
+        10336.7,
+        10353.4,
+        10353.4,
+        10370,
+        10370,
+        10386.7,
+        10386.7,
+        10403.4,
+        10403.4,
+        10420.1,
+        10420.1
+      ]
+    ],
+    [
+      "shot",
+      "T1-drag"
+    ],
+    [
+      "progress",
+      "BA LÁ✦1 / 3\nChọn lá cho “Hiện tại”"
+    ],
+    [
+      "shot",
+      "T2-three"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "shot",
+      "T3-flipped"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "T4-panel"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "answers",
+      [
+        "Việc bạn muốn học và việc gia đình có ủng hộ hay không cần được xem riêng. Nếu trộn hai câu hỏi, áp lực trong nhà rất dễ bị hiểu thành nghi ngờ về ngành học.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nQuá khứ · Tám Gậy (xuôi)\nNhiều chuyển động cùng lúc đòi hỏi phản hồi kịp thời. Nhìn lại cách trình bày kế hoạch học, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Sáu Cốc (xuôi)\nCốc hoa gợi “hoài niệm”. Ký ức ấm áp gợi lại nhu cầu an toàn. Muốn gia đình yên lòng có đang lấn át điều bạn thực sự thích học?\n\nKhả năng phía trước · Át Cốc (xuôi)\nCảm xúc mới cần không gian để hình thành. Nếu nhịp hiện tại tiếp diễn, hãy để ý mong muốn được gia đình ủng hộ.\n\nSáu Cốc là điểm tựa ở vị trí hiện tại. Mình đọc “hoài niệm” trong bối cảnh mong muốn được gia đình ủng hộ. Át Cốc (“rung động”) đặt lại chuyện mong muốn được gia đình ủng hộ ở góc nhìn khác. Tám Gậy (“tăng tốc”) gợi thêm cách trình bày kế hoạch học.\n\nGia đình có thể lo chi phí hoặc đầu ra, trong khi bạn cần biết bản thân có muốn gắn bó với nghề.\n\nMình sẽ dùng “rung động” của Át Cốc để soi lại “hoài niệm” trên Sáu Cốc. Mong muốn giữ hòa khí có thể khiến bạn chọn phương án ít gây tranh luận nhất trước khi biết mình có học nổi nhiều năm hay không.\n\nNếu gạt áp lực gia đình sang một bên, bạn còn muốn chọn hướng học ấy không?",
+        "Nếu gia đình vẫn ngăn cản, hãy hỏi điều họ lo nhất là chi phí, cơ hội việc làm hay việc bạn phải xa nhà. Chọn đúng một nỗi lo để cùng kiểm tra, rồi hẹn ngày nói tiếp."
+      ]
+    ],
+    [
+      "shot",
+      "T5-reply"
+    ],
+    [
+      "shot",
+      "T6-landscape"
+    ],
+    [
+      "button",
+      "Thu gọn"
+    ],
+    [
+      "shot",
+      "T7-collapse"
+    ],
+    [
+      "button",
+      "Luận giải"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "T1-drag",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nBA LÁ✦1 / 3\nChọn lá cho “Hiện tại”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "T2-three",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nBA LÁ✦75 LÁ\nChạm vào từng lá để lật\nLật lá tiếp theo\nGom bài & về đầu"
+    },
+    {
+      "n": "T3-flipped",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nBA LÁ✦75 LÁ\nNhững lá bài của bạn\nXem luận giải\nGom bài & về đầu"
+    },
+    {
+      "n": "T4-panel",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nTôi muốn học nhưng gia đình phản đối, nên làm gì?\n\nViệc bạn muốn học và việc gia đình có ủng hộ hay không cần được xem riêng. Nếu trộn hai câu hỏi, áp lực trong nhà rất dễ bị hiểu thành nghi ngờ về ngành học.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nQuá khứ · Tám Gậy (xuôi)\nNhiều chuyển động cùng lúc đòi hỏi phản hồi kịp thời. Nhìn lại cách trình bày kế hoạch học, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Sáu Cốc (xuôi)\nCốc hoa gợi “hoài niệm”. Ký ức ấm áp gợi lại nhu cầu an toàn. Muốn gia đình yên lòng có đang lấn át điều bạn thực sự thích học?\n\nKhả năng phía trước · Át Cốc (xuôi)\nCảm xúc mới cần không gian để hình thành. Nếu nhịp hiện tại tiếp diễn, hãy để ý mong muốn được gia đình ủng hộ.\n\nSáu Cốc là điểm tựa ở vị trí hiện tại. Mình đọc “hoài niệm” trong bối cảnh mong muốn được gia đình ủng hộ. Át Cốc (“rung động”) đặt lại chuyện mong muốn được gia đình ủng hộ ở góc nhìn khác. Tám Gậy (“tăng tốc”) gợi thêm cách trình bày kế hoạch học.\n\nGia đình có thể lo chi phí hoặc đầu ra, trong khi bạn cần biết bản thân có muốn gắn bó với nghề.\n\nMình sẽ dùng “rung động” của Át Cốc để soi lại “hoài niệm” trên Sáu Cốc. Mong muốn giữ hòa khí có thể khiến bạn chọn phương án ít gây tranh luận nhất trước khi biết mình có học nổi nhiều năm hay không.\n\nNếu gạt áp lực gia đình sang một bên, bạn còn muốn chọn hướng học ấy không?\n\n+ Rút thêm\nLưu\nChia sẻ"
+    },
+    {
+      "n": "T5-reply",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nTôi muốn học nhưng gia đình phản đối, nên làm gì?\n\nViệc bạn muốn học và việc gia đình có ủng hộ hay không cần được xem riêng. Nếu trộn hai câu hỏi, áp lực trong nhà rất dễ bị hiểu thành nghi ngờ về ngành học.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nQuá khứ · Tám Gậy (xuôi)\nNhiều chuyển động cùng lúc đòi hỏi phản hồi kịp thời. Nhìn lại cách trình bày kế hoạch học, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Sáu Cốc (xuôi)\nCốc hoa gợi “hoài niệm”. Ký ức ấm áp gợi lại nhu cầu an toàn. Muốn gia đình yên lòng có đang lấn át điều bạn thực sự thích học?\n\nKhả năng phía trước · Át Cốc (xuôi)\nCảm xúc mới cần không gian để hình thành. Nếu nhịp hiện tại tiếp diễn, hãy để ý mong muốn được gia đình ủng hộ.\n\nSáu Cốc là điểm tựa ở vị trí hiện tại. Mình đọc “hoài niệm” trong bối cảnh mong muốn được gia đình ủng hộ. Át Cốc (“rung động”) đặt lại chuyện mong muốn được gia đình ủng hộ ở góc nhìn khác. Tám Gậy (“tăng tốc”) gợi thêm cách trình bày kế hoạch học.\n\nGia đình có thể lo chi phí hoặc đầu ra, trong khi bạn cần biết bản thân có muốn gắn bó với nghề.\n\nMình sẽ dùng “rung động” của Át Cốc để soi lại “hoài niệm” trên Sáu Cốc. Mong muốn giữ hòa khí có thể khiến bạn chọn phương án ít gây tranh luận nhất trước khi biết mình có học nổi nhiều năm hay không.\n\nNếu gạt áp lực gia đình sang một bên, bạn còn muốn chọn hướng học ấy không?\n\nNếu ba mẹ vẫn ngăn cản thì sao?\n\nNếu gia đình vẫn ngăn cản, hãy hỏi điều họ lo nhất là chi phí, cơ hội việc làm hay việc bạn phải xa nhà. Chọn đúng một nỗi lo để cùng kiểm tra, rồi hẹn ngày nói tiếp.\n\n+ Rút thêm\nLưu\nChia sẻ"
+    },
+    {
+      "n": "T6-landscape",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nTôi muốn học nhưng gia đình phản đối, nên làm gì?\n\nViệc bạn muốn học và việc gia đình có ủng hộ hay không cần được xem riêng. Nếu trộn hai câu hỏi, áp lực trong nhà rất dễ bị hiểu thành nghi ngờ về ngành học.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nQuá khứ · Tám Gậy (xuôi)\nNhiều chuyển động cùng lúc đòi hỏi phản hồi kịp thời. Nhìn lại cách trình bày kế hoạch học, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Sáu Cốc (xuôi)\nCốc hoa gợi “hoài niệm”. Ký ức ấm áp gợi lại nhu cầu an toàn. Muốn gia đình yên lòng có đang lấn át điều bạn thực sự thích học?\n\nKhả năng phía trước · Át Cốc (xuôi)\nCảm xúc mới cần không gian để hình thành. Nếu nhịp hiện tại tiếp diễn, hãy để ý mong muốn được gia đình ủng hộ.\n\nSáu Cốc là điểm tựa ở vị trí hiện tại. Mình đọc “hoài niệm” trong bối cảnh mong muốn được gia đình ủng hộ. Át Cốc (“rung động”) đặt lại chuyện mong muốn được gia đình ủng hộ ở góc nhìn khác. Tám Gậy (“tăng tốc”) gợi thêm cách trình bày kế hoạch học.\n\nGia đình có thể lo chi phí hoặc đầu ra, trong khi bạn cần biết bản thân có muốn gắn bó với nghề.\n\nMình sẽ dùng “rung động” của Át Cốc để soi lại “hoài niệm” trên Sáu Cốc. Mong muốn giữ hòa khí có thể khiến bạn chọn phương án ít gây tranh luận nhất trước khi biết mình có học nổi nhiều năm hay không.\n\nNếu gạt áp lực gia đình sang một bên, bạn còn muốn chọn hướng học ấy không?\n\nNếu ba mẹ vẫn ngăn cản thì sao?\n\nNếu gia đình vẫn ngăn cản, hãy hỏi điều họ lo nhất là chi phí, cơ hội việc làm hay việc bạn phải xa nhà. Chọn đúng một nỗi lo để cùng kiểm tra, rồi hẹn ngày nói tiếp.\n\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu"
+    },
+    {
+      "n": "T7-collapse",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\nGom bài & về đầu"
+    }
+  ],
+  "audio": [],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 54473.630211
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 2
+    },
+    {
+      "name": "Frames",
+      "value": 2
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 243
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 229
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 322
+    },
+    {
+      "name": "Resources",
+      "value": 109
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 11
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 2
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 5
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 2
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 12
+    },
+    {
+      "name": "LayoutCount",
+      "value": 34
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 844
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.091622
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.38112
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.121462
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.632439
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000076
+    },
+    {
+      "name": "TaskDuration",
+      "value": 10.6659
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 9.439181
+    },
+    {
+      "name": "ThreadTime",
+      "value": 2.287053
+    },
+    {
+      "name": "ProcessTime",
+      "value": 4.642716
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 9060136
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 12468224
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 54456.480731
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 54456.396782
+    },
+    {
+      "name": "NavigationStart",
+      "value": 54456.184512
+    }
+  ],
+  "external": []
+}

@@ -119,7 +119,7 @@ export function layout(p: Props, W: number, H: number) {
       rows = Math.ceil(n / cols),
       w = Math.min(
         (W * (reading && !small ? 0.52 : 0.85)) / cols / 1.2,
-        (H * (fan ? 0.11 : reading && small ? 0.19 : 0.29)) / rows,
+        (H * (fan ? 0.076 : reading && small ? 0.19 : 0.29)) / rows,
       );
     picked.forEach((d, i) => {
       let row = Math.floor(i / cols),
@@ -154,7 +154,7 @@ export function layout(p: Props, W: number, H: number) {
       add(
         d,
         W * (reading && !small ? 0.304 : 0.5) + x,
-        H * (fan ? 0.246 : reading && small ? 0.27 : 0.515) +
+        H * (fan ? 0.3 : reading && small ? 0.27 : 0.515) +
           (row - (rows - 1) / 2) * w * 1.93,
         w,
         (p.revealed ? p.revealed.includes(d.id) : i < shown) && d.rev
@@ -169,7 +169,34 @@ export function layout(p: Props, W: number, H: number) {
   }
   return poses;
 }
+export function dropAllowed(
+  phase: string,
+  moved: boolean,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+) {
+  if (x < 0 || x > w || y < 0 || y > h) return false;
+  if (!moved) return true;
+  return (
+    phase === "fan" &&
+    Math.abs(x - w / 2) <= w * 0.22 &&
+    Math.abs(y - h * 0.29) <= h * 0.081
+  );
+}
 export function Scene(p: Props) {
+  const flatDrag = useRef<{ x: number; y: number; id: number } | null>(null);
+  useEffect(() => {
+    const cancel = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        flatDrag.current = null;
+        box.current?.classList.remove("aiming");
+      }
+    };
+    window.addEventListener("keydown", cancel);
+    return () => window.removeEventListener("keydown", cancel);
+  }, []);
   const box = useRef<HTMLDivElement>(null),
     state = useRef(p),
     [fail, setFail] = useState(false),
@@ -413,21 +440,43 @@ export function Scene(p: Props) {
       }
     };
     const down = (e: PointerEvent) => {
+      if (!e.isPrimary || e.button !== 0 || drag >= 0) return;
       drag = hit(e);
       if (drag < 0) return;
       downX = e.clientX;
       downY = e.clientY;
       el.setPointerCapture(e.pointerId);
+      if (state.current.phase === "fan") el.classList.add("aiming");
       dirty = true;
     };
     const up = (e: PointerEvent) => {
+      if (!e.isPrimary) return;
+      const rect = el.getBoundingClientRect();
+      const moved = Math.hypot(e.clientX - downX, e.clientY - downY) > 9;
+      const ok = dropAllowed(
+        state.current.phase,
+        moved,
+        e.clientX - rect.left,
+        e.clientY - rect.top,
+        W,
+        H,
+      );
+      el.classList.remove("aiming");
       let id = drag;
       drag = hover = -1;
       dx = dy = 0;
       dirty = true;
-      if (id >= 0 && !p.inspect && e.type === "pointerup")
+      if (ok && id >= 0 && !p.inspect && e.type === "pointerup")
         state.current.act(id);
     };
+    function escape(e: KeyboardEvent) {
+      if (e.key !== "Escape" || drag < 0) return;
+      drag = hover = -1;
+      dx = dy = 0;
+      dirty = true;
+      el.classList.remove("aiming");
+    }
+    window.addEventListener("keydown", escape);
     el.onpointermove = move;
     el.onpointerdown = down;
     el.onpointercancel = up;
@@ -435,6 +484,7 @@ export function Scene(p: Props) {
     frame = requestAnimationFrame(loop);
     return () => {
       alive = false;
+      window.removeEventListener("keydown", escape);
       cancelAnimationFrame(frame);
       el.onpointermove =
         el.onpointerdown =
@@ -473,7 +523,37 @@ export function Scene(p: Props) {
                 ? "url(" + (t.f ? cards[t.id].image : "/back.png") + ")"
                 : "",
           }}
-          onClick={() => p.act(t.id)}
+          onPointerDown={(e) => {
+            if (!e.isPrimary || e.button !== 0 || !(fail || p.light)) return;
+            flatDrag.current = { x: e.clientX, y: e.clientY, id: t.id };
+            e.currentTarget.setPointerCapture(e.pointerId);
+            if (p.phase === "fan") box.current?.classList.add("aiming");
+          }}
+          onPointerCancel={() => {
+            flatDrag.current = null;
+            box.current?.classList.remove("aiming");
+          }}
+          onPointerUp={(e) => {
+            if (!e.isPrimary) return;
+            const d = flatDrag.current;
+            flatDrag.current = null;
+            box.current?.classList.remove("aiming");
+            if (
+              d &&
+              d.id === t.id &&
+              dropAllowed(
+                p.phase,
+                Math.hypot(e.clientX - d.x, e.clientY - d.y) > 9,
+                e.clientX,
+                e.clientY,
+                ...(size as [number, number]),
+              )
+            )
+              p.act(t.id);
+          }}
+          onClick={(e) => {
+            if (!e.detail) p.act(t.id);
+          }}
         />
       ))}
     </div>

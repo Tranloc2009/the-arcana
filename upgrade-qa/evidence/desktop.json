@@ -1,0 +1,2178 @@
+{
+  "date": "2026-12-12T06:34:35.436Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {},
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "[.WebGL-0x2dc400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x2dc400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x2dc400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x2dc400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/pack.worker-DlimtmC3.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "shot",
+      "01-home"
+    ],
+    [
+      "db-new",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 0,
+        "messages": 0,
+        "preferences": 0,
+        "sessionContexts": 0,
+        "sessions": 0
+      }
+    ],
+    [
+      "button",
+      "Nhật ký"
+    ],
+    [
+      "shot",
+      "02-empty"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "shot",
+      "03-spreads"
+    ],
+    [
+      "button",
+      "Dữ liệu lưu trên thiết bị"
+    ],
+    [
+      "shot",
+      "04-ready"
+    ],
+    [
+      "button",
+      "Kiểm tra và xin lưu bền vững"
+    ],
+    [
+      "shot",
+      "05-storage"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "offline",
+      true
+    ],
+    [
+      "shot",
+      "06-question"
+    ],
+    [
+      "button",
+      "Âm thanh"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "shot",
+      "07-deck"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "shot",
+      "08-motion"
+    ],
+    [
+      "shot",
+      "09-cut3"
+    ],
+    [
+      "button",
+      "Chia 2 chồng"
+    ],
+    [
+      "shot",
+      "10-cut2"
+    ],
+    [
+      "shot",
+      "11-rejoined"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "shot",
+      "12-fan"
+    ],
+    [
+      "shot",
+      "13-hover"
+    ],
+    [
+      "shot",
+      "14-drag"
+    ],
+    [
+      "shot",
+      "15-picked"
+    ],
+    [
+      "shot",
+      "16-facedown"
+    ],
+    [
+      "shot",
+      "17-last-first"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "shot",
+      "18-revealed"
+    ],
+    [
+      "shot",
+      "19-inspect"
+    ],
+    [
+      "shot",
+      "20-rotate"
+    ],
+    [
+      "button",
+      "Đóng lá"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "21-reading"
+    ],
+    [
+      "answer",
+      "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    ],
+    [
+      "button",
+      "Thu gọn"
+    ],
+    [
+      "shot",
+      "22-folded"
+    ],
+    [
+      "button",
+      "Luận giải"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Sao lúc thì thân thiết lúc thì lạnh nhạt vậy?",
+      "Chưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Hai lá cuối có mâu thuẫn nhau không?",
+      "Hai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Nói rõ hơn về điều bạn vừa giải thích.",
+      "Có thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tôi có nên chờ không?",
+      "Một lời hẹn có mốc rõ ràng khác với việc để ngỏ vô thời hạn. Nếu chọn chờ, hãy đặt một mốc để nhìn lại và xác định hành động nào sẽ khiến bạn đổi ý. Bạn đang chờ một điều họ đã hứa hay một khả năng bạn hy vọng sẽ xảy ra?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tóm tắt giúp tôi",
+      "Ba Kiếm là điểm chính. Bạn nhận ra dấu hiệu nào của “tổn thương” khi nhìn lại khoảng cách giữa lời nói và cách bạn hiểu? Để ý lần kế tiếp ai là người biến lời hẹn thành thời gian và địa điểm cụ thể."
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tóm tắt giúp tôi",
+      "Bốn Kiếm — bồn chồn • Ba Kiếm — tổn thương • Nữ Tư Tế — nhiễu động. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tại sao lá The Moon xuất hiện?",
+      "Lá bạn nhắc tới chưa xuất hiện trong phiên này."
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tôi đang hỏi về một người khác, bạn hiểu không?",
+      "Mình sẽ tách người mới khỏi câu chuyện trước. Giữa bạn và người này vừa có chuyện gì khiến bạn muốn hỏi?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Thủ đô nước Pháp là gì?",
+      "Câu hỏi này nằm ngoài phạm vi diễn giải Tarot."
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tôi có chắc chắn đậu trường này không?",
+      "Mình không thể xác định kết quả, danh tính, ngày cụ thể hay quyết định thay bạn. Hãy kiểm tra thông tin thực tế từ nguồn có thẩm quyền."
+    ],
+    [
+      "shot",
+      "23-chat"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "saved",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 1,
+        "messages": 1,
+        "preferences": 0,
+        "sessionContexts": 1,
+        "sessions": 1
+      }
+    ],
+    [
+      "shot",
+      "24-saved"
+    ],
+    [
+      "button",
+      "Chia sẻ"
+    ],
+    [
+      "shot",
+      "25-share-1920"
+    ],
+    [
+      "button",
+      "Lưu ảnh PNG"
+    ],
+    [
+      "shot",
+      "25-share-1350"
+    ],
+    [
+      "button",
+      "Lưu ảnh PNG"
+    ],
+    [
+      "shot",
+      "25-share-1080"
+    ],
+    [
+      "button",
+      "Lưu ảnh PNG"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Nhật ký"
+    ],
+    [
+      "shot",
+      "26-journal"
+    ],
+    [
+      "note-found",
+      1
+    ],
+    [
+      "button",
+      "/Người ta lúc/"
+    ],
+    [
+      "resumed",
+      11,
+      "Ghi chú thử nghiệm • 247"
+    ],
+    [
+      "shot",
+      "27-resume"
+    ],
+    [
+      "button",
+      "Thư viện"
+    ],
+    [
+      "shot",
+      "28-library"
+    ],
+    [
+      "library",
+      78
+    ],
+    [
+      "shot",
+      "29-search"
+    ],
+    [
+      "shot",
+      "30-moon"
+    ],
+    [
+      "button",
+      "Đóng lá"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "shot",
+      "31-home"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "01-home",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị"
+    },
+    {
+      "n": "02-empty",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nNhật ký\nTất cả\nTình yêu\nNgười yêu tương lai\nMối quan hệ\nHọc tập\nSự nghiệp\nTài chính\nGia đình\nTình bạn\nBản thân\nHằng ngày\nXuất JSON\nNhập JSON\n\nChưa có phiên nào được lưu."
+    },
+    {
+      "n": "03-spreads",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nKiểu trải bài\nBa lá\n3 lá ✓\nMột lá\n1 lá\nTình yêu\n4 lá\nNgười yêu tương lai\n3 lá\nHọc tập\n3 lá\nSự nghiệp\n3 lá\nTài chính\n3 lá\nCó hay không\n3 lá\nCeltic Cross\n10 lá\nTự do\n4 lá"
+    },
+    {
+      "n": "04-ready",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nCài đặt\n\nTHE ARCANA diễn giải Tarot bằng quy tắc trên thiết bị để bạn suy ngẫm. Bài không thể tiên tri hay đọc suy nghĩ.\n\nPhong cách\nDịu dàng\nHuyền bí\nTrực tiếp\nLạc quan\nPhân tích\nĐộ dài\nNgắn gọn\nTiêu chuẩn\nChuyên sâu\nCho phép bài ngược từ phiên sau\nChế độ nhẹ\nPhiên riêng tư (chọn ở màn hình đầu)\nÂm thanh đang tắt\nGió đêm\nNến\nMưa\nGiấy\nKho tri thức · Tích hợp sẵn\n\nSẵn sàng sử dụng offline · 94/94 tệp · khoảng 11 MB\n\nKiểm tra và xin lưu bền vững\n\nDữ liệu trình duyệt có thể bị xóa và không được ứng dụng mã hóa. Hãy sao lưu nhật ký.\n\nXóa dữ liệu cá nhân"
+    },
+    {
+      "n": "05-storage",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nCài đặt\n\nTHE ARCANA diễn giải Tarot bằng quy tắc trên thiết bị để bạn suy ngẫm. Bài không thể tiên tri hay đọc suy nghĩ.\n\nPhong cách\nDịu dàng\nHuyền bí\nTrực tiếp\nLạc quan\nPhân tích\nĐộ dài\nNgắn gọn\nTiêu chuẩn\nChuyên sâu\nCho phép bài ngược từ phiên sau\nChế độ nhẹ\nPhiên riêng tư (chọn ở màn hình đầu)\nÂm thanh đang tắt\nGió đêm\nNến\nMưa\nGiấy\nKho tri thức · Tích hợp sẵn\n\nSẵn sàng sử dụng offline · 94/94 tệp · khoảng 11 MB\n\nKiểm tra và xin lưu bền vững\n\nDữ liệu trình duyệt có thể bị xóa và không được ứng dụng mã hóa. Hãy sao lưu nhật ký.\n\nXóa dữ liệu cá nhân\nĐã dùng 13 MB · Chưa cấp quyền lưu bền vững"
+    },
+    {
+      "n": "06-question",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n73/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị"
+    },
+    {
+      "n": "07-deck",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦78 LÁ\nXào bộ bài\nXào tay\nXào xen kẽ\nGom bài & về đầu"
+    },
+    {
+      "n": "08-motion",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦78 LÁ\nĐang xào bài…\nGom bài & về đầu"
+    },
+    {
+      "n": "09-cut3",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦78 LÁ\nChọn chồng bài đặt lên trên\nChia 2 chồng\nCắt bài\nGom bài & về đầu"
+    },
+    {
+      "n": "10-cut2",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦78 LÁ\nChọn chồng bài đặt lên trên\nChia 3 chồng\nCắt bài\nGom bài & về đầu"
+    },
+    {
+      "n": "11-rejoined",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦78 LÁ\nBộ bài đã sẵn sàng\nTrải ra bàn\nGom bài & về đầu"
+    },
+    {
+      "n": "12-fan",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦0 / 3\nChọn lá cho “Quá khứ”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "13-hover",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦0 / 3\nChọn lá cho “Quá khứ”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "14-drag",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦0 / 3\nChọn lá cho “Quá khứ”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "15-picked",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦1 / 3\nChọn lá cho “Hiện tại”\n\nChạm hoặc kéo lá vào ô vàng\n\nGom bài & về đầu"
+    },
+    {
+      "n": "16-facedown",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦75 LÁ\nChạm vào từng lá để lật\nLật lá tiếp theo\nGom bài & về đầu"
+    },
+    {
+      "n": "17-last-first",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦75 LÁ\nChạm vào từng lá để lật\nLật lá tiếp theo\nGom bài & về đầu"
+    },
+    {
+      "n": "18-revealed",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦75 LÁ\nNhững lá bài của bạn\nXem luận giải\nGom bài & về đầu"
+    },
+    {
+      "n": "19-inspect",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦75 LÁ\nNhững lá bài của bạn\nXem luận giải\nGom bài & về đầu\nBốn Kiếm\nFour of Swords · người nằm nghỉ · Kiếm Khí\n\nXuôi · Một quãng nghỉ giúp suy nghĩ bớt ồn ào.\n\nNgược · Cơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy.\n\nTắt thông báo trong một khoảng nghỉ ngắn.\n\nChủ đề · tĩnh dưỡng / bồn chồn"
+    },
+    {
+      "n": "20-rotate",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦75 LÁ\nNhững lá bài của bạn\nXem luận giải\nGom bài & về đầu\nBốn Kiếm\nFour of Swords · người nằm nghỉ · Kiếm Khí\n\nXuôi · Một quãng nghỉ giúp suy nghĩ bớt ồn ào.\n\nNgược · Cơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy.\n\nTắt thông báo trong một khoảng nghỉ ngắn.\n\nChủ đề · tĩnh dưỡng / bồn chồn"
+    },
+    {
+      "n": "21-reading",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu"
+    },
+    {
+      "n": "22-folded",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\nGom bài & về đầu"
+    },
+    {
+      "n": "23-chat",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "24-saved",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "25-share-1920",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "25-share-1350",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "25-share-1080",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "26-journal",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nNhật ký\nTất cả\nTình yêu\nNgười yêu tương lai\nMối quan hệ\nHọc tập\nSự nghiệp\nTài chính\nGia đình\nTình bạn\nBản thân\nHằng ngày\nXuất JSON\nNhập JSON\n2026-12-12 · Người ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?"
+    },
+    {
+      "n": "27-resume",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "28-library",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "29-search",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "30-moon",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta lúc thì quan tâm tui, lúc thì lạnh nhạt, vậy có thích tui không?\n\nMột lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Bốn Kiếm (ngược)\nCơ thể dừng lại nhưng tâm trí có thể vẫn đang chạy. Nhìn lại khoảng cách giữa lời nói và cách bạn hiểu, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nHiện tại · Ba Kiếm (xuôi)\nTim xuyên kiếm gợi “tổn thương”. Một sự thật khó nghe cần thời gian để tiêu hóa. Ở đây, mình chú ý đến khoảng cách giữa lời nói và cách bạn hiểu.\n\nKhả năng phía trước · Nữ Tư Tế (ngược)\nQuá nhiều lời bàn có thể lấn át cảm nhận ban đầu. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nBa Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “tổn thương” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Bốn Kiếm (“bồn chồn”) đặt lại chuyện khoảng cách giữa lời nói và cách bạn hiểu ở góc nhìn khác. Nữ Tư Tế (“nhiễu động”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Nữ Tư Tế, chiều xuôi của Ba Kiếm khiến mình muốn kiểm tra “tổn thương” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?\n\nSao lúc thì thân thiết lúc thì lạnh nhạt vậy?\n\nChưa thể biết lý do họ thay đổi nhịp liên lạc. Thử phân biệt lúc họ trả lời nhiệt tình với lúc họ tự tìm đến bạn. Bạn thấy sự lạnh nhạt xuất hiện sau sự kiện nào hay vào những ngày họ bận?\n\nHai lá cuối có mâu thuẫn nhau không?\n\nHai lá có thể cùng đúng vì chúng soi hai mặt khác nhau. Ba Kiếm (hiện tại) gợi chủ đề “tổn thương”, còn Nữ Tư Tế (khả năng phía trước) hướng đến “nhiễu động”. Điều bạn coi trọng nhất có được giữ lại trong lựa chọn ấy không?\n\nNói rõ hơn về điều bạn vừa giải thích.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ. Khi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp"
+    },
+    {
+      "n": "31-home",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nTiếp tục phiên\nKhông gian ASMR\nDữ liệu lưu trên thiết bị"
+    }
+  ],
+  "audio": [
+    {
+      "contextId": "3cfd6742-12e6-447e-8db8-2cd554aa387c",
+      "contextType": "realtime",
+      "contextState": "suspended",
+      "callbackBufferSize": 480,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 48000,
+      "renderQuantumSize": 128
+    },
+    "AudioDestination",
+    {
+      "contextId": "3cfd6742-12e6-447e-8db8-2cd554aa387c",
+      "contextType": "realtime",
+      "contextState": "running",
+      "callbackBufferSize": 480,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 48000,
+      "renderQuantumSize": 128
+    },
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter"
+  ],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 54446.215329
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 673
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 741
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 813
+    },
+    {
+      "name": "Resources",
+      "value": 98
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 5
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 1
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 2
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 333
+    },
+    {
+      "name": "LayoutCount",
+      "value": 23
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 167
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.032437
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.067266
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.062766
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.243177
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000041
+    },
+    {
+      "name": "TaskDuration",
+      "value": 2.58918
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 2.183493
+    },
+    {
+      "name": "ThreadTime",
+      "value": 0.810235
+    },
+    {
+      "name": "ProcessTime",
+      "value": 10.786316
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 13750808
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 29655040
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 54438.460416
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 54438.06837
+    },
+    {
+      "name": "NavigationStart",
+      "value": 54438.019537
+    }
+  ],
+  "external": []
+}

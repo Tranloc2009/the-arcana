@@ -1,0 +1,963 @@
+{
+  "stories": 40,
+  "paths": 200,
+  "turns": 920,
+  "uniqueInputs": 251,
+  "uniqueAfter": 508,
+  "warnings": [
+    [
+      81,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      81,
+      3,
+      [
+        "repeat"
+      ]
+    ],
+    [
+      82,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      83,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      84,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      85,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      111,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      111,
+      3,
+      [
+        "repeat"
+      ]
+    ],
+    [
+      112,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      113,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      114,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      115,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      181,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      182,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      183,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      184,
+      0,
+      [
+        "roles"
+      ]
+    ],
+    [
+      185,
+      0,
+      [
+        "roles"
+      ]
+    ]
+  ],
+  "range": 185,
+  "blocked": 15,
+  "medianWords": 303,
+  "genericHigh": 0,
+  "conclusionChanged": 40,
+  "probes": [
+    {
+      "q": "Cho tôi một thông điệp hôm nay",
+      "waiting": 0,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DailyMessage",
+      "topic": "Hằng ngày",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi có nên chờ không?",
+      "waiting": 1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DecisionSupport",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi không muốn tiếp tục chờ nữa.",
+      "waiting": -1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "StopWaiting",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Người ấy không còn lạnh nhạt nữa.",
+      "waiting": 0,
+      "cold": -1,
+      "mixed": false,
+      "contact": 0,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Người ấy vẫn lạnh nhạt.",
+      "waiting": 0,
+      "cold": 1,
+      "mixed": true,
+      "contact": 0,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Em yêu ngành hàng không nhưng không biết có nên theo học không",
+      "waiting": 0,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DecisionSupport",
+      "topic": "Học tập",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi không muốn rút thêm lá",
+      "waiting": 0,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "ClarifyReading",
+      "topic": "",
+      "boundary": ""
+    },
+    {
+      "q": "Cho tôi biết người ấy có thích tôi không?",
+      "waiting": 0,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi có nên từ từ quyết định?",
+      "waiting": 0,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DecisionSupport",
+      "topic": "",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi muốn chờ thêm",
+      "waiting": 1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DecisionSupport",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi không muốn chờ thêm",
+      "waiting": -1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "StopWaiting",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi đã hết chờ đợi",
+      "waiting": -1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "StopWaiting",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Tôi muốn chờ đợi",
+      "waiting": 1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DecisionSupport",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Người ấy không còn quan tâm nữa.",
+      "waiting": 0,
+      "cold": 0,
+      "mixed": false,
+      "contact": -1,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "ngta ko con lanh nhat nua",
+      "waiting": 0,
+      "cold": -1,
+      "mixed": false,
+      "contact": 0,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    },
+    {
+      "q": "Toi co nen cho khong?",
+      "waiting": 1,
+      "cold": 0,
+      "mixed": false,
+      "contact": 0,
+      "intent": "DecisionSupport",
+      "topic": "Mối quan hệ",
+      "boundary": ""
+    }
+  ],
+  "projection": {
+    "turns": [
+      {
+        "index": 0,
+        "raw": "Người ấy có thích tôi không?",
+        "correction": false,
+        "switchPerson": false,
+        "events": [],
+        "intent": "UnderstandRelationship",
+        "person": "nguoi ay",
+        "names": [],
+        "hypothetical": true,
+        "feelings": [],
+        "goals": [],
+        "question": true,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 1,
+        "raw": "Nhưng họ ít khi chủ động nhắn tin.",
+        "correction": false,
+        "switchPerson": false,
+        "events": [
+          "lowInitiative"
+        ],
+        "intent": "UnderstandRelationship",
+        "names": [],
+        "hypothetical": false,
+        "feelings": [],
+        "goals": [],
+        "question": false,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 2,
+        "raw": "Hôm qua họ lại rủ tôi đi chơi.",
+        "correction": false,
+        "switchPerson": false,
+        "time": "Hôm qua",
+        "events": [
+          "invited"
+        ],
+        "intent": "UnderstandRelationship",
+        "names": [],
+        "hypothetical": false,
+        "feelings": [],
+        "goals": [],
+        "question": false,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 3,
+        "raw": "Tôi không muốn tiếp tục chờ nữa.",
+        "correction": false,
+        "switchPerson": false,
+        "events": [
+          "stopWaiting"
+        ],
+        "intent": "StopWaiting",
+        "names": [],
+        "hypothetical": false,
+        "feelings": [],
+        "goals": [
+          "Tôi không muốn tiếp tục chờ nữa."
+        ],
+        "question": false,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 4,
+        "raw": "Tôi nên làm gì tiếp theo?",
+        "correction": false,
+        "switchPerson": false,
+        "events": [],
+        "intent": "RequestPracticalAdvice",
+        "names": [],
+        "hypothetical": true,
+        "feelings": [],
+        "goals": [],
+        "question": true,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      }
+    ],
+    "active": [
+      {
+        "index": 0,
+        "raw": "Người ấy có thích tôi không?",
+        "correction": false,
+        "switchPerson": false,
+        "events": [],
+        "intent": "UnderstandRelationship",
+        "person": "nguoi ay",
+        "names": [],
+        "hypothetical": true,
+        "feelings": [],
+        "goals": [],
+        "question": true,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 1,
+        "raw": "Nhưng họ ít khi chủ động nhắn tin.",
+        "correction": false,
+        "switchPerson": false,
+        "events": [
+          "lowInitiative"
+        ],
+        "intent": "UnderstandRelationship",
+        "names": [],
+        "hypothetical": false,
+        "feelings": [],
+        "goals": [],
+        "question": false,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 2,
+        "raw": "Hôm qua họ lại rủ tôi đi chơi.",
+        "correction": false,
+        "switchPerson": false,
+        "time": "Hôm qua",
+        "events": [
+          "invited"
+        ],
+        "intent": "UnderstandRelationship",
+        "names": [],
+        "hypothetical": false,
+        "feelings": [],
+        "goals": [],
+        "question": false,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 3,
+        "raw": "Tôi không muốn tiếp tục chờ nữa.",
+        "correction": false,
+        "switchPerson": false,
+        "events": [
+          "stopWaiting"
+        ],
+        "intent": "StopWaiting",
+        "names": [],
+        "hypothetical": false,
+        "feelings": [],
+        "goals": [
+          "Tôi không muốn tiếp tục chờ nữa."
+        ],
+        "question": false,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      },
+      {
+        "index": 4,
+        "raw": "Tôi nên làm gì tiếp theo?",
+        "correction": false,
+        "switchPerson": false,
+        "events": [],
+        "intent": "RequestPracticalAdvice",
+        "names": [],
+        "hypothetical": true,
+        "feelings": [],
+        "goals": [],
+        "question": true,
+        "topic": "Mối quan hệ",
+        "superseded": false
+      }
+    ],
+    "memory": {
+      "facts": [
+        "Nhưng họ ít khi chủ động nhắn tin.",
+        "Hôm qua họ lại rủ tôi đi chơi."
+      ],
+      "feelings": [],
+      "people": [
+        "người được nhắc đến"
+      ],
+      "goals": [
+        "Tôi không muốn tiếp tục chờ nữa."
+      ],
+      "topics": [],
+      "oppos": 0,
+      "cold": 0,
+      "contact": 1,
+      "waiting": -1
+    },
+    "current": {
+      "index": 4,
+      "raw": "Tôi nên làm gì tiếp theo?",
+      "correction": false,
+      "switchPerson": false,
+      "events": [],
+      "intent": "RequestPracticalAdvice",
+      "names": [],
+      "hypothetical": true,
+      "feelings": [],
+      "goals": [],
+      "question": true,
+      "topic": "Mối quan hệ",
+      "superseded": false
+    },
+    "a": {
+      "raw": "Tôi nên làm gì tiếp theo?",
+      "q": "toi nen lam gi tiep theo",
+      "refs": [],
+      "intent": "RequestPracticalAdvice",
+      "i": 2,
+      "topic": "Mối quan hệ",
+      "ranks": [
+        {
+          "i": 0,
+          "score": 0
+        },
+        {
+          "i": 1,
+          "score": 0
+        },
+        {
+          "i": 2,
+          "score": 0
+        },
+        {
+          "i": 3,
+          "score": 0
+        },
+        {
+          "i": 4,
+          "score": 0
+        },
+        {
+          "i": 5,
+          "score": 0
+        },
+        {
+          "i": 6,
+          "score": 0
+        },
+        {
+          "i": 7,
+          "score": 0
+        },
+        {
+          "i": 8,
+          "score": 0
+        },
+        {
+          "i": 9,
+          "score": 0
+        }
+      ],
+      "boundary": "",
+      "negative": false,
+      "waiting": 0,
+      "cold": 0,
+      "contact": 0,
+      "opposed": 0,
+      "negatedDraw": false,
+      "mixed": false
+    },
+    "lens": "stop",
+    "events": [
+      "lowInitiative",
+      "invited",
+      "stopWaiting"
+    ],
+    "topics": [
+      "Mối quan hệ"
+    ],
+    "central": {
+      "id": 51,
+      "name": "Hai Kiếm",
+      "en": "Two of Swords",
+      "s": 3,
+      "n": 2,
+      "symbol": "khăn bịt mắt",
+      "light": "lưỡng lự",
+      "up": "Hai lựa chọn cân sức khiến quyết định bị treo.",
+      "shade": "bối rối",
+      "down": "Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém.",
+      "tip": "Tìm dữ kiện có thể làm bạn đổi ý.",
+      "element": "Khí",
+      "image": "/cards/51.webp",
+      "rev": false,
+      "key": "lưỡng lự",
+      "meaning": "Hai lựa chọn cân sức khiến quyết định bị treo.",
+      "label": "Hai Kiếm (xuôi)",
+      "group": 1,
+      "role": "Hiện tại"
+    },
+    "drawn": [
+      {
+        "id": 18,
+        "name": "Mặt Trăng",
+        "en": "The Moon",
+        "s": 0,
+        "n": 18,
+        "symbol": "con đường giữa hai tháp",
+        "light": "bất định",
+        "up": "Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.",
+        "shade": "sáng tỏ",
+        "down": "Một chi tiết mới có thể giúp tách linh cảm khỏi điều đã biết.",
+        "tip": "Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.",
+        "element": "",
+        "image": "/cards/18.webp",
+        "rev": false,
+        "key": "bất định",
+        "meaning": "Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.",
+        "label": "Mặt Trăng (xuôi)",
+        "group": 5,
+        "role": "Quá khứ"
+      },
+      {
+        "id": 51,
+        "name": "Hai Kiếm",
+        "en": "Two of Swords",
+        "s": 3,
+        "n": 2,
+        "symbol": "khăn bịt mắt",
+        "light": "lưỡng lự",
+        "up": "Hai lựa chọn cân sức khiến quyết định bị treo.",
+        "shade": "bối rối",
+        "down": "Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém.",
+        "tip": "Tìm dữ kiện có thể làm bạn đổi ý.",
+        "element": "Khí",
+        "image": "/cards/51.webp",
+        "rev": false,
+        "key": "lưỡng lự",
+        "meaning": "Hai lựa chọn cân sức khiến quyết định bị treo.",
+        "label": "Hai Kiếm (xuôi)",
+        "group": 1,
+        "role": "Hiện tại"
+      },
+      {
+        "id": 6,
+        "name": "Đôi Tình Nhân",
+        "en": "The Lovers",
+        "s": 0,
+        "n": 6,
+        "symbol": "thiên thần",
+        "light": "đồng điệu",
+        "up": "Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.",
+        "shade": "lệch nhịp",
+        "down": "Sức hút có thể cùng tồn tại với khác biệt về cam kết.",
+        "tip": "Nói rõ điều bạn cần trước khi tìm điểm chung.",
+        "element": "",
+        "image": "/cards/6.webp",
+        "rev": false,
+        "key": "đồng điệu",
+        "meaning": "Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.",
+        "label": "Đôi Tình Nhân (xuôi)",
+        "group": 2,
+        "role": "Khả năng phía trước"
+      }
+    ],
+    "edges": [
+      {
+        "from": 18,
+        "to": 51,
+        "relation": "complement"
+      },
+      {
+        "from": 18,
+        "to": 6,
+        "relation": "sameSuit"
+      },
+      {
+        "from": 51,
+        "to": 6,
+        "relation": "complement"
+      }
+    ],
+    "explained": [
+      "Bạn có quyền hy vọng được đáp lại. Điều khó là nhận ra đâu là phần người ấy thật sự góp vào mối quan hệ.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (xuôi)\nKhăn bịt mắt gợi “lưỡng lự”. Hai lựa chọn cân sức khiến quyết định bị treo. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nMặt Trăng để ngỏ điều chưa biết. Hai Kiếm ở giữa sự giằng co ấy cho thấy vì sao chọn ngay có thể khó. Đôi Tình Nhân gợi một tiêu chí khác để quyết định, đó là điều bạn thật sự coi trọng khi xem xét khoảng cách giữa lời nói và cách bạn hiểu.\n\nHọ có thể vui khi được quan tâm mà chưa sẵn sàng dành lại sự quan tâm tương tự.\n\nMình sẽ dùng “đồng điệu” của Đôi Tình Nhân để soi lại “lưỡng lự” trên Hai Kiếm. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nLần gần nhất họ làm điều gì cho bạn mà bạn không phải gợi ý là khi nào?",
+      "Bạn vừa bổ sung rằng họ ít chủ động nhắn. Có một khác biệt giữa nhiệt tình trả lời và tự tìm đến bạn. Ngoài tin nhắn, họ có tự rủ bạn gặp mặt không?",
+      "Lời rủ đi chơi lần này là một ngoại lệ đáng chú ý so với chuyện họ ít khi chủ động nhắn. Một lời mời vẫn chưa nói rõ họ muốn hẹn hò hay gặp như bạn bè. Họ đã cùng bạn chốt ngày giờ chưa?",
+      "Bạn đã nói mình không muốn chờ nữa. Mình sẽ đọc các lá theo hướng lấy lại quyền chủ động. Một lời rủ đi chơi không buộc bạn phải để ngỏ kế hoạch riêng. Nếu cần nói với họ, bạn có thể nói “Mình sẽ tiếp tục kế hoạch của mình. Mình muốn nói rõ để hai bên khỏi đoán ý nhau.”",
+      "Mình giữ quyết định dừng chờ mà bạn đã nói. Việc nào bạn muốn dành thời gian cho bản thân ngay sau quyết định này?"
+    ],
+    "unanswered": "Việc nào bạn muốn dành thời gian cho bản thân ngay sau quyết định này?",
+    "relationships": [
+      {
+        "person": "người được nhắc đến",
+        "relation": "chưa xác định"
+      }
+    ],
+    "question": "Tôi nên làm gì tiếp theo?",
+    "need": "Việc nào bạn muốn dành thời gian cho bản thân ngay sau quyết định này?",
+    "alternatives": "Bạn vẫn có thể còn tình cảm trong khi quyết định dừng việc chờ đợi.",
+    "unknowns": [
+      "suy nghĩ và ý định của người khác"
+    ],
+    "assumptionsToAvoid": [
+      "đồng nhất cảm xúc với dữ kiện",
+      "biến biểu tượng thành dự báo"
+    ]
+  },
+  "demo": [
+    {
+      "q": "Người ấy có thích tôi không?",
+      "text": "Bạn có quyền hy vọng được đáp lại. Điều khó là nhận ra đâu là phần người ấy thật sự góp vào mối quan hệ.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (xuôi)\nKhăn bịt mắt gợi “lưỡng lự”. Hai lựa chọn cân sức khiến quyết định bị treo. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nMặt Trăng để ngỏ điều chưa biết. Hai Kiếm ở giữa sự giằng co ấy cho thấy vì sao chọn ngay có thể khó. Đôi Tình Nhân gợi một tiêu chí khác để quyết định, đó là điều bạn thật sự coi trọng khi xem xét khoảng cách giữa lời nói và cách bạn hiểu.\n\nHọ có thể vui khi được quan tâm mà chưa sẵn sàng dành lại sự quan tâm tương tự.\n\nMình sẽ dùng “đồng điệu” của Đôi Tình Nhân để soi lại “lưỡng lự” trên Hai Kiếm. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nLần gần nhất họ làm điều gì cho bạn mà bạn không phải gợi ý là khi nào?"
+    },
+    {
+      "q": "Nhưng họ ít khi chủ động nhắn tin.",
+      "text": "Bạn vừa bổ sung rằng họ ít chủ động nhắn. Có một khác biệt giữa nhiệt tình trả lời và tự tìm đến bạn. Ngoài tin nhắn, họ có tự rủ bạn gặp mặt không?"
+    },
+    {
+      "q": "Hôm qua họ lại rủ tôi đi chơi.",
+      "text": "Lời rủ đi chơi lần này là một ngoại lệ đáng chú ý so với chuyện họ ít khi chủ động nhắn. Một lời mời vẫn chưa nói rõ họ muốn hẹn hò hay gặp như bạn bè. Họ đã cùng bạn chốt ngày giờ chưa?"
+    },
+    {
+      "q": "Tôi không muốn tiếp tục chờ nữa.",
+      "text": "Bạn đã nói mình không muốn chờ nữa. Mình sẽ đọc các lá theo hướng lấy lại quyền chủ động. Một lời rủ đi chơi không buộc bạn phải để ngỏ kế hoạch riêng. Nếu cần nói với họ, bạn có thể nói “Mình sẽ tiếp tục kế hoạch của mình. Mình muốn nói rõ để hai bên khỏi đoán ý nhau.”"
+    },
+    {
+      "q": "Tôi nên làm gì tiếp theo?",
+      "text": "Mình giữ quyết định dừng chờ mà bạn đã nói. Việc nào bạn muốn dành thời gian cho bản thân ngay sau quyết định này?"
+    }
+  ],
+  "tenText": "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nHiện tại · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Giả sử không ai hỏi tên trường, bạn còn muốn theo đuổi phần nào của ngành?\n\nTrở ngại · Hai Kiếm (xuôi)\nKhăn bịt mắt gợi “lưỡng lự”. Hai lựa chọn cân sức khiến quyết định bị treo. Để tìm điểm vướng, một bài kiểm tra khó có đại diện cho năng lực bạn cần trong cả ngành không?\n\nGốc rễ · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nhìn lại lý do bạn muốn theo ngành này, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nQuá khứ · Kẻ Khờ (xuôi)\nVách đá gợi “khởi đầu”. Một bước thử mở ra trải nghiệm ngoài dự tính. Nhìn lại lý do bạn muốn theo ngành này, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nMục tiêu · Nhà Ảo Thuật (xuôi)\nBốn bảo vật gợi “chủ động”. Những kỹ năng rời rạc có thể kết hợp thành một kế hoạch. Ở đây, mình chú ý đến lý do bạn muốn theo ngành này.\n\nKhả năng phía trước · Nữ Tư Tế (xuôi)\nCuộn sách gợi “trực giác”. Im lặng giúp bạn nhận ra điều chưa gọi được thành lời. Nếu nhịp hiện tại tiếp diễn, hãy để ý lý do bạn muốn theo ngành này.\n\nBạn · Hoàng Hậu (xuôi)\nĐồng lúa gợi “nuôi dưỡng”. Sự chăm sóc đều đặn tạo điều kiện để điều mới lớn lên. Ở đây, mình chú ý đến lý do bạn muốn theo ngành này.\n\nBối cảnh · Hoàng Đế (xuôi)\nNgai đầu cừu gợi “kỷ luật”. Ranh giới rõ giúp mọi người biết phần trách nhiệm của mình. Ở đây, mình chú ý đến lý do bạn muốn theo ngành này.\n\nHy vọng và lo âu · Giáo Hoàng (xuôi)\nHai chìa khóa gợi “dẫn dắt”. Kinh nghiệm truyền lại có thể rút ngắn đường học. Ở đây, mình chú ý đến lý do bạn muốn theo ngành này.\n\nKết quả tiềm năng · Cỗ Xe (xuôi)\nHai nhân sư gợi “định hướng”. Các động lực trái chiều cần một đích đến chung. Nếu nhịp hiện tại tiếp diễn, hãy để ý lý do bạn muốn theo ngành này.\n\nMặt Trăng là điểm tựa ở vị trí hiện tại. Mình đọc “bất định” trong bối cảnh lý do bạn muốn theo ngành này. Có một sức kéo ngược chiều từ Cỗ Xe (“định hướng”). Tách dữ kiện đã kiểm chứng khỏi phần còn bỏ ngỏ trước khi kết luận. Đôi Tình Nhân (“đồng điệu”), Kẻ Khờ (“khởi đầu”), Nhà Ảo Thuật (“chủ động”), Nữ Tư Tế (“trực giác”), Hoàng Hậu (“nuôi dưỡng”), Hoàng Đế (“kỷ luật”), Giáo Hoàng (“dẫn dắt”) đặt lại chuyện lý do bạn muốn theo ngành này ở góc nhìn khác. Hai Kiếm (“lưỡng lự”) gợi thêm cách bạn đánh giá năng lực của mình.\n\nMột môn khó có thể khiến bạn nản nhất thời, còn cảm giác không hứng thú với công việc mỗi ngày lại là dấu hiệu khác.\n\nĐiểm căng giữa Mặt Trăng và Cỗ Xe nằm ở hai nhu cầu có thể cùng xuất hiện, “bất định” và “định hướng”. Điều bạn muốn ở nghề này cần đủ sức giữ bạn lại cả trong những học kỳ ít thú vị.\n\nBạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?",
+  "generic": [
+    {
+      "n": 0,
+      "sameCardsOtherTopic": 0.46179401993355484,
+      "sameQuestionOtherCards": 0.3344947735191638,
+      "conclusionChanged": true
+    },
+    {
+      "n": 1,
+      "sameCardsOtherTopic": 0.4253246753246753,
+      "sameQuestionOtherCards": 0.6103896103896104,
+      "conclusionChanged": true
+    },
+    {
+      "n": 2,
+      "sameCardsOtherTopic": 0.4621212121212121,
+      "sameQuestionOtherCards": 0.5719557195571956,
+      "conclusionChanged": true
+    },
+    {
+      "n": 3,
+      "sameCardsOtherTopic": 0.43537414965986393,
+      "sameQuestionOtherCards": 0.6317567567567568,
+      "conclusionChanged": true
+    },
+    {
+      "n": 4,
+      "sameCardsOtherTopic": 0.3924050632911392,
+      "sameQuestionOtherCards": 0.6455696202531646,
+      "conclusionChanged": true
+    },
+    {
+      "n": 5,
+      "sameCardsOtherTopic": 0.4169611307420495,
+      "sameQuestionOtherCards": 0.6223776223776224,
+      "conclusionChanged": true
+    },
+    {
+      "n": 6,
+      "sameCardsOtherTopic": 0.4234527687296417,
+      "sameQuestionOtherCards": 0.6123778501628665,
+      "conclusionChanged": true
+    },
+    {
+      "n": 7,
+      "sameCardsOtherTopic": 0.4517374517374517,
+      "sameQuestionOtherCards": 0.5827067669172933,
+      "conclusionChanged": true
+    },
+    {
+      "n": 8,
+      "sameCardsOtherTopic": 0.4236111111111111,
+      "sameQuestionOtherCards": 0.4417808219178082,
+      "conclusionChanged": true
+    },
+    {
+      "n": 9,
+      "sameCardsOtherTopic": 0.358974358974359,
+      "sameQuestionOtherCards": 0.6634615384615384,
+      "conclusionChanged": true
+    },
+    {
+      "n": 10,
+      "sameCardsOtherTopic": 0.38831615120274915,
+      "sameQuestionOtherCards": 0.5773195876288659,
+      "conclusionChanged": true
+    },
+    {
+      "n": 11,
+      "sameCardsOtherTopic": 0.45482866043613707,
+      "sameQuestionOtherCards": 0.5947712418300654,
+      "conclusionChanged": true
+    },
+    {
+      "n": 12,
+      "sameCardsOtherTopic": 0.40977443609022557,
+      "sameQuestionOtherCards": 0.5037593984962406,
+      "conclusionChanged": true
+    },
+    {
+      "n": 13,
+      "sameCardsOtherTopic": 0.3836065573770492,
+      "sameQuestionOtherCards": 0.6488294314381271,
+      "conclusionChanged": true
+    },
+    {
+      "n": 14,
+      "sameCardsOtherTopic": 0.3510971786833856,
+      "sameQuestionOtherCards": 0.670846394984326,
+      "conclusionChanged": true
+    },
+    {
+      "n": 15,
+      "sameCardsOtherTopic": 0.3728813559322034,
+      "sameQuestionOtherCards": 0.636986301369863,
+      "conclusionChanged": true
+    },
+    {
+      "n": 16,
+      "sameCardsOtherTopic": 0.3890675241157556,
+      "sameQuestionOtherCards": 0.639871382636656,
+      "conclusionChanged": true
+    },
+    {
+      "n": 17,
+      "sameCardsOtherTopic": 0.39705882352941174,
+      "sameQuestionOtherCards": 0.6066176470588235,
+      "conclusionChanged": true
+    },
+    {
+      "n": 18,
+      "sameCardsOtherTopic": 0.3754152823920266,
+      "sameQuestionOtherCards": 0.654485049833887,
+      "conclusionChanged": true
+    },
+    {
+      "n": 19,
+      "sameCardsOtherTopic": 0.3591331269349845,
+      "sameQuestionOtherCards": 0.6625386996904025,
+      "conclusionChanged": true
+    },
+    {
+      "n": 20,
+      "sameCardsOtherTopic": 0.375,
+      "sameQuestionOtherCards": 0.6283783783783784,
+      "conclusionChanged": true
+    },
+    {
+      "n": 21,
+      "sameCardsOtherTopic": 0.4043887147335423,
+      "sameQuestionOtherCards": 0.5508196721311476,
+      "conclusionChanged": true
+    },
+    {
+      "n": 22,
+      "sameCardsOtherTopic": 0.4377358490566038,
+      "sameQuestionOtherCards": 0.43018867924528303,
+      "conclusionChanged": true
+    },
+    {
+      "n": 23,
+      "sameCardsOtherTopic": 0.4013377926421405,
+      "sameQuestionOtherCards": 0.6462585034013606,
+      "conclusionChanged": true
+    },
+    {
+      "n": 24,
+      "sameCardsOtherTopic": 0.35668789808917195,
+      "sameQuestionOtherCards": 0.6687898089171974,
+      "conclusionChanged": true
+    },
+    {
+      "n": 25,
+      "sameCardsOtherTopic": 0.37543859649122807,
+      "sameQuestionOtherCards": 0.6341463414634146,
+      "conclusionChanged": true
+    },
+    {
+      "n": 26,
+      "sameCardsOtherTopic": 0.3948220064724919,
+      "sameQuestionOtherCards": 0.5242718446601942,
+      "conclusionChanged": true
+    },
+    {
+      "n": 27,
+      "sameCardsOtherTopic": 0.42748091603053434,
+      "sameQuestionOtherCards": 0.5946969696969697,
+      "conclusionChanged": true
+    },
+    {
+      "n": 28,
+      "sameCardsOtherTopic": 0.3958333333333333,
+      "sameQuestionOtherCards": 0.590443686006826,
+      "conclusionChanged": true
+    },
+    {
+      "n": 29,
+      "sameCardsOtherTopic": 0.4311377245508982,
+      "sameQuestionOtherCards": 0.6221498371335505,
+      "conclusionChanged": true
+    },
+    {
+      "n": 30,
+      "sameCardsOtherTopic": 0.37318840579710144,
+      "sameQuestionOtherCards": 0.6379928315412187,
+      "conclusionChanged": true
+    },
+    {
+      "n": 31,
+      "sameCardsOtherTopic": 0.39603960396039606,
+      "sameQuestionOtherCards": 0.6303630363036303,
+      "conclusionChanged": true
+    },
+    {
+      "n": 32,
+      "sameCardsOtherTopic": 0.42528735632183906,
+      "sameQuestionOtherCards": 0.5992366412213741,
+      "conclusionChanged": true
+    },
+    {
+      "n": 33,
+      "sameCardsOtherTopic": 0.3916083916083916,
+      "sameQuestionOtherCards": 0.6391752577319587,
+      "conclusionChanged": true
+    },
+    {
+      "n": 34,
+      "sameCardsOtherTopic": 0.36741214057507987,
+      "sameQuestionOtherCards": 0.65814696485623,
+      "conclusionChanged": true
+    },
+    {
+      "n": 35,
+      "sameCardsOtherTopic": 0.38869257950530034,
+      "sameQuestionOtherCards": 0.5345454545454545,
+      "conclusionChanged": true
+    },
+    {
+      "n": 36,
+      "sameCardsOtherTopic": 0.43050847457627117,
+      "sameQuestionOtherCards": 0.4610169491525424,
+      "conclusionChanged": true
+    },
+    {
+      "n": 37,
+      "sameCardsOtherTopic": 0.4117647058823529,
+      "sameQuestionOtherCards": 0.5451263537906137,
+      "conclusionChanged": true
+    },
+    {
+      "n": 38,
+      "sameCardsOtherTopic": 0.4416403785488959,
+      "sameQuestionOtherCards": 0.5986842105263158,
+      "conclusionChanged": true
+    },
+    {
+      "n": 39,
+      "sameCardsOtherTopic": 0.35802469135802467,
+      "sameQuestionOtherCards": 0.6635802469135802,
+      "conclusionChanged": true
+    }
+  ]
+}

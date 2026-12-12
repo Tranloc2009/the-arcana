@@ -1,0 +1,106 @@
+{
+  "count": 210,
+  "clarification": 37,
+  "boundary": 4,
+  "orientation": 144,
+  "before": {
+    "banned": 83,
+    "keywords": 206,
+    "all": 206,
+    "repeat": 0,
+    "range": 206,
+    "unique": 206,
+    "top": [
+      [
+        "Mình không thể biết chắc tình cảm của họ từ những lá này.",
+        103
+      ],
+      [
+        "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau.",
+        54
+      ],
+      [
+        "Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.",
+        54
+      ],
+      [
+        "Bạn có thể hỏi họ muốn tiếp tục tìm hiểu theo hướng nào, trước khi tự đặt thêm kỳ vọng.",
+        45
+      ],
+      [
+        "Điểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.",
+        37
+      ],
+      [
+        "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.",
+        35
+      ],
+      [
+        "Hãy thử tách điều bạn nghĩ về nghề khỏi trải nghiệm ở nơi đang làm.",
+        33
+      ],
+      [
+        "Có thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.",
+        32
+      ],
+      [
+        "Hai bạn từng nói rõ mình muốn mối quan hệ này đi đến đâu chưa?",
+        32
+      ],
+      [
+        "Sau chia tay, nhớ một người và muốn bắt đầu lại với họ có thể là hai cảm giác rất khác nhau.",
+        30
+      ]
+    ]
+  },
+  "after": {
+    "banned": 0,
+    "keywords": 0,
+    "all": 206,
+    "repeat": 0,
+    "range": 203,
+    "unique": 205,
+    "top": [
+      [
+        "Hai bạn từng nói rõ mình muốn mối quan hệ này đi đến đâu chưa?",
+        42
+      ],
+      [
+        "Có thể hai người muốn cùng một điều nhưng chưa gọi tên, cũng có thể kỳ vọng của hai bên khác nhau.",
+        41
+      ],
+      [
+        "Thân thiết và đồng ý bước vào một mối quan hệ là hai chuyện khác nhau.",
+        33
+      ],
+      [
+        "Điều đáng làm rõ là hai bạn đang hiểu sự thân thiết ấy theo cách nào.",
+        33
+      ],
+      [
+        "Nếu quay lại mà mọi bất đồng vẫn được giải quyết như lần cuối, phần nào của mối quan hệ sẽ thật sự khác?",
+        32
+      ],
+      [
+        "Có thể cách hai người giải quyết bất đồng đã đổi, cũng có thể hai người thấy dễ chịu khi nhớ lại những lúc vui.",
+        32
+      ],
+      [
+        "Có thay đổi nào bạn đã nhìn thấy ngoài những lời nhắc về kỷ niệm?",
+        32
+      ],
+      [
+        "Bạn có thể từ chối một phần mà vẫn giữ lại điều quan trọng.",
+        28
+      ],
+      [
+        "Có thể cả hai muốn cùng đi xa hơn, cũng có thể sự gần gũi hiện giờ đã đủ với một người.",
+        21
+      ],
+      [
+        "Nếu làm cùng nhiệm vụ ấy với một đội khác, bạn còn muốn chuyển việc không?",
+        18
+      ]
+    ]
+  }
+}

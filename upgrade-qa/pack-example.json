@@ -1,0 +1,57 @@
+{
+  "version": "arcana-vi-example-1",
+  "fragments": [
+    {
+      "id": "vi.relationship.invite.01",
+      "function": "FollowUp",
+      "topics": [
+        "Mối quan hệ",
+        "Tình yêu"
+      ],
+      "prerequisites": [
+        "invited",
+        "lowInitiative"
+      ],
+      "excludes": [
+        "stopWaiting",
+        "group"
+      ],
+      "keywords": [
+        "hẹn",
+        "chủ động"
+      ],
+      "text": "Nếu lịch hẹn phải đổi, việc ai là người đề nghị một thời điểm mới cũng đáng để ý.",
+      "sourceReferences": [
+        "Viết cho bộ ví dụ nội bộ"
+      ]
+    },
+    {
+      "id": "vi.study.18.01",
+      "function": "PositionInterpretation",
+      "topics": [
+        "Học tập"
+      ],
+      "cardIds": [
+        18
+      ],
+      "orientations": [
+        "upright"
+      ],
+      "positionRoles": [
+        "Trở ngại"
+      ],
+      "text": "Ở vị trí trở ngại, con đường khuất sau hai tháp của lá Mặt Trăng gợi câu hỏi về phần chương trình bạn chưa từng thử học."
+    },
+    {
+      "id": "vi.daily.01",
+      "function": "ContextualMeaning",
+      "topics": [
+        "Hằng ngày"
+      ],
+      "positionRoles": [
+        "Hôm nay"
+      ],
+      "text": "Cuối ngày, hãy nhìn lại một việc bạn chủ động chọn và một việc bạn nhận lời vì thấy khó từ chối."
+    }
+  ]
+}

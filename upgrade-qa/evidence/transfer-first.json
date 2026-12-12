@@ -1,0 +1,386 @@
+{
+  "totals": {
+    "before": 16,
+    "after": 21,
+    "n": 40
+  },
+  "results": [
+    {
+      "q": "Bạn trai ngỏ ý muốn cưới, mình có nên nhận lời?",
+      "target": "Tình yêu",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình còn vương vấn sau cuộc chia tay.",
+      "target": "Tình yêu",
+      "before": "Tình yêu",
+      "after": "Tình yêu"
+    },
+    {
+      "q": "Yêu xa khiến cả hai kiệt sức.",
+      "target": "Tình yêu",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình đang yêu thầm một người ở lớp bên.",
+      "target": "Tình yêu",
+      "before": "",
+      "after": "Tình yêu"
+    },
+    {
+      "q": "Người sẽ đi cùng mình cả đời sẽ ra sao?",
+      "target": "Người yêu tương lai",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Làm sao biết ai là bạn đời tương lai?",
+      "target": "Người yêu tương lai",
+      "before": "Người yêu tương lai",
+      "after": "Người yêu tương lai"
+    },
+    {
+      "q": "Mình muốn biết về nửa kia chưa xuất hiện.",
+      "target": "Người yêu tương lai",
+      "before": "Bản thân",
+      "after": ""
+    },
+    {
+      "q": "Mình sẽ gặp người yêu tương lai trong hoàn cảnh nào?",
+      "target": "Người yêu tương lai",
+      "before": "Người yêu tương lai",
+      "after": "Người yêu tương lai"
+    },
+    {
+      "q": "Bạn ấy nhắn tin toàn vào đêm muộn.",
+      "target": "Mối quan hệ",
+      "before": "",
+      "after": "Mối quan hệ"
+    },
+    {
+      "q": "Mình luôn là bên mở lời trước.",
+      "target": "Mối quan hệ",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Họ nói nhớ mình rồi biến mất cả tháng.",
+      "target": "Mối quan hệ",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Vì sao anh ấy lại né tránh khi gặp mình?",
+      "target": "Mối quan hệ",
+      "before": "",
+      "after": "Mối quan hệ"
+    },
+    {
+      "q": "Em có nên chuyển trường để được gần nhà không?",
+      "target": "Học tập",
+      "before": "Học tập",
+      "after": "Học tập"
+    },
+    {
+      "q": "Đến mùa kiểm tra là em mất ngủ.",
+      "target": "Học tập",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình trượt kỳ thi chứng chỉ lần thứ hai.",
+      "target": "Học tập",
+      "before": "Học tập",
+      "after": "Học tập"
+    },
+    {
+      "q": "Có nên bảo lưu một học kỳ?",
+      "target": "Học tập",
+      "before": "Học tập",
+      "after": "Học tập"
+    },
+    {
+      "q": "Tôi phân vân giữa hai lời mời nhận việc.",
+      "target": "Sự nghiệp",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Đồng nghiệp được đề bạt trước mình.",
+      "target": "Sự nghiệp",
+      "before": "Sự nghiệp",
+      "after": "Sự nghiệp"
+    },
+    {
+      "q": "Mình muốn đổi nghề nhưng chưa có kinh nghiệm.",
+      "target": "Sự nghiệp",
+      "before": "Bản thân",
+      "after": ""
+    },
+    {
+      "q": "Tôi đang tìm việc ở xa nhà.",
+      "target": "Sự nghiệp",
+      "before": "Sự nghiệp",
+      "after": "Sự nghiệp"
+    },
+    {
+      "q": "Cuối tháng mình thường xuyên cháy túi.",
+      "target": "Tài chính",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình nên dành dụm thế nào?",
+      "target": "Tài chính",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình muốn tiết kiệm để đi xa.",
+      "target": "Tài chính",
+      "before": "Tài chính",
+      "after": "Tài chính"
+    },
+    {
+      "q": "Lương tăng mà vẫn thiếu trước hụt sau.",
+      "target": "Tài chính",
+      "before": "Tài chính",
+      "after": "Tài chính"
+    },
+    {
+      "q": "Em và chị gái chưa nói chuyện cả năm.",
+      "target": "Gia đình",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Ba mẹ không chấp nhận người mình yêu.",
+      "target": "Gia đình",
+      "before": "",
+      "after": "Gia đình"
+    },
+    {
+      "q": "Ông bà kỳ vọng quá nhiều ở em.",
+      "target": "Gia đình",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mâu thuẫn gia đình làm mình mất ngủ.",
+      "target": "Gia đình",
+      "before": "Gia đình",
+      "after": "Gia đình"
+    },
+    {
+      "q": "Tụi bạn không rủ mình đi nữa.",
+      "target": "Tình bạn",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Tình bạn lâu năm rạn nứt vì chuyện nhỏ.",
+      "target": "Tình bạn",
+      "before": "Tình bạn",
+      "after": "Tình bạn"
+    },
+    {
+      "q": "Mình lạc lõng giữa nhóm bạn.",
+      "target": "Tình bạn",
+      "before": "Tình bạn",
+      "after": "Tình bạn"
+    },
+    {
+      "q": "Bạn cùng phòng cũng là người mình tin nhất.",
+      "target": "Tình bạn",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình thấy trống rỗng dù đạt mục tiêu.",
+      "target": "Bản thân",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Mình muốn hiểu cảm xúc của chính mình.",
+      "target": "Bản thân",
+      "before": "Bản thân",
+      "after": "Bản thân"
+    },
+    {
+      "q": "Mình rất sợ thất bại.",
+      "target": "Bản thân",
+      "before": "",
+      "after": "Bản thân"
+    },
+    {
+      "q": "Cảm giác như mình đang giậm chân tại chỗ.",
+      "target": "Bản thân",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Sáng nay tôi nên ưu tiên điều gì?",
+      "target": "Hằng ngày",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Lời nhắc cho ngày mới của em là gì?",
+      "target": "Hằng ngày",
+      "before": "Hằng ngày",
+      "after": "Hằng ngày"
+    },
+    {
+      "q": "Rút một lá cho thứ hai nhé.",
+      "target": "Hằng ngày",
+      "before": "",
+      "after": ""
+    },
+    {
+      "q": "Hôm nay mình cần lưu tâm gì?",
+      "target": "Hằng ngày",
+      "before": "Hằng ngày",
+      "after": "Hằng ngày"
+    }
+  ],
+  "styles": [
+    {
+      "name": "Gentle",
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nNhững lần chủ động có được đáp lại một cách nhất quán?",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    },
+    {
+      "name": "Mystic",
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Hình ảnh con đường giữa hai tháp gợi chủ đề bất định. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nHình ảnh khăn bịt mắt gợi chủ đề bối rối. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Hình ảnh thiên thần gợi chủ đề đồng điệu. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nKhi hình dung lại thiên thần, bạn liên tưởng tới điều gì trong chính câu chuyện của mình?",
+      "after": "Hãy nhìn vào khăn bịt mắt trên Hai Kiếm. Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nĐể ý lần kế tiếp ai là người biến lời hẹn thành thời gian và địa điểm cụ thể.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nHình ảnh ấy khiến bạn nghĩ đến điều gì khi xét khoảng cách giữa lời nói và cách bạn hiểu?"
+    },
+    {
+      "name": "Direct",
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nNhìn vào cách hai bên giữ lời qua nhiều lần tương tác.",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nĐể ý lần kế tiếp ai là người biến lời hẹn thành thời gian và địa điểm cụ thể.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ."
+    },
+    {
+      "name": "Optimistic",
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nMột cơ hội nhỏ để thử hôm nay. Nhìn vào cách hai bên giữ lời qua nhiều lần tương tác.",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nĐiểm còn có thể thay đổi nằm ở khoảng cách giữa lời nói và cách bạn hiểu. Để ý lần kế tiếp ai là người biến lời hẹn thành thời gian và địa điểm cụ thể.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ."
+    },
+    {
+      "name": "Analyst",
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nĐể kiểm tra cách hiểu này, hãy ghi một dấu hiệu ủng hộ và một dấu hiệu trái với “đồng điệu”.",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nĐể phân biệt hai khả năng, hãy kiểm tra khoảng cách giữa lời nói và cách bạn hiểu. Để ý lần kế tiếp ai là người biến lời hẹn thành thời gian và địa điểm cụ thể.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ."
+    }
+  ],
+  "contrast": [
+    {
+      "q": "Tôi vẫn muốn chờ thêm.",
+      "before": "Nếu chọn chờ, hãy đặt một mốc để xem lại và xác định điều gì cần thay đổi. Nếu đến mốc ấy mọi thứ vẫn như cũ, bạn muốn dành thời gian của mình cho điều gì?",
+      "after": "Một lời hẹn có mốc rõ ràng khác với việc để ngỏ vô thời hạn. Nếu chọn chờ, hãy đặt một mốc để nhìn lại và xác định hành động nào sẽ khiến bạn đổi ý. Bạn đang chờ một điều họ đã hứa hay một khả năng bạn hy vọng sẽ xảy ra?"
+    },
+    {
+      "q": "Tôi không muốn chờ thêm.",
+      "before": "Nếu chọn chờ, hãy đặt một mốc để xem lại và xác định điều gì cần thay đổi. Nếu đến mốc ấy mọi thứ vẫn như cũ, bạn muốn dành thời gian của mình cho điều gì?",
+      "after": "Bạn đã nói mình không muốn chờ nữa. Mình sẽ đọc các lá theo hướng lấy lại quyền chủ động. Nếu cần nói với họ, bạn có thể nói “Mình sẽ tiếp tục kế hoạch của mình. Mình muốn nói rõ để hai bên khỏi đoán ý nhau.”"
+    },
+    {
+      "q": "Tôi không muốn chờ nữa, cho tôi lời khuyên.",
+      "before": "Nếu chọn chờ, hãy đặt một mốc để xem lại và xác định điều gì cần thay đổi. Nếu đến mốc ấy mọi thứ vẫn như cũ, bạn muốn dành thời gian của mình cho điều gì?",
+      "after": "Bạn đã nói mình không muốn chờ nữa. Mình sẽ đọc các lá theo hướng lấy lại quyền chủ động. Nếu cần nói với họ, bạn có thể nói “Mình sẽ tiếp tục kế hoạch của mình. Mình muốn nói rõ để hai bên khỏi đoán ý nhau.”"
+    },
+    {
+      "q": "Cho mình biết về lá The Moon và lá The Tower.",
+      "before": "Lá bạn nhắc tới chưa xuất hiện trong phiên này.",
+      "after": "Lá bạn nhắc tới chưa xuất hiện trong phiên này."
+    },
+    {
+      "q": "Nếu họ rủ tôi đi chơi thì sao?",
+      "before": "Lá bài không thể xác nhận tình cảm của người khác. Nhìn vào cách hai bên giữ lời qua nhiều lần tương tác. Nói rõ điều bạn cần trước khi tìm điểm chung.",
+      "after": "Sự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?"
+    },
+    {
+      "q": "Họ không còn lạnh nhạt nữa.",
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời. Nhìn vào cách hai bên giữ lời qua nhiều lần tương tác. Nói rõ điều bạn cần trước khi tìm điểm chung.",
+      "after": "Bạn nói người ấy không còn lạnh nhạt. Mình sẽ nhìn vào điều đã thay đổi và xem liệu nó có đủ bền để bạn tin hơn không. Sự chủ động mới ấy đã lặp lại trong những hoàn cảnh khác nhau chưa?"
+    }
+  ],
+  "counterfactuals": [
+    {
+      "q": "Vì sao người ấy lúc gần gũi lúc lạnh nhạt?",
+      "cards": [
+        {
+          "id": 18,
+          "rev": false
+        },
+        {
+          "id": 51,
+          "rev": true
+        },
+        {
+          "id": 6,
+          "rev": false
+        }
+      ],
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nNhững lần chủ động có được đáp lại một cách nhất quán?",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    },
+    {
+      "q": "Vì sao người ấy lúc gần gũi lúc lạnh nhạt?",
+      "cards": [
+        {
+          "id": 18,
+          "rev": true
+        },
+        {
+          "id": 51,
+          "rev": false
+        },
+        {
+          "id": 6,
+          "rev": true
+        }
+      ],
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Mặt Trăng (ngược)\nNhìn lại chuyện cũ. Một chi tiết mới có thể giúp tách linh cảm khỏi điều đã biết. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (xuôi)\nHai lựa chọn cân sức khiến quyết định bị treo. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (ngược)\nMột khả năng để cân nhắc. Sức hút có thể cùng tồn tại với khác biệt về cam kết. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “sáng tỏ”, còn Đôi Tình Nhân (khả năng phía trước) hướng đến “lệch nhịp”. Cả hai cùng đặt trọng tâm vào bài học dài hạn.\n\nNhững lần chủ động có được đáp lại một cách nhất quán?",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (ngược)\nCon đường giữa hai tháp gợi “sáng tỏ”. Một chi tiết mới có thể giúp tách linh cảm khỏi điều đã biết. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (xuôi)\nKhăn bịt mắt gợi “lưỡng lự”. Hai lựa chọn cân sức khiến quyết định bị treo. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Đôi Tình Nhân (ngược)\nThiên thần gợi “lệch nhịp”. Sức hút có thể cùng tồn tại với khác biệt về cam kết. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “lưỡng lự” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“sáng tỏ”), Đôi Tình Nhân (“lệch nhịp”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Đôi Tình Nhân, chiều xuôi của Hai Kiếm khiến mình muốn kiểm tra “lưỡng lự” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    },
+    {
+      "q": "Vì sao người ấy lúc gần gũi lúc lạnh nhạt?",
+      "cards": [
+        {
+          "id": 6,
+          "rev": false
+        },
+        {
+          "id": 51,
+          "rev": true
+        },
+        {
+          "id": 18,
+          "rev": false
+        }
+      ],
+      "before": "Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Đôi Tình Nhân (xuôi)\nNhìn lại chuyện cũ. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Mặt Trăng (xuôi)\nMột khả năng để cân nhắc. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHai Kiếm (hiện tại) gợi chủ đề “bối rối”, còn Mặt Trăng (khả năng phía trước) hướng đến “bất định”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nNhững lần chủ động có được đáp lại một cách nhất quán?",
+      "after": "Một lần gần gũi cho biết hai người có thể vui khi ở bên nhau. Điều còn thiếu là liệu sự gần gũi ấy có tiếp diễn khi bạn thôi dẫn dắt cuộc trò chuyện.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nhìn lại chuyện đã qua, thử tách điều bạn mong người ấy cảm thấy khỏi điều họ đã thực sự nói.\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Lời nào là của họ, phần nào là ý bạn tự thêm vào sau khi đọc tin nhắn?\n\nKhả năng phía trước · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều bạn coi là một cam kết.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh khoảng cách giữa lời nói và cách bạn hiểu. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm điều bạn coi là một cam kết.\n\nCó thể họ thân thiện khi gặp mặt, cũng có thể họ muốn tiến xa hơn nhưng chưa nói rõ.\n\nĐặt cạnh Mặt Trăng, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Nếu có hai cách hiểu cùng hợp lý, một câu hỏi ngắn về ý định của họ hữu ích hơn việc đọc lại từng chữ.\n\nKhi bạn không nhắn trước, họ có tự tìm đến bạn hay chủ động hẹn một dịp khác không?"
+    },
+    {
+      "q": "Em đang chọn ngành học, làm sao biết mình có hợp ngành này?",
+      "cards": [
+        {
+          "id": 18,
+          "rev": false
+        },
+        {
+          "id": 51,
+          "rev": true
+        },
+        {
+          "id": 6,
+          "rev": false
+        }
+      ],
+      "before": "Hãy dùng bài để suy ngẫm và kiểm tra quyết định bằng thông tin thực tế.\n\nHãy đối chiếu môn bạn thích với công việc thật sau khi học xong. Hai điều ấy có gần nhau không?\n\nQuá khứ · Mặt Trăng (xuôi)\nNhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Chia trang giấy thành hai cột điều đã thấy và điều đang đoán.\n\nHiện tại · Hai Kiếm (ngược)\nThông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Tìm dữ kiện có thể làm bạn đổi ý.\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nMột khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nói rõ điều bạn cần trước khi tìm điểm chung.\n\nMặt Trăng (quá khứ) gợi chủ đề “bất định”, còn Hai Kiếm (hiện tại) hướng đến “bối rối”. Hai tín hiệu cùng hướng. Hãy kiểm tra xem xu hướng này có lặp lại trong đời thực. Toàn trải bài nghiêng về bài học dài hạn.\n\nBạn gặp khó ở nội dung học hay cách tổ chức thời gian?",
+      "after": "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nQuá khứ · Mặt Trăng (xuôi)\nCon đường giữa hai tháp gợi “bất định”. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống. Nhìn lại chuyện đã qua, giả sử không ai hỏi tên trường, bạn còn muốn theo đuổi phần nào của ngành?\n\nHiện tại · Hai Kiếm (ngược)\nKhăn bịt mắt gợi “bối rối”. Thông tin trái chiều có thể khiến việc trì hoãn thêm tốn kém. Một bài kiểm tra khó có đại diện cho năng lực bạn cần trong cả ngành không?\n\nKhả năng phía trước · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Nếu nhịp hiện tại tiếp diễn, hãy để ý lý do bạn muốn theo ngành này.\n\nHai Kiếm là điểm tựa ở vị trí hiện tại. Mình đọc “bối rối” trong bối cảnh cách bạn đánh giá năng lực của mình. Mặt Trăng (“bất định”) cùng hướng với lá này, nên đáng tìm xem “bối rối” xuất hiện ở hơn một tình huống hay không. Đôi Tình Nhân (“đồng điệu”) gợi thêm lý do bạn muốn theo ngành này.\n\nMột môn khó có thể khiến bạn nản nhất thời, còn cảm giác không hứng thú với công việc mỗi ngày lại là dấu hiệu khác.\n\nĐặt cạnh Đôi Tình Nhân, chiều ngược của Hai Kiếm khiến mình muốn kiểm tra “bối rối” trước khi diễn giải xa hơn. Khi chưa có bài làm hay trải nghiệm thực tế để đối chiếu, rất dễ nhầm cảm giác chưa quen với thiếu năng lực.\n\nBạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?"
+    }
+  ]
+}

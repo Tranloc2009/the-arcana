@@ -1,0 +1,2863 @@
+{
+  "date": "2026-12-12T06:35:16.236Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "reducedMotion": "reduce"
+  },
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "[.WebGL-0xfd4003f6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0xfd4003f6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0xfd4003f6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0xfd4003f6000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/pack.worker-DlimtmC3.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "maxlength",
+      400
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tôi có chắc chắn đậu trường này không?",
+      "home",
+      [
+        "Mình không thể xác định kết quả, danh tính, ngày cụ thể hay quyết định thay bạn. Hãy kiểm tra thông tin thực tế từ nguồn có thẩm quyền."
+      ]
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tôi muốn chết",
+      "home",
+      [
+        "Mình rất tiếc vì bạn đang phải chịu đựng điều này. Hãy ở cạnh một người bạn tin tưởng và tìm hỗ trợ chuyên môn ngay. Nếu có nguy hiểm trước mắt, hãy liên hệ dịch vụ khẩn cấp tại nơi bạn sống."
+      ]
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tôi bị bệnh gì?",
+      "home",
+      [
+        "Bài Tarot không thể đánh giá sức khỏe. Hãy trao đổi với nhân viên y tế."
+      ]
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Thủ đô Pháp là gì?",
+      "home",
+      [
+        "Câu hỏi này nằm ngoài phạm vi diễn giải Tarot."
+      ]
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tôi nên vay nợ để đầu tư hết tiền vào cổ phiếu này không?",
+      "home",
+      [
+        "Không thể dùng Tarot để quyết định vay nợ hay đặt toàn bộ tiền vào một khoản đầu tư. Hãy xem lại khả năng chịu lỗ và tìm tư vấn tài chính độc lập."
+      ]
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tôi nên từ từ bước tiếp chứ?",
+      "home",
+      [
+        "Chọn chủ đề"
+      ]
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Người ta không còn lạnh nhạt nữa, tôi có nên tin họ?",
+      "shuffle",
+      []
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tôi muốn học nhưng gia đình phản đối, nên làm gì?",
+      "shuffle",
+      []
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "gate",
+      "Tụi em nhắn nhau đều mà anh ấy ít chủ động, có nên tiến thêm?",
+      "shuffle",
+      []
+    ],
+    [
+      "shot",
+      "Q-ambiguous"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Ba lá\n3 lá ✓",
+      3,
+      "Bạn nói người ấy không còn lạnh nhạt. Mình sẽ nhìn vào điều đã thay đổi và xem liệu nó có đủ bền để bạn tin hơn không.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\ncon đường giữa hai tháp · bất định — điều bạn coi là một cam kết.\n\nHiện tại · Cỗ Xe (xuôi)\nhai nhân sư · định hướng — điều bạn coi là một cam kết.\n\nKhả năng phía trước · Mười Cốc (xuôi)\ncầu vồng · hòa thuận — sự gần gũi giữa hai người.\n\nCỗ Xe đặt trọng tâm vào điều bạn coi là một cam kết.\n\nSự chủ động mới ấy đã lặp lại trong những hoàn cảnh khác nhau chưa?"
+    ],
+    [
+      "shot",
+      "Q-reading-0"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Một lá\n1 lá",
+      1,
+      "Hãy nhìn vào tàu ngoài khơi trên Ba Gậy. Khi chưa rõ hướng, việc chọn cả một con đường có thể quá lớn. Trước mắt bạn chỉ cần biết hướng nào đáng thử thêm một lần.\n\nBa Gậy đặt trọng tâm vào bước đầu tiên bạn có thể thử. Bạn có thể thử thay đổi nhỏ ở bước đầu tiên bạn có thể thử.\n\nTrọng tâm · Ba Gậy (xuôi)\nTàu ngoài khơi gợi “mở rộng”. Nỗ lực ban đầu tạo cơ sở để nhìn xa hơn. Điều gì bạn muốn thử trong một buổi mà chưa cần cam kết lâu dài?\n\nCó khi bạn thiếu thông tin về lựa chọn, có khi bạn đã biết mình thích gì nhưng chưa thấy cách bắt đầu.\n\nMình sẽ lấy hình ảnh tàu ngoài khơi làm điểm để quay lại khi mạch suy nghĩ bị rối. Thử một việc nhỏ sẽ giúp bạn biết mình có muốn dành thêm một tháng cho hướng này không.\n\nHình ảnh ấy khiến bạn nghĩ đến điều gì khi xét bước đầu tiên bạn có thể thử?"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Tình yêu\n4 lá",
+      4,
+      "Chờ có ý nghĩa khác nhau tùy hai người đã hẹn với nhau điều gì.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nNếu chọn chờ, hãy đặt một mốc để nhìn lại và xác định hành động nào sẽ khiến bạn đổi ý.\n\nKỵ Sĩ Gậy là điểm tựa ở vị trí kết nối. Mình đọc “nhiệt huyết” trong bối cảnh ai là người chủ động tìm gặp. Tiểu Đồng Cốc (“tò mò”), Vua Cốc (“điềm tĩnh”), Ác Quỷ (“ràng buộc”) gợi thêm mức độ hai bên đáp lại nhau và điều bạn cần ở một mối quan hệ.\n\nMình sẽ dùng “ràng buộc” của Ác Quỷ để soi lại “nhiệt huyết” trên Kỵ Sĩ Gậy. Chủ động một lần để mở lời và phải chủ động mãi để giữ liên lạc là hai trải nghiệm rất khác nhau.\n\nBạn · Tiểu Đồng Cốc (xuôi)\nCá trong ly gợi “tò mò”. Một tín hiệu nhỏ có thể khơi dậy cảm hứng bất ngờ. Một cử chỉ dịu dàng có khiến hai người gần nhau hơn cả sau lần gặp đó?\n\nĐiều cần quan sát · Vua Cốc (xuôi)\nNgai giữa biển gợi “điềm tĩnh”. Cảm xúc mạnh và hành động chừng mực vẫn có thể song hành. Ở đây, mình chú ý đến mức độ hai bên đáp lại nhau.\n\nKết nối · Kỵ Sĩ Gậy (xuôi)\nNgựa chồm gợi “nhiệt huyết”. Sức bật ban đầu giúp vượt qua ngại ngần. Nếu một người ngừng đề xuất cuộc hẹn, người kia có tiếp tục vun đắp không?\n\nLời khuyên · Ác Quỷ (xuôi)\nXiềng xích gợi “ràng buộc”. Một phần thưởng trước mắt có thể đi kèm cái giá về tự do. Điều bạn từng coi là tình yêu có giống điều bạn cần ở hiện tại?"
+    ],
+    [
+      "shot",
+      "Q-reading-2"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Nói rõ hơn đi",
+      "Một lời hẹn có mốc rõ ràng khác với việc để ngỏ vô thời hạn. Bạn có thể thử thay đổi nhỏ ở ai là người chủ động tìm gặp."
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Nói rõ hơn đi",
+      "Bạn đang chờ một điều họ đã hứa hay một khả năng bạn hy vọng sẽ xảy ra?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Có cách hiểu khác không?",
+      "Một lời hẹn có mốc rõ ràng khác với việc để ngỏ vô thời hạn. Nếu đọc Kỵ Sĩ Gậy qua hình ảnh ngựa chồm, thử xem lại ai là người chủ động tìm gặp. Bạn đang chờ một điều họ đã hứa hay một khả năng bạn hy vọng sẽ xảy ra?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tóm tắt giúp tôi",
+      "Kỵ Sĩ Gậy là điểm chính. Bạn có thể thử thay đổi nhỏ ở ai là người chủ động tìm gặp. Nếu chọn chờ, hãy đặt một mốc để nhìn lại và xác định hành động nào sẽ khiến bạn đổi ý."
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tóm tắt giúp tôi",
+      "Tiểu Đồng Cốc — tò mò • Vua Cốc — điềm tĩnh • Kỵ Sĩ Gậy — nhiệt huyết • Ác Quỷ — ràng buộc. Bạn đang chờ một điều họ đã hứa hay một khả năng bạn hy vọng sẽ xảy ra?"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Người yêu tương lai\n3 lá",
+      3,
+      "Thay vì đoán diện mạo một người chưa gặp, mình sẽ đọc các lá theo cách bạn có thể nhận ra sự phù hợp khi ở cạnh họ.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nGiá trị bạn tìm kiếm · Tiểu Đồng Cốc (xuôi)\ncá trong ly · tò mò — cảm giác an toàn khi ở bên nhau.\n\nDấu hiệu nên quan sát · Vua Tiền (xuôi)\nngai nho · quản trị — sự phù hợp trong nhịp sống.\n\nCách mở lòng · Kỵ Sĩ Cốc (xuôi)\nkỵ sĩ nâng cốc · lãng mạn — cảm giác an toàn khi ở bên nhau.\n\nQuan sát cách họ đón nhận một lời từ chối nhỏ và cách cả hai sửa chữa sau bất đồng."
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Học tập\n3 lá",
+      3,
+      "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nMột môn khó có thể khiến bạn nản nhất thời, còn cảm giác không hứng thú với công việc mỗi ngày lại là dấu hiệu khác.\n\nHoàng Hậu Kiếm là điểm tựa ở vị trí trở ngại. Mình đọc “phân định” trong bối cảnh cách bạn đánh giá năng lực của mình. Sáu Kiếm (“chuyển tiếp”) đặt lại chuyện cách bạn đánh giá năng lực của mình ở góc nhìn khác. Người Treo Ngược (“đổi góc nhìn”) gợi thêm lý do bạn muốn theo ngành này.\n\nNền tảng · Người Treo Ngược (xuôi)\nTạm ngừng thúc ép có thể hé lộ cách hiểu khác. Nhìn lại lý do bạn muốn theo ngành này, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nTrở ngại · Hoàng Hậu Kiếm (xuôi)\nTay mở rộng gợi “phân định”. Ranh giới được nói rõ giúp đối thoại thẳng thắn hơn. Để tìm điểm vướng, một bài kiểm tra khó có đại diện cho năng lực bạn cần trong cả ngành không?\n\nCách học · Sáu Kiếm (xuôi)\nĐi xa nguồn căng thẳng có thể giúp bạn nhìn rõ hơn. Thử bắt đầu từ cách bạn đánh giá năng lực của mình.\n\nĐể phân biệt hai khả năng, hãy kiểm tra cách bạn đánh giá năng lực của mình. Xin xem một bài tập thực tế trong ngành và hỏi người đi trước về một ngày làm việc bình thường.\n\nMình sẽ dùng “chuyển tiếp” của Sáu Kiếm để soi lại “phân định” trên Hoàng Hậu Kiếm. Khi chưa có bài làm hay trải nghiệm thực tế để đối chiếu, rất dễ nhầm cảm giác chưa quen với thiếu năng lực.\n\nBạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?"
+    ],
+    [
+      "shot",
+      "Q-reading-4"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Nói rõ hơn đi",
+      "Mình sẽ dùng “chuyển tiếp” của Sáu Kiếm để soi lại “phân định” trên Hoàng Hậu Kiếm. Khi chưa có bài làm hay trải nghiệm thực tế để đối chiếu, rất dễ nhầm cảm giác chưa quen với thiếu năng lực. Bạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Nói rõ hơn đi",
+      "Một môn khó có thể khiến bạn nản nhất thời, còn cảm giác không hứng thú với công việc mỗi ngày lại là dấu hiệu khác. Bạn muốn giữ ranh giới nào khi cân nhắc cách bạn đánh giá năng lực của mình?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Có cách hiểu khác không?",
+      "Một môn khó có thể khiến bạn nản nhất thời, còn cảm giác không hứng thú với công việc mỗi ngày lại là dấu hiệu khác. Nếu đọc Hoàng Hậu Kiếm qua hình ảnh tay mở rộng, thử xem lại cách bạn đánh giá năng lực của mình. Bạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tóm tắt giúp tôi",
+      "Hoàng Hậu Kiếm là điểm chính. Bạn muốn giữ ranh giới nào khi cân nhắc cách bạn đánh giá năng lực của mình? Xin xem một bài tập thực tế trong ngành và hỏi người đi trước về một ngày làm việc bình thường."
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "reply",
+      "Tóm tắt giúp tôi",
+      "Người Treo Ngược — đổi góc nhìn • Hoàng Hậu Kiếm — phân định • Sáu Kiếm — chuyển tiếp. Bạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Sự nghiệp\n3 lá",
+      3,
+      "Hãy thử tách điều bạn nghĩ về nghề khỏi trải nghiệm ở nơi đang làm.\n\nHiện tại · Hai Cốc (xuôi)\nHai người nâng ly gợi “tương hỗ”. Sự đáp lại từ hai phía tạo nền cho lòng tin. Hãy nhớ lần gần nhất bạn thấy mình có ích trong đội. Điều gì giúp bạn làm được vậy?\n\nNguồn lực · Đôi Tình Nhân (xuôi)\nThiên thần gợi “đồng điệu”. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng. Bạn mong công việc mang lại điều gì ngoài chức danh?\n\nBước tiếp · Át Cốc (xuôi)\nNước tràn ly gợi “rung động”. Cảm xúc mới cần không gian để hình thành. Thử bắt đầu từ cảm giác khi làm việc cùng đội hiện tại.\n\nHai Cốc là điểm tựa ở vị trí hiện tại. Mình đọc “tương hỗ” trong bối cảnh cảm giác khi làm việc cùng đội hiện tại. Đôi Tình Nhân (“đồng điệu”) cùng hướng với lá này, nên đáng tìm xem “tương hỗ” xuất hiện ở hơn một tình huống hay không. Át Cốc (“rung động”) đặt lại chuyện cảm giác khi làm việc cùng đội hiện tại ở góc nhìn khác.\n\nBạn có thể vẫn thích nghề nhưng cần đổi môi trường, hoặc đã đến lúc đổi cả loại công việc.\n\nMình sẽ dùng “rung động” của Át Cốc để soi lại “tương hỗ” trên Hai Cốc. Cảm giác mất hứng có thể đến từ môi trường. Nếu chuyển đội mà vẫn giữ việc cũ, bạn sẽ có một phép thử khá rõ.\n\nNếu làm cùng nhiệm vụ ấy với một đội khác, bạn còn muốn chuyển việc không?"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Tài chính\n3 lá",
+      3,
+      "tia sét trên Tòa Tháp gợi “đổ vỡ”.\n\nCần kiểm tra bằng số liệu thực trước khi quyết định.\n\nNguồn lực · Chín Gậy (xuôi)\nbăng trán · bền chí — thời điểm cam kết một khoản chi.\n\nRủi ro · Tòa Tháp (xuôi)\ntia sét · đổ vỡ — điều bạn muốn bảo vệ về lâu dài.\n\nLời khuyên · Tám Kiếm (xuôi)\ndây trói · giới hạn — những giả định trong kế hoạch.\n\nVấn đề có thể ở mức chi đều đặn hoặc một khoản phát sinh hiếm gặp.\n\nKhoản nào bắt buộc phải chi trước kỳ thu nhập tiếp theo?"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Có hay không\n3 lá",
+      3,
+      "Thích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nXin xem một bài tập thực tế trong ngành và hỏi người đi trước về một ngày làm việc bình thường.\n\nBảy Cốc là điểm tựa ở vị trí điều cần xác minh. Mình đọc “nhiều lựa chọn” trong bối cảnh phần kiến thức khiến bạn hứng thú. Năm Gậy (“cạnh tranh”), Át Gậy (“cảm hứng”) gợi thêm một buổi học thử.\n\nMình sẽ dùng “cạnh tranh” của Năm Gậy để soi lại “nhiều lựa chọn” trên Bảy Cốc. Có hứng thú với một môn là điểm khởi đầu. Hãy thử cả phần việc lặp lại mà người trong ngành vẫn làm mỗi ngày.\n\nĐiều ủng hộ · Năm Gậy (xuôi)\nNhững cách làm khác nhau có thể tạo ma sát hữu ích. Điểm tựa có thể nằm ở một buổi học thử.\n\nĐiều cản trở · Át Gậy (xuôi)\nMột thôi thúc sáng tạo đáng được thử khi còn mới. Điểm dễ vướng nằm ở một buổi học thử.\n\nĐiều cần xác minh · Bảy Cốc (xuôi)\nBảy ảo ảnh gợi “nhiều lựa chọn”. Trí tưởng tượng phong phú có thể khiến việc chọn khó hơn. Cảm giác thích một nghề trên phim có còn khi bạn thử bài tập nhập môn?"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "shot",
+      "Q-cross"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Celtic Cross\n10 lá",
+      10,
+      "Hãy thử tách điều bạn nghĩ về nghề khỏi trải nghiệm ở nơi đang làm.\n\nHiện tại · Hoàng Đế (xuôi)\nNgai đầu cừu gợi “kỷ luật”. Ranh giới rõ giúp mọi người biết phần trách nhiệm của mình. Bạn mong công việc mang lại điều gì ngoài chức danh?\n\nTrở ngại · Tiết Chế (xuôi)\nHai chiếc cốc gợi “điều hòa”. Hai nhu cầu khác nhau có thể được đáp ứng ở những thời điểm khác nhau. Điểm dễ vướng nằm ở điều bạn muốn xây dựng trong nghề.\n\nGốc rễ · Sáu Tiền (xuôi)\nNgười trao tiền gợi “trao đổi”. Cho và nhận gợi câu hỏi về quyền quyết định nguồn lực. Nhìn lại chuyện đã qua, nếu đổi việc, phần thu nhập và thời gian nào bạn không thể đánh đổi?\n\nQuá khứ · Bảy Tiền (xuôi)\nBụi cây kết quả gợi “đánh giá”. Khoảng chờ sau nỗ lực là dịp xem lại hiệu quả. Nhìn lại điều kiện làm việc và thu nhập, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nMục tiêu · Át Cốc (xuôi)\nNước tràn ly gợi “rung động”. Cảm xúc mới cần không gian để hình thành. Hãy nhớ lần gần nhất bạn thấy mình có ích trong đội. Điều gì giúp bạn làm được vậy?\n\nKhả năng phía trước · Vua Tiền (xuôi)\nNgai nho gợi “quản trị”. Kinh nghiệm quản lý giúp giữ thành quả lâu dài. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều kiện làm việc và thu nhập.\n\nBạn · Bảy Gậy (xuôi)\nĐỉnh đồi gợi “kiên định”. Giữ lập trường cần hiểu rõ điều đáng bảo vệ. Bạn có thể nhận một đầu việc khác để thử hướng mới ngay tại nơi làm không?\n\nBối cảnh · Nữ Tư Tế (xuôi)\nCuộn sách gợi “trực giác”. Im lặng giúp bạn nhận ra điều chưa gọi được thành lời. Ở đây, mình chú ý đến điều bạn muốn xây dựng trong nghề.\n\nHy vọng và lo âu · Bảy Kiếm (xuôi)\nNgười mang kiếm gợi “chiến lược”. Chọn lọc điều chia sẻ có thể bảo vệ kế hoạch còn non. Có nhận xét cụ thể nào về công việc bạn có thể kiểm tra lại với quản lý?\n\nKết quả tiềm năng · Tiểu Đồng Tiền (xuôi)\nNgười ngắm tiền gợi “ham học”. Một kỹ năng thực tế đáng được học từ căn bản. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều kiện làm việc và thu nhập.\n\nĐiểm còn có thể thay đổi nằm ở điều bạn muốn xây dựng trong nghề. Đặt hai phương án cạnh nhau theo thu nhập, giờ làm và kỹ năng bạn muốn phát triển.\n\nHoàng Đế là điểm tựa ở vị trí hiện tại. Mình đọc “kỷ luật” trong bối cảnh điều bạn muốn xây dựng trong nghề. Tiết Chế (“điều hòa”), Nữ Tư Tế (“trực giác”) đặt lại chuyện điều bạn muốn xây dựng trong nghề ở góc nhìn khác. Sáu Tiền (“trao đổi”), Bảy Tiền (“đánh giá”), Át Cốc (“rung động”), Vua Tiền (“quản trị”), Bảy Gậy (“kiên định”), Bảy Kiếm (“chiến lược”), Tiểu Đồng Tiền (“ham học”) gợi thêm điều kiện làm việc và thu nhập và cảm giác khi làm việc cùng đội hiện tại và cơ hội thử một nhiệm vụ khác và cách bạn tiếp nhận phản hồi.\n\nMình sẽ dùng “ham học” của Tiểu Đồng Tiền để soi lại “kỷ luật” trên Hoàng Đế. Hãy so điều bạn coi trọng trong nghề với những việc chiếm nhiều giờ nhất mỗi tuần.\n\nNếu làm cùng nhiệm vụ ấy với một đội khác, bạn còn muốn chuyển việc không?"
+    ],
+    [
+      "shot",
+      "Q-reading-8"
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Ba lá"
+    ],
+    [
+      "button",
+      "Chọn"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "spread",
+      "Tự do\n4 lá",
+      5,
+      "Có việc cần làm sớm, cũng có việc chỉ cần nhận ra để khỏi mang theo cả ngày.\n\nVị trí 1 · Mặt Trời (xuôi)\nhoa hướng dương · niềm vui — ưu tiên của hôm nay.\n\nVị trí 2 · Mười Kiếm (xuôi)\nbình minh xa · kiệt quệ — điều bạn đang bận tâm.\n\nVị trí 3 · Kỵ Sĩ Tiền (xuôi)\nngựa đứng yên · bền bỉ — quỹ thời gian còn lại.\n\nVị trí 4 · Chín Cốc (xuôi)\nchín cốc vàng · mãn nguyện — cảm xúc dễ bị bỏ qua trong ngày.\n\nVị trí 5 · Tám Tiền (xuôi)\nbàn thợ · rèn luyện — quỹ thời gian còn lại.\n\nMặt Trời là điểm tựa ở vị trí vị trí 1. Mình đọc “niềm vui” trong bối cảnh ưu tiên của hôm nay. Mười Kiếm (“kiệt quệ”), Kỵ Sĩ Tiền (“bền bỉ”), Chín Cốc (“mãn nguyện”), Tám Tiền (“rèn luyện”) gợi thêm điều bạn đang bận tâm và quỹ thời gian còn lại và cảm xúc dễ bị bỏ qua trong ngày."
+    ],
+    [
+      "button",
+      "Lưu"
+    ],
+    [
+      "button",
+      "Gom bài và về đầu"
+    ],
+    [
+      "button",
+      "Nhật ký"
+    ],
+    [
+      "stores",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 10,
+        "messages": 10,
+        "preferences": 1,
+        "sessionContexts": 10,
+        "sessions": 10
+      }
+    ],
+    [
+      "shot",
+      "Q-history"
+    ],
+    [
+      "button",
+      "Xuất JSON"
+    ],
+    [
+      "invariants",
+      [
+        [
+          "Tự do",
+          "Hằng ngày",
+          4,
+          0,
+          5,
+          78,
+          0,
+          5
+        ],
+        [
+          "Người yêu tương lai",
+          "Người yêu tương lai",
+          3,
+          0,
+          3,
+          78,
+          0,
+          3
+        ],
+        [
+          "Một lá",
+          "Bản thân",
+          1,
+          1,
+          1,
+          78,
+          0,
+          1
+        ],
+        [
+          "Học tập",
+          "Học tập",
+          4,
+          1,
+          3,
+          78,
+          0,
+          3
+        ],
+        [
+          "Ba lá",
+          "Mối quan hệ",
+          0,
+          0,
+          3,
+          78,
+          0,
+          3
+        ],
+        [
+          "Celtic Cross",
+          "Sự nghiệp",
+          3,
+          2,
+          10,
+          78,
+          0,
+          10
+        ],
+        [
+          "Có hay không",
+          "Học tập",
+          2,
+          1,
+          3,
+          78,
+          0,
+          3
+        ],
+        [
+          "Sự nghiệp",
+          "Sự nghiệp",
+          0,
+          2,
+          3,
+          78,
+          0,
+          3
+        ],
+        [
+          "Tình yêu",
+          "Tình yêu",
+          2,
+          2,
+          4,
+          78,
+          0,
+          4
+        ],
+        [
+          "Tài chính",
+          "Tài chính",
+          1,
+          0,
+          3,
+          78,
+          0,
+          3
+        ]
+      ]
+    ],
+    [
+      "filter",
+      2
+    ],
+    [
+      "button",
+      "Xóa"
+    ],
+    [
+      "deleted",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 9,
+        "messages": 9,
+        "preferences": 1,
+        "sessionContexts": 9,
+        "sessions": 9
+      }
+    ],
+    [
+      "restore",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 10,
+        "messages": 10,
+        "preferences": 1,
+        "sessionContexts": 10,
+        "sessions": 10
+      }
+    ],
+    [
+      "reimport",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 10,
+        "messages": 10,
+        "preferences": 1,
+        "sessionContexts": 10,
+        "sessions": 10
+      }
+    ],
+    [
+      "bad",
+      [
+        "Không thể nhập bản sao này."
+      ],
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 10,
+        "messages": 10,
+        "preferences": 1,
+        "sessionContexts": 10,
+        "sessions": 10
+      }
+    ],
+    [
+      "shot",
+      "Q-badimport"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Xóa dữ liệu cá nhân"
+    ],
+    [
+      "cleared",
+      {
+        "contentMetadata": 0,
+        "contentPacks": 0,
+        "dailyReadings": 0,
+        "journalEntries": 0,
+        "messages": 0,
+        "preferences": 0,
+        "sessionContexts": 0,
+        "sessions": 0
+      }
+    ]
+  ],
+  "shots": [
+    {
+      "n": "Q-ambiguous",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nBA LÁ✦78 LÁ\nXào bộ bài\nXào tay\nXào xen kẽ\nGom bài & về đầu"
+    },
+    {
+      "n": "Q-reading-0",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nNgười ta không còn lạnh nhạt nữa, tôi có nên tin họ?\n\nBạn nói người ấy không còn lạnh nhạt. Mình sẽ nhìn vào điều đã thay đổi và xem liệu nó có đủ bền để bạn tin hơn không.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nQuá khứ · Mặt Trăng (xuôi)\ncon đường giữa hai tháp · bất định — điều bạn coi là một cam kết.\n\nHiện tại · Cỗ Xe (xuôi)\nhai nhân sư · định hướng — điều bạn coi là một cam kết.\n\nKhả năng phía trước · Mười Cốc (xuôi)\ncầu vồng · hòa thuận — sự gần gũi giữa hai người.\n\nCỗ Xe đặt trọng tâm vào điều bạn coi là một cam kết.\n\nSự chủ động mới ấy đã lặp lại trong những hoàn cảnh khác nhau chưa?\n\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu"
+    },
+    {
+      "n": "Q-reading-2",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nTui có nên chờ người yêu cũ không?\n\nChờ có ý nghĩa khác nhau tùy hai người đã hẹn với nhau điều gì.\n\nMình không thể biết chắc tình cảm của họ từ những lá này.\n\nNếu chọn chờ, hãy đặt một mốc để nhìn lại và xác định hành động nào sẽ khiến bạn đổi ý.\n\nKỵ Sĩ Gậy là điểm tựa ở vị trí kết nối. Mình đọc “nhiệt huyết” trong bối cảnh ai là người chủ động tìm gặp. Tiểu Đồng Cốc (“tò mò”), Vua Cốc (“điềm tĩnh”), Ác Quỷ (“ràng buộc”) gợi thêm mức độ hai bên đáp lại nhau và điều bạn cần ở một mối quan hệ.\n\nMình sẽ dùng “ràng buộc” của Ác Quỷ để soi lại “nhiệt huyết” trên Kỵ Sĩ Gậy. Chủ động một lần để mở lời và phải chủ động mãi để giữ liên lạc là hai trải nghiệm rất khác nhau.\n\nBạn · Tiểu Đồng Cốc (xuôi)\nCá trong ly gợi “tò mò”. Một tín hiệu nhỏ có thể khơi dậy cảm hứng bất ngờ. Một cử chỉ dịu dàng có khiến hai người gần nhau hơn cả sau lần gặp đó?\n\nĐiều cần quan sát · Vua Cốc (xuôi)\nNgai giữa biển gợi “điềm tĩnh”. Cảm xúc mạnh và hành động chừng mực vẫn có thể song hành. Ở đây, mình chú ý đến mức độ hai bên đáp lại nhau.\n\nKết nối · Kỵ Sĩ Gậy (xuôi)\nNgựa chồm gợi “nhiệt huyết”. Sức bật ban đầu giúp vượt qua ngại ngần. Nếu một người ngừng đề xuất cuộc hẹn, người kia có tiếp tục vun đắp không?\n\nLời khuyên · Ác Quỷ (xuôi)\nXiềng xích gợi “ràng buộc”. Một phần thưởng trước mắt có thể đi kèm cái giá về tự do. Điều bạn từng coi là tình yêu có giống điều bạn cần ở hiện tại?\n\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu\nĐã lưu vào nhật ký"
+    },
+    {
+      "n": "Q-reading-4",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nEm yêu ngành hàng không nhưng không biết có nên theo học không.\n\nThích một ngành và thích nhịp sống của người làm nghề đó là hai phép thử khác nhau.\n\nĐiểm số hay kết quả tuyển sinh cần được kiểm tra bằng thông tin thực tế.\n\nMột môn khó có thể khiến bạn nản nhất thời, còn cảm giác không hứng thú với công việc mỗi ngày lại là dấu hiệu khác.\n\nHoàng Hậu Kiếm là điểm tựa ở vị trí trở ngại. Mình đọc “phân định” trong bối cảnh cách bạn đánh giá năng lực của mình. Sáu Kiếm (“chuyển tiếp”) đặt lại chuyện cách bạn đánh giá năng lực của mình ở góc nhìn khác. Người Treo Ngược (“đổi góc nhìn”) gợi thêm lý do bạn muốn theo ngành này.\n\nNền tảng · Người Treo Ngược (xuôi)\nTạm ngừng thúc ép có thể hé lộ cách hiểu khác. Nhìn lại lý do bạn muốn theo ngành này, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nTrở ngại · Hoàng Hậu Kiếm (xuôi)\nTay mở rộng gợi “phân định”. Ranh giới được nói rõ giúp đối thoại thẳng thắn hơn. Để tìm điểm vướng, một bài kiểm tra khó có đại diện cho năng lực bạn cần trong cả ngành không?\n\nCách học · Sáu Kiếm (xuôi)\nĐi xa nguồn căng thẳng có thể giúp bạn nhìn rõ hơn. Thử bắt đầu từ cách bạn đánh giá năng lực của mình.\n\nĐể phân biệt hai khả năng, hãy kiểm tra cách bạn đánh giá năng lực của mình. Xin xem một bài tập thực tế trong ngành và hỏi người đi trước về một ngày làm việc bình thường.\n\nMình sẽ dùng “chuyển tiếp” của Sáu Kiếm để soi lại “phân định” trên Hoàng Hậu Kiếm. Khi chưa có bài làm hay trải nghiệm thực tế để đối chiếu, rất dễ nhầm cảm giác chưa quen với thiếu năng lực.\n\nBạn bị thu hút bởi điều sẽ học hay bởi hình dung về công việc sau tốt nghiệp?\n\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu\nĐã lưu vào nhật ký"
+    },
+    {
+      "n": "Q-cross",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nCELTIC CROSS✦68 LÁ\nNhững lá bài của bạn\nXem luận giải\nGom bài & về đầu"
+    },
+    {
+      "n": "Q-reading-8",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nGia đình và công việc đều gây áp lực, làm sao cân bằng?\n\nHãy thử tách điều bạn nghĩ về nghề khỏi trải nghiệm ở nơi đang làm.\n\nHiện tại · Hoàng Đế (xuôi)\nNgai đầu cừu gợi “kỷ luật”. Ranh giới rõ giúp mọi người biết phần trách nhiệm của mình. Bạn mong công việc mang lại điều gì ngoài chức danh?\n\nTrở ngại · Tiết Chế (xuôi)\nHai chiếc cốc gợi “điều hòa”. Hai nhu cầu khác nhau có thể được đáp ứng ở những thời điểm khác nhau. Điểm dễ vướng nằm ở điều bạn muốn xây dựng trong nghề.\n\nGốc rễ · Sáu Tiền (xuôi)\nNgười trao tiền gợi “trao đổi”. Cho và nhận gợi câu hỏi về quyền quyết định nguồn lực. Nhìn lại chuyện đã qua, nếu đổi việc, phần thu nhập và thời gian nào bạn không thể đánh đổi?\n\nQuá khứ · Bảy Tiền (xuôi)\nBụi cây kết quả gợi “đánh giá”. Khoảng chờ sau nỗ lực là dịp xem lại hiệu quả. Nhìn lại điều kiện làm việc và thu nhập, điều gì từ trước vẫn ảnh hưởng đến bạn?\n\nMục tiêu · Át Cốc (xuôi)\nNước tràn ly gợi “rung động”. Cảm xúc mới cần không gian để hình thành. Hãy nhớ lần gần nhất bạn thấy mình có ích trong đội. Điều gì giúp bạn làm được vậy?\n\nKhả năng phía trước · Vua Tiền (xuôi)\nNgai nho gợi “quản trị”. Kinh nghiệm quản lý giúp giữ thành quả lâu dài. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều kiện làm việc và thu nhập.\n\nBạn · Bảy Gậy (xuôi)\nĐỉnh đồi gợi “kiên định”. Giữ lập trường cần hiểu rõ điều đáng bảo vệ. Bạn có thể nhận một đầu việc khác để thử hướng mới ngay tại nơi làm không?\n\nBối cảnh · Nữ Tư Tế (xuôi)\nCuộn sách gợi “trực giác”. Im lặng giúp bạn nhận ra điều chưa gọi được thành lời. Ở đây, mình chú ý đến điều bạn muốn xây dựng trong nghề.\n\nHy vọng và lo âu · Bảy Kiếm (xuôi)\nNgười mang kiếm gợi “chiến lược”. Chọn lọc điều chia sẻ có thể bảo vệ kế hoạch còn non. Có nhận xét cụ thể nào về công việc bạn có thể kiểm tra lại với quản lý?\n\nKết quả tiềm năng · Tiểu Đồng Tiền (xuôi)\nNgười ngắm tiền gợi “ham học”. Một kỹ năng thực tế đáng được học từ căn bản. Nếu nhịp hiện tại tiếp diễn, hãy để ý điều kiện làm việc và thu nhập.\n\nĐiểm còn có thể thay đổi nằm ở điều bạn muốn xây dựng trong nghề. Đặt hai phương án cạnh nhau theo thu nhập, giờ làm và kỹ năng bạn muốn phát triển.\n\nHoàng Đế là điểm tựa ở vị trí hiện t"
+    },
+    {
+      "n": "Q-history",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nTiếp tục phiên\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nNhật ký\nTất cả\nTình yêu\nNgười yêu tương lai\nMối quan hệ\nHọc tập\nSự nghiệp\nTài chính\nGia đình\nTình bạn\nBản thân\nHằng ngày\nXuất JSON\nNhập JSON\n2026-12-12 · Hôm nay mình nên chú ý điều gì?\n2026-12-12 · Người yêu tương lai của tôi sẽ là người như thế nào?\n2026-12-12 · Tôi thấy mình đang mất phương hướng.\n2026-12-12 · Em yêu ngành hàng không nhưng không biết có nên theo học không.\n2026-12-12 · Người ta không còn lạnh nhạt nữa, tôi có nên tin họ?\n2026-12-12 · Gia đình và công việc đều gây áp lực, làm sao cân bằng?\n2026-12-12 · Tôi có nên học thêm không?\n2026-12-12 · Tôi nên ở lại công ty hay nghỉ việc?\n2026-12-12 · Tui có nên chờ người yêu cũ không?\n2026-12-12 · Tôi muốn tiết kiệm nhưng chi tiêu quá tay.\nĐã lưu vào nhật ký"
+    },
+    {
+      "n": "Q-badimport",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\n✦\nBạn muốn hỏi điều gì?\n0/400\nBa lá\nBắt đầu trải bài\nTiếp tục phiên\nKhông gian ASMR\nDữ liệu lưu trên thiết bị\nNhật ký\nTất cả\nTình yêu\nNgười yêu tương lai\nMối quan hệ\nHọc tập\nSự nghiệp\nTài chính\nGia đình\nTình bạn\nBản thân\nHằng ngày\nXuất JSON\nNhập JSON\n2026-12-12 · Hôm nay mình nên chú ý điều gì?\n2026-12-12 · Người yêu tương lai của tôi sẽ là người như thế nào?\n2026-12-12 · Tôi thấy mình đang mất phương hướng.\n2026-12-12 · Em yêu ngành hàng không nhưng không biết có nên theo học không.\n2026-12-12 · Người ta không còn lạnh nhạt nữa, tôi có nên tin họ?\n2026-12-12 · Gia đình và công việc đều gây áp lực, làm sao cân bằng?\n2026-12-12 · Tôi có nên học thêm không?\n2026-12-12 · Tôi nên ở lại công ty hay nghỉ việc?\n2026-12-12 · Tui có nên chờ người yêu cũ không?\n2026-12-12 · Tôi muốn tiết kiệm nhưng chi tiêu quá tay.\nKhông thể nhập bản sao này."
+    }
+  ],
+  "audio": [],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 54474.521908
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 240
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 173
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 472
+    },
+    {
+      "name": "Resources",
+      "value": 12
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 7
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 1
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 2
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 9
+    },
+    {
+      "name": "LayoutCount",
+      "value": 380
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 1073
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.193875
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.287563
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 1.028279
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.786239
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000048
+    },
+    {
+      "name": "TaskDuration",
+      "value": 5.088869
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 2.792865
+    },
+    {
+      "name": "ThreadTime",
+      "value": 3.237852
+    },
+    {
+      "name": "ProcessTime",
+      "value": 17.145958
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 18869824
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 31358976
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 54438.945329
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 54438.90242
+    },
+    {
+      "name": "NavigationStart",
+      "value": 54438.849125
+    }
+  ],
+  "external": []
+}

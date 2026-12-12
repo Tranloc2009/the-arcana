@@ -1,0 +1,43 @@
+{
+  "browser": [
+    {
+      "test": "memory",
+      "browser": "160.0.8195.19",
+      "shots": 6,
+      "warnings": 4,
+      "failedRequests": 0,
+      "external": 0,
+      "pageErrors": 0
+    },
+    {
+      "test": "mobile",
+      "browser": "160.0.8195.19",
+      "shots": 17,
+      "warnings": 4,
+      "failedRequests": 1,
+      "external": 0,
+      "pageErrors": 0
+    },
+    {
+      "test": "privacy",
+      "browser": "160.0.8195.19",
+      "shots": 4,
+      "warnings": 4,
+      "failedRequests": 0,
+      "external": 0,
+      "pageErrors": 0
+    },
+    {
+      "test": "reload",
+      "browser": "160.0.8195.19",
+      "shots": 1,
+      "warnings": 4,
+      "failedRequests": 0,
+      "external": 0,
+      "pageErrors": 0
+    }
+  ],
+  "checks": 4488,
+  "probes": 20,
+  "passed": true
+}

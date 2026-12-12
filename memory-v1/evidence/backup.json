@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "episodes": [
+    {
+      "id": "296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "session": "296e2d2e-92be-444a-a6f8-c37d6dd94438",
+      "turn": 0,
+      "at": 1797061193165,
+      "text": "Người ấy có thích tôi không?",
+      "source": "user",
+      "facts": [],
+      "corrected": false,
+      "time": "",
+      "question": true,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "relation": "person",
+      "name": "",
+      "link": "new",
+      "reading": {
+        "spread": "Ba lá",
+        "cards": [
+          {
+            "id": 6,
+            "rev": true
+          },
+          {
+            "id": 22,
+            "rev": false
+          },
+          {
+            "id": 31,
+            "rev": true
+          }
+        ],
+        "roles": [
+          "Quá khứ",
+          "Hiện tại",
+          "Khả năng phía trước"
+        ]
+      },
+      "advice": [
+        "1uxvg0n",
+        "1ibs9a7",
+        "um95iw",
+        "12vka3r",
+        "193ok56",
+        "g7cqap",
+        "1juk2t6",
+        "1fxw7vq",
+        "1mreser",
+        "6mjiz4",
+        "2yp5dh",
+        "9w45mu",
+        "11oggx1",
+        "otfarl"
+      ]
+    },
+    {
+      "id": "aa57968a-204c-434e-91d4-5bfae9b2c886@0",
+      "session": "aa57968a-204c-434e-91d4-5bfae9b2c886",
+      "turn": 0,
+      "at": 1797061196550,
+      "text": "Người ấy đã rủ tôi đi chơi.",
+      "source": "user",
+      "facts": [
+        {
+          "slot": "invitation",
+          "value": "invited",
+          "label": "người ấy đã rủ bạn gặp mặt",
+          "state": "active",
+          "certainty": "reported"
+        }
+      ],
+      "corrected": false,
+      "time": "",
+      "question": false,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "relation": "person",
+      "name": "",
+      "link": "confirmed",
+      "reading": {
+        "spread": "Ba lá",
+        "cards": [
+          {
+            "id": 45,
+            "rev": false
+          },
+          {
+            "id": 5,
+            "rev": false
+          },
+          {
+            "id": 42,
+            "rev": false
+          }
+        ],
+        "roles": [
+          "Quá khứ",
+          "Hiện tại",
+          "Khả năng phía trước"
+        ]
+      },
+      "advice": [
+        "1f0tmp4",
+        "11e2rfo",
+        "jc6f0u",
+        "1baxe2z",
+        "9m7g4",
+        "j1u92m",
+        "yccdnt",
+        "1i5ng30",
+        "1x8yfio",
+        "t4d30h",
+        "b2tfnx",
+        "1ypsgtk",
+        "1r1s6q9",
+        "1bbgdyd",
+        "168qq8r",
+        "4fotss"
+      ]
+    },
+    {
+      "id": "aa57968a-204c-434e-91d4-5bfae9b2c886@1",
+      "session": "aa57968a-204c-434e-91d4-5bfae9b2c886",
+      "turn": 1,
+      "at": 1797061197552,
+      "text": "Đúng",
+      "source": "user",
+      "facts": [],
+      "corrected": false,
+      "time": "",
+      "question": false,
+      "intent": "OutOfScope",
+      "topic": "Mối quan hệ",
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "relation": "person",
+      "name": "",
+      "link": "confirmed",
+      "reading": {
+        "spread": "Ba lá",
+        "cards": [
+          {
+            "id": 45,
+            "rev": false
+          },
+          {
+            "id": 5,
+            "rev": false
+          },
+          {
+            "id": 42,
+            "rev": false
+          }
+        ],
+        "roles": [
+          "Quá khứ",
+          "Hiện tại",
+          "Khả năng phía trước"
+        ]
+      },
+      "advice": [
+        "q259ur",
+        "1rhbqxe",
+        "1rdqqpl",
+        "147tar1"
+      ]
+    },
+    {
+      "id": "296e2d2e-92be-444a-a6f8-c37d6dd94438@1",
+      "session": "296e2d2e-92be-444a-a6f8-c37d6dd94438",
+      "turn": 1,
+      "at": 1797061193519,
+      "text": "Họ đã chủ động nhắn tin.",
+      "source": "user",
+      "facts": [
+        {
+          "slot": "contact",
+          "value": "initiative",
+          "label": "người ấy đã chủ động liên lạc",
+          "state": "active",
+          "certainty": "confirmed"
+        }
+      ],
+      "corrected": true,
+      "time": "",
+      "question": false,
+      "intent": "UnderstandRelationship",
+      "topic": "Mối quan hệ",
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "relation": "person",
+      "name": "",
+      "link": "same-session",
+      "reading": {
+        "spread": "Ba lá",
+        "cards": [
+          {
+            "id": 6,
+            "rev": true
+          },
+          {
+            "id": 22,
+            "rev": false
+          },
+          {
+            "id": 31,
+            "rev": true
+          }
+        ],
+        "roles": [
+          "Quá khứ",
+          "Hiện tại",
+          "Khả năng phía trước"
+        ]
+      },
+      "advice": [],
+      "edited": 1797061199857
+    }
+  ],
+  "graph": [
+    {
+      "from": "me",
+      "to": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "names": [],
+      "relations": [
+        "person"
+      ],
+      "sessions": [
+        "296e2d2e-92be-444a-a6f8-c37d6dd94438",
+        "aa57968a-204c-434e-91d4-5bfae9b2c886"
+      ]
+    }
+  ],
+  "emotions": [],
+  "decisions": [],
+  "semantic": [
+    {
+      "slot": "invitation",
+      "value": "invited",
+      "label": "người ấy đã rủ bạn gặp mặt",
+      "state": "active",
+      "certainty": "reported",
+      "source": "aa57968a-204c-434e-91d4-5bfae9b2c886@0",
+      "at": 1797061196550,
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0"
+    },
+    {
+      "slot": "contact",
+      "value": "initiative",
+      "label": "người ấy đã chủ động liên lạc",
+      "state": "active",
+      "certainty": "confirmed",
+      "source": "296e2d2e-92be-444a-a6f8-c37d6dd94438@1",
+      "at": 1797061193519,
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0"
+    }
+  ],
+  "questions": [
+    {
+      "id": "296e2d2e-92be-444a-a6f8-c37d6dd94438@0",
+      "text": "Người ấy có thích tôi không?",
+      "at": 1797061193165,
+      "person": "person:296e2d2e-92be-444a-a6f8-c37d6dd94438@0"
+    }
+  ],
+  "readings": [
+    {
+      "id": "aa57968a-204c-434e-91d4-5bfae9b2c886",
+      "at": 1797061196550,
+      "spread": "Ba lá",
+      "cards": [
+        {
+          "id": 45,
+          "rev": false
+        },
+        {
+          "id": 5,
+          "rev": false
+        },
+        {
+          "id": 42,
+          "rev": false
+        }
+      ],
+      "roles": [
+        "Quá khứ",
+        "Hiện tại",
+        "Khả năng phía trước"
+      ]
+    },
+    {
+      "id": "296e2d2e-92be-444a-a6f8-c37d6dd94438",
+      "at": 1797061193165,
+      "spread": "Ba lá",
+      "cards": [
+        {
+          "id": 6,
+          "rev": true
+        },
+        {
+          "id": 22,
+          "rev": false
+        },
+        {
+          "id": 31,
+          "rev": true
+        }
+      ],
+      "roles": [
+        "Quá khứ",
+        "Hiện tại",
+        "Khả năng phía trước"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1203 @@
+{
+  "date": "2026-12-12T06:36:50.400Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {},
+  "console": [
+    [
+      "error",
+      " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+    ],
+    [
+      "warning",
+      "[.WebGL-0x29e400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x29e400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x29e400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x29e400622400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-DI7lhN5i.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/pack.worker-DlimtmC3.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-DjSYCR1h.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-BTKpBLS1.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "system",
+      [
+        "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        12,
+        1,
+        {
+          "name": "http://localhost:4173/",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 93.89999999850988,
+          "navigationId": 8681,
+          "initiatorType": "navigation",
+          "deliveryType": "",
+          "nextHopProtocol": "http/1.1",
+          "renderBlockingStatus": "non-blocking",
+          "contentType": "text/html",
+          "contentEncoding": "",
+          "workerStart": 0,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedRouterSource": "",
+          "workerFinalRouterSource": "",
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.19999999552965164,
+          "domainLookupStart": 1.2999999970197678,
+          "domainLookupEnd": 2.7999999970197678,
+          "connectStart": 2.7999999970197678,
+          "secureConnectionStart": 0,
+          "connectEnd": 3.6999999955296516,
+          "requestStart": 3.899999998509884,
+          "responseStart": 5.0999999940395355,
+          "firstInterimResponseStart": 0,
+          "finalResponseHeadersStart": 5.0999999940395355,
+          "responseEnd": 5.899999998509884,
+          "transferSize": 1190,
+          "encodedBodySize": 890,
+          "decodedBodySize": 890,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 24.69999999552965,
+          "domContentLoadedEventStart": 93.59999999403954,
+          "domContentLoadedEventEnd": 93.69999999552965,
+          "domComplete": 93.69999999552965,
+          "loadEventStart": 93.69999999552965,
+          "loadEventEnd": 93.89999999850988,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null,
+          "confidence": {
+            "randomizedTriggerRate": 0.4994798,
+            "value": "low"
+          }
+        },
+        [
+          {
+            "name": "first-paint",
+            "entryType": "paint",
+            "startTime": 44,
+            "duration": 0,
+            "navigationId": 8681,
+            "paintTime": 41.599999994039536,
+            "presentationTime": 44
+          },
+          {
+            "name": "first-contentful-paint",
+            "entryType": "paint",
+            "startTime": 368,
+            "duration": 0,
+            "navigationId": 8681,
+            "paintTime": 200.09999999403954,
+            "presentationTime": 368
+          }
+        ]
+      ]
+    ],
+    [
+      "fps",
+      "idle",
+      {
+        "elapsed": 2203,
+        "n": 78,
+        "mean": 35.539555063232726,
+        "p95": 33.400000000000546,
+        "max": 49.899999999999636,
+        "over50": 0,
+        "intervals": [
+          16.599999999999454,
+          16.599999999999454,
+          16.59999999999991,
+          16.600000000000364,
+          16.600000000000364,
+          16.600000000000364,
+          16.600000000000364,
+          16.600000000000364,
+          16.600000000000364,
+          16.600000000000364,
+          16.600000000000364,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.700000000000728,
+          16.700000000000728,
+          16.700000000000728,
+          16.700000000000728,
+          16.800000000000182,
+          16.800000000000182,
+          16.800000000000182,
+          33.19999999999982,
+          33.19999999999982,
+          33.19999999999982,
+          33.19999999999982,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999973,
+          33.29999999999973,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.30000000000018,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.399999999999636,
+          33.40000000000009,
+          33.40000000000009,
+          33.40000000000009,
+          33.400000000000546,
+          33.400000000000546,
+          33.400000000000546,
+          33.400000000000546,
+          33.400000000000546,
+          49.899999999999636
+        ]
+      }
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào xen kẽ"
+    ],
+    [
+      "fps",
+      "riffle",
+      {
+        "elapsed": 2238,
+        "n": 29,
+        "mean": 13.023861574956971,
+        "p95": 100,
+        "max": 100.10000000000036,
+        "over50": 26,
+        "intervals": [
+          16.699999999999818,
+          33.30000000000018,
+          66.60000000000036,
+          66.60000000000036,
+          66.60000000000036,
+          66.69999999999891,
+          66.69999999999891,
+          66.69999999999982,
+          66.69999999999982,
+          66.70000000000073,
+          66.70000000000073,
+          83.29999999999927,
+          83.29999999999927,
+          83.29999999999927,
+          83.29999999999927,
+          83.29999999999927,
+          83.29999999999927,
+          83.30000000000018,
+          83.30000000000109,
+          83.30000000000109,
+          83.30000000000109,
+          83.39999999999964,
+          83.40000000000146,
+          100,
+          100,
+          100,
+          100,
+          100.10000000000036
+        ]
+      }
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "fps",
+      "fan",
+      {
+        "elapsed": 2228,
+        "n": 18,
+        "mean": 8.031749031465557,
+        "p95": 166.70000000000073,
+        "max": 166.70000000000073,
+        "over50": 14,
+        "intervals": [
+          16.599999999998545,
+          33.30000000000109,
+          50,
+          116.70000000000073,
+          116.70000000000073,
+          133.29999999999927,
+          133.39999999999964,
+          133.39999999999964,
+          133.40000000000146,
+          149.89999999999964,
+          150,
+          150,
+          150,
+          150,
+          166.59999999999854,
+          166.60000000000036,
+          166.70000000000073
+        ]
+      }
+    ],
+    [
+      "fps",
+      "drag",
+      {
+        "elapsed": 3769,
+        "n": 50,
+        "mean": 13.549011475183189,
+        "p95": 166.70000000000073,
+        "max": 183.3000000000011,
+        "over50": 24,
+        "intervals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          133.29999999999927,
+          133.29999999999927,
+          133.29999999999927,
+          133.3000000000011,
+          133.3000000000011,
+          133.3000000000011,
+          133.39999999999964,
+          149.89999999999782,
+          149.89999999999964,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150.10000000000036,
+          150.10000000000218,
+          166.59999999999854,
+          166.6999999999989,
+          166.70000000000073,
+          166.70000000000073,
+          183.29999999999927,
+          183.3000000000011
+        ]
+      }
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "fps",
+      "flip",
+      {
+        "elapsed": 2210,
+        "n": 55,
+        "mean": 24.734334921216597,
+        "p95": 66.70000000000073,
+        "max": 83.40000000000146,
+        "over50": 12,
+        "intervals": [
+          16.599999999998545,
+          16.599999999998545,
+          16.599999999998545,
+          16.69999999999709,
+          16.700000000000728,
+          16.80000000000291,
+          33.20000000000073,
+          33.20000000000073,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.29999999999927,
+          33.30000000000291,
+          33.30000000000291,
+          33.400000000001455,
+          33.400000000001455,
+          33.400000000001455,
+          33.400000000001455,
+          33.400000000001455,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50.099999999998545,
+          50.099999999998545,
+          50.099999999998545,
+          50.099999999998545,
+          50.10000000000218,
+          50.10000000000218,
+          66.59999999999854,
+          66.59999999999854,
+          66.60000000000218,
+          66.70000000000073,
+          83.29999999999927,
+          83.40000000000146
+        ]
+      }
+    ],
+    [
+      "draw",
+      457
+    ],
+    [
+      "heap",
+      {
+        "usedSize": 7355868,
+        "totalSize": 9773056,
+        "embedderHeapUsedSize": 4336768,
+        "backingStorageSize": 2034437
+      }
+    ]
+  ],
+  "shots": [],
+  "audio": [],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 54547.571744
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 201
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 137
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 161
+    },
+    {
+      "name": "Resources",
+      "value": 109
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 6
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 1
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 3
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 12
+    },
+    {
+      "name": "LayoutCount",
+      "value": 19
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 440
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.051099
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.160711
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.057982
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.360656
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000058
+    },
+    {
+      "name": "TaskDuration",
+      "value": 12.440981
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 11.810475
+    },
+    {
+      "name": "ThreadTime",
+      "value": 1.39436
+    },
+    {
+      "name": "ProcessTime",
+      "value": 2.91557
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 7355868
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 9773056
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 54526.528348
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 54526.257831
+    },
+    {
+      "name": "NavigationStart",
+      "value": 54526.164212
+    }
+  ],
+  "external": []
+}

@@ -1,0 +1,36 @@
+{
+  count: 210,
+  clarification: 0,
+  boundary: 0,
+  orientation: 144,
+  before: {
+    banned: 83,
+    keywords: 206,
+    all: 206,
+    repeat: 0,
+    range: 206,
+    unique: 209,
+    top: [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array]
+    ]
+  },
+  after: {
+    banned: 0,
+    keywords: 0,
+    all: 210,
+    repeat: 0,
+    range: 210,
+    unique: 210,
+    top: [
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array],
+      [Array], [Array]
+    ]
+  }
+}
