@@ -1,0 +1,317 @@
+{
+  "summary": [
+    {
+      "k": "desktop",
+      "complete": true,
+      "shots": 33,
+      "requests": 256,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Nhật ký",
+        "Đóng",
+        "Ba lá",
+        "Dữ liệu lưu trên thiết bị",
+        "Kiểm tra và xin lưu bền vững",
+        "Âm thanh",
+        "Bắt đầu trải bài",
+        "Xào xen kẽ",
+        "Chia 2 chồng",
+        "Trải ra bàn",
+        "Lật lá tiếp theo",
+        "Đóng lá",
+        "Xem luận giải",
+        "Thu gọn",
+        "Luận giải",
+        "Gửi",
+        "Lưu",
+        "Chia sẻ",
+        "Lưu ảnh PNG",
+        "/Người ta lúc/",
+        "Thư viện",
+        "Mặt Trăng",
+        "Gom bài và về đầu"
+      ]
+    },
+    {
+      "k": "mobile",
+      "complete": true,
+      "shots": 16,
+      "requests": 219,
+      "external": 0,
+      "failed": 1,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Hôm nay",
+        "Xào tay",
+        "Chia 2 chồng",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Lật lá tiếp theo",
+        "Xem luận giải",
+        "THE ARCANA",
+        "Cài đặt",
+        "Đóng",
+        "Ba lá",
+        "Một lá 1 lá",
+        "Bắt đầu trải bài",
+        "+ Rút thêm",
+        "Gom bài và về đầu",
+        "Thư viện",
+        "Nhật ký"
+      ]
+    },
+    {
+      "k": "touch",
+      "complete": true,
+      "shots": 7,
+      "requests": 120,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Bắt đầu trải bài",
+        "Xào tay",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Lật lá tiếp theo",
+        "Xem luận giải",
+        "Gửi",
+        "Thu gọn",
+        "Luận giải"
+      ]
+    },
+    {
+      "k": "privacy",
+      "complete": true,
+      "shots": 4,
+      "requests": 210,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Cài đặt",
+        "Đóng",
+        "Hôm nay",
+        "Xào tay",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Lật lá tiếp theo",
+        "Xem luận giải",
+        "THE ARCANA",
+        "Gửi",
+        "Nhật ký",
+        "Thư viện",
+        "Mặt Trăng"
+      ]
+    },
+    {
+      "k": "matrix",
+      "complete": true,
+      "shots": 8,
+      "requests": 303,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Cài đặt",
+        "Đóng",
+        "Bắt đầu trải bài",
+        "Ba lá",
+        "Xào tay",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Lật lá tiếp theo",
+        "Xem luận giải",
+        "Lưu",
+        "Gom bài và về đầu",
+        "Xào xen kẽ",
+        "Gửi",
+        "Chọn",
+        "Nhật ký",
+        "Xuất JSON",
+        "Xóa",
+        "Xóa dữ liệu cá nhân"
+      ]
+    },
+    {
+      "k": "sound",
+      "complete": true,
+      "shots": 5,
+      "requests": 115,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Không gian ASMR",
+        "Ẩn giao diện",
+        "/Hiện giao diện/",
+        "Cài đặt",
+        "Đóng",
+        "Xào tay",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Gom bài",
+        "Âm thanh"
+      ]
+    },
+    {
+      "k": "controls",
+      "complete": true,
+      "shots": 1,
+      "requests": 16,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Cài đặt",
+        "/Âm thanh đang tắt/",
+        "/Âm thanh đang bật/",
+        "Đóng",
+        "Bắt đầu trải bài",
+        "Mối quan hệ",
+        "Xào tay",
+        "Chia 2 chồng",
+        "Chia 3 chồng",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Lật lá tiếp theo",
+        "Xem luận giải",
+        "/Đang đọc bài/",
+        "Trải bài",
+        "Hôm nay",
+        "Phiên riêng tư"
+      ]
+    },
+    {
+      "k": "perf",
+      "complete": true,
+      "shots": 0,
+      "requests": 120,
+      "external": 0,
+      "failed": 0,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning"
+      ],
+      "actions": [
+        "Bắt đầu trải bài",
+        "Xào xen kẽ",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Lật lá tiếp theo"
+      ]
+    },
+    {
+      "k": "edge",
+      "complete": true,
+      "shots": 6,
+      "requests": 316,
+      "external": 0,
+      "failed": 2,
+      "pageErrors": 0,
+      "console": [
+        "warning",
+        "warning",
+        "warning",
+        "warning",
+        "error",
+        "error"
+      ],
+      "actions": [
+        "Cài đặt",
+        "Đóng",
+        "Cắt bài",
+        "Trải ra bàn",
+        "Ba lá",
+        "/Một lá/",
+        "Bắt đầu trải bài",
+        "Xào tay",
+        "Lật lá tiếp theo",
+        "Xem luận giải",
+        "Gửi",
+        "Lưu",
+        "Nhật ký",
+        "Xuất JSON",
+        "Gom bài và về đầu",
+        "Thư viện",
+        "Đóng lá",
+        "Không gian ASMR",
+        "Ẩn giao diện",
+        "Mặt Trăng"
+      ]
+    }
+  ],
+  "media": [
+    63.88,
+    1020,
+    614,
+    60,
+    80
+  ],
+  "shares": [
+    [
+      1080,
+      1080
+    ],
+    [
+      1080,
+      1350
+    ],
+    [
+      1080,
+      1920
+    ]
+  ],
+  "shots": 80,
+  "unique": 80,
+  "uniqueFaceHashes": 78
+}

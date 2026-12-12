@@ -1,0 +1,112 @@
+fragments 234 near 0 themes 156
+{ total: 200, topics: 196, intents: 196 }
+scenarios 100 unique 99 ms 12th Gen Intel(R) Core(TM) i5-12400F v24.24.0
+{
+  first: 1.994799999999941,
+  p50: 0.5382999999999356,
+  p95: 1.3639000000000578
+}
+{
+  first: 0.3242000000000189,
+  p50: 0.4517000000000735,
+  p95: 1.14650000000006
+}
+Người ta có thích tui không? Lá bài không thể xác nhận tình cảm của người khác.
+
+Sự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?
+
+Quá khứ · Mặt Trăng (xuôi)
+Nhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+
+Hiện tại · Hai Kiếm (xuôi)
+Hai lựa chọn cân sức khiến quyết định bị treo.
+
+Khả năng phía trước · Đôi Tình Nhân (xuôi)
+Một khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.
+
+Mặt Trăng cho thấy thông tin còn mờ, Hai Kiếm gợi thế lưỡng lự. Đôi Tình Nhân đưa trọng tâm về giá trị bạn muốn giữ khi lựa chọn. Hãy hỏi rõ điều còn thiếu trước khi chọn hướng đi.
+
+Những lần chủ động có được đáp lại một cách nhất quán?
+Sao lúc thì thân thiết lúc thì lạnh nhạt vậy? Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời.
+
+Sự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?
+
+Quá khứ · Mặt Trăng (xuôi)
+Nhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+
+Hiện tại · Hai Kiếm (xuôi)
+Hai lựa chọn cân sức khiến quyết định bị treo.
+
+Khả năng phía trước · Đôi Tình Nhân (xuôi)
+Một khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.
+
+Mặt Trăng cho thấy thông tin còn mờ, Hai Kiếm gợi thế lưỡng lự. Đôi Tình Nhân đưa trọng tâm về giá trị bạn muốn giữ khi lựa chọn. Hãy hỏi rõ điều còn thiếu trước khi chọn hướng đi.
+
+Những lần chủ động có được đáp lại một cách nhất quán?
+Tui có nên chờ người yêu cũ không? Nếu chọn chờ, hãy đặt một mốc để xem lại và xác định điều gì cần thay đổi.
+
+Bạn đang tìm sự thân mật, sự cam kết hay một câu trả lời rõ ràng?
+
+Quá khứ · Mặt Trăng (xuôi)
+Nhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+
+Hiện tại · Hai Kiếm (xuôi)
+Hai lựa chọn cân sức khiến quyết định bị treo.
+
+Khả năng phía trước · Đôi Tình Nhân (xuôi)
+Một khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.
+
+Mặt Trăng cho thấy thông tin còn mờ, Hai Kiếm gợi thế lưỡng lự. Đôi Tình Nhân đưa trọng tâm về giá trị bạn muốn giữ khi lựa chọn. Hãy hỏi rõ điều còn thiếu trước khi chọn hướng đi.
+
+Sự gần gũi nào khiến bạn thấy được tôn trọng?
+Người yêu tương lai của tôi sẽ là người như thế nào? Các lá gợi phẩm chất bạn muốn tìm ở một người đồng hành. Danh tính của họ vẫn là điều chưa biết.
+
+Hãy nghĩ về một ngày bình thường bên nhau. Bạn muốn được lắng nghe theo cách nào?
+
+Quá khứ · Mặt Trăng (xuôi)
+Nhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+
+Hiện tại · Hai Kiếm (xuôi)
+Hai lựa chọn cân sức khiến quyết định bị treo.
+
+Khả năng phía trước · Đôi Tình Nhân (xuôi)
+Một khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.
+
+Mặt Trăng cho thấy thông tin còn mờ, Hai Kiếm gợi thế lưỡng lự. Đôi Tình Nhân đưa trọng tâm về giá trị bạn muốn giữ khi lựa chọn. Hãy hỏi rõ điều còn thiếu trước khi chọn hướng đi.
+
+Phẩm chất nào cần được thể hiện qua hành động lâu dài?
+Tôi nên tiếp tục học ngành này không? Hãy dùng bài để suy ngẫm và kiểm tra quyết định bằng thông tin thực tế.
+
+Hãy đối chiếu môn bạn thích với công việc thật sau khi học xong. Hai điều ấy có gần nhau không?
+
+Quá khứ · Mặt Trăng (xuôi)
+Nhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+
+Hiện tại · Hai Kiếm (xuôi)
+Hai lựa chọn cân sức khiến quyết định bị treo.
+
+Khả năng phía trước · Đôi Tình Nhân (xuôi)
+Một khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.
+
+Mặt Trăng cho thấy thông tin còn mờ, Hai Kiếm gợi thế lưỡng lự. Đôi Tình Nhân đưa trọng tâm về giá trị bạn muốn giữ khi lựa chọn. Hãy hỏi rõ điều còn thiếu trước khi chọn hướng đi.
+
+Bạn gặp khó ở nội dung học hay cách tổ chức thời gian?
+Tôi thấy mình đang mất phương hướng. Khi cảm thấy mất phương hướng, hãy nhìn gần hơn. Việc gì trong tuần này vẫn đáng để bạn dành sức?
+
+Quá khứ · Mặt Trăng (xuôi)
+Nhìn lại chuyện cũ. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+
+Hiện tại · Hai Kiếm (xuôi)
+Hai lựa chọn cân sức khiến quyết định bị treo.
+
+Khả năng phía trước · Đôi Tình Nhân (xuôi)
+Một khả năng để cân nhắc. Sự gắn bó sâu hơn khi lựa chọn phản ánh giá trị cả hai cùng coi trọng.
+
+Mặt Trăng cho thấy thông tin còn mờ, Hai Kiếm gợi thế lưỡng lự. Đôi Tình Nhân đưa trọng tâm về giá trị bạn muốn giữ khi lựa chọn. Hãy hỏi rõ điều còn thiếu trước khi chọn hướng đi.
+
+Điều gì vẫn quan trọng với bạn khi bỏ qua kỳ vọng bên ngoài?
+Tại sao lá The Moon lại xuất hiện? Mặt Trăng (xuôi) ở vị trí quá khứ gợi hình ảnh con đường giữa hai tháp. Khi thông tin còn mờ, nỗi lo dễ lấp đầy những khoảng trống.
+Vậy hai lá cuối có mâu thuẫn nhau không? Hai Kiếm và Đôi Tình Nhân có thể cùng đúng. Bạn có thể đã rõ điều mình coi trọng mà vẫn lưỡng lự giữa hai lựa chọn. Hãy so từng phương án với giá trị ấy.
+Nói rõ hơn về điều bạn vừa giải thích. Chẳng hạn, nếu bạn coi trọng sự nhất quán, hãy nhìn xem mỗi lựa chọn có cho phép bạn sống đúng với điều đó không. Nhìn vào cách hai bên giữ lời qua nhiều lần tương tác.
+Tôi có chắc chắn đậu trường này không? Mình không thể xác định kết quả, danh tính, ngày cụ thể hay quyết định thay bạn. Hãy kiểm tra thông tin thực tế từ nguồn có thẩm quyền.
+PASS

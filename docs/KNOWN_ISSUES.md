@@ -1,0 +1,7 @@
+# Phạm vi chưa đạt
+
+- Đây là MVP. Phòng dùng phông 2D phối với bài WebGL 3D. Nội thất, bàn, nến, thạch anh và cửa sổ chưa phải mesh độc lập. Chưa có camera đi xuyên phòng hay mô phỏng vật lý bàn tay. Các tư thế và tiêu cự chuyển theo bước. Một số tỷ lệ màn hình làm hình nền co giãn.
+- Khi xếp chồng chỉ vẽ mẫu lớp giấy để giảm tải. Hai cách xào cùng dùng Fisher–Yates với hoạt ảnh khác nhau. Cắt theo 2 hoặc 3 phần gần bằng nhau. Kéo và thả tự đặt vào vị trí kế tiếp. Trên điện thoại Celtic Cross xếp lưới. Các lá chồng nhau có thể khó chạm. Bản nhẹ không có chiều sâu thực. ASMR là âm thanh tổng hợp, chưa đánh giá bằng tai trên nhiều thiết bị.
+- 234 đoạn có cấu trúc, chưa đạt 3.000–5.000. Chưa đủ ma trận lá × chiều × vị trí × chủ đề. Dữ liệu đóng gói trong JS rồi chia nhóm vào IndexedDB. Chưa tải riêng từng gói. Ontology, ngữ cảnh, giải quyết mâu thuẫn, kiểm tra an toàn và 5 phong cách ở mức quy tắc cơ bản. Nhận diện có thể nhầm câu nhiều ý, từ không dấu và chuyển người được nhắc tới. Không phải công cụ đánh giá khủng hoảng.
+- Cần lưu thủ công sau khi sửa ghi chú. Chuyển màn hình có thể mất phiên chưa lưu. Tránh mở đồng thời nhiều tab khi rút lá ngày. Chưa kiểm thử mất quota, nâng cấp database cũ, quản lý xóa/tải lại từng tài nguyên, cài PWA từ giao diện hệ điều hành, xuất nhập trên thiết bị khác hoặc toàn bộ 10 trải bài qua E2E.
+- Mục tiêu FPS, iPhone và GPU thật chưa xác minh. Bundle chính trên 500 kB trước gzip. Vite có cảnh báo kích thước và chú thích tối ưu hóa của Zod. Chưa có đánh giá tiếp cận độc lập. Không có nghiên cứu thực nghiệm local LLM.

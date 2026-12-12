@@ -1,0 +1,71 @@
+vite v6.4.6 building for production...
+transforming...
+✓ 2331 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/registerSW.js                                                     0.13 kB
+dist/manifest.webmanifest                                              0.32 kB
+dist/index.html                                                        0.89 kB │ gzip:   0.49 kB
+dist/assets/be-vietnam-pro-vietnamese-400-normal-BuGn0gnm.woff         6.57 kB
+dist/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2    6.76 kB
+dist/assets/cormorant-garamond-vietnamese-500-normal-DqXqCC0q.woff     9.33 kB
+dist/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2       11.53 kB
+dist/assets/be-vietnam-pro-latin-400-normal-bXgqVju9.woff             16.43 kB
+dist/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2            21.17 kB
+dist/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2        23.31 kB
+dist/assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff         31.37 kB
+dist/assets/worker-BJPesMyL.js                                       131.62 kB
+dist/assets/index-1WtQ94pp.css                                        10.01 kB │ gzip:   3.36 kB
+dist/assets/index-e3ldWTuM.js                                        939.12 kB │ gzip: 265.25 kB
+✓ built in 7.22s
+
+PWA v2.0.0
+mode      generateSW
+precache  96 entries (11050.92 KiB)
+files generated
+  dist/sw.js
+160.0.8195.19
+Sẵn sàng sử dụng offline · 93/93 tệp · khoảng 11 MB
+drag BA LÁ✦1 / 3
+Chọn lá cho “Hiện tại”
+[
+  'Lá bài không thể xác nhận tình cảm của người khác.\n' +
+    '\n' +
+    'Sự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n' +
+    '\n' +
+    'Quá khứ · Hoàng Hậu Cốc (xuôi)\n' +
+    'Nhìn lại chuyện cũ. Lắng nghe kỹ giúp nhận ra sắc thái đằng sau lời nói.\n' +
+    '\n' +
+    'Hiện tại · Ngôi Sao (xuôi)\n' +
+    'Sau biến động, một dấu hiệu hồi phục nhỏ cũng đáng được ghi nhận.\n' +
+    '\n' +
+    'Khả năng phía trước · Tám Gậy (xuôi)\n' +
+    'Một khả năng để cân nhắc. Nhiều chuyển động cùng lúc đòi hỏi phản hồi kịp thời.\n' +
+    '\n' +
+    'Hoàng Hậu Cốc (quá khứ) gợi chủ đề “đồng cảm”, còn Ngôi Sao (hiện tại) hướng đến “hy vọng”. Bạn có thể nhìn lại đời sống cảm xúc trước khi quyết định cách ứng xử với vấn đề thuộc về bài học dài hạn.\n' +
+    '\n' +
+    'Những lần chủ động có được đáp lại một cách nhất quán?',
+  'Lúc gần gũi, lúc lạnh nhạt có thể khiến bạn khó biết mình đang đứng ở đâu. Hãy xem sự quan tâm có đi cùng việc giữ lời. Bạn có thể hỏi “Dạo này mình thấy nhịp liên lạc thay đổi. Bạn muốn tụi mình giữ liên lạc thế nào?”',
+  'Ngôi Sao (hiện tại) gợi chủ đề “hy vọng”, còn Tám Gậy (khả năng phía trước) hướng đến “tăng tốc”. Bạn có thể nhìn lại bài học dài hạn trước khi quyết định cách ứng xử với vấn đề thuộc về động lực hành động.',
+  'Tám Gậy đặt ra một câu hỏi về “tăng tốc”. Hãy nhìn vào một lần tương tác gần nhất. Bạn cần sự rõ ràng, sự quan tâm hay thêm khoảng riêng?',
+  'Nếu chọn chờ, hãy đặt một mốc để xem lại và xác định điều gì cần thay đổi. Nếu đến mốc ấy mọi thứ vẫn như cũ, bạn muốn dành thời gian của mình cho điều gì?',
+  'Quá khứ — đồng cảm • Hiện tại — hy vọng • Khả năng phía trước — tăng tốc. Xác nhận đầu mối đang chờ trước khi thúc tiến độ.'
+]
+external [] errors []
+THE ARCANA
+Trải bài
+Hôm nay
+Nhật ký
+Thư viện
+Luận giải
+
+Người ta có thích tui không?
+
+Lá bài không thể xác nhận tình cảm của người khác.
+
+Sự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?
+
+Quá khứ · Hoàng Hậu Cốc (xuôi)
+Nhìn lại chuyện cũ. Lắng nghe kỹ giúp nhận ra sắc thái đằng sau lời nói.
+
+Hiện tại · Ngôi

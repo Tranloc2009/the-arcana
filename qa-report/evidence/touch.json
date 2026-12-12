@@ -1,0 +1,1171 @@
+{
+  "date": "2026-12-12T02:20:49.306Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "isMobile": true,
+    "hasTouch": true
+  },
+  "console": [
+    [
+      "warning",
+      "[.WebGL-0x54b400606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x54b400606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x54b400606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x54b400606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-e3ldWTuM.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-1WtQ94pp.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BJPesMyL.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-e3ldWTuM.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-1WtQ94pp.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BJPesMyL.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BJPesMyL.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "touch raf",
+      "fan",
+      28.78645995907467,
+      [
+        5142.9,
+        5209.6,
+        5276.3,
+        5359.6,
+        5426.2,
+        5492.9,
+        5559.6,
+        5626.2,
+        5692.9,
+        5759.5,
+        5826.3,
+        5892.9,
+        5959.5,
+        6026.2,
+        6109.6,
+        6126.2,
+        6209.5,
+        6259.5,
+        6309.5,
+        6359.6,
+        6426.2,
+        6476.2,
+        6526.2,
+        6592.9,
+        6642.9,
+        6692.9,
+        6759.6,
+        6809.6,
+        6859.5,
+        6909.5,
+        6959.6,
+        7026.2,
+        7076.2,
+        7142.8,
+        7209.5,
+        7226.2,
+        7242.8,
+        7259.5,
+        7276.2,
+        7292.8,
+        7309.5,
+        7326.1,
+        7342.9,
+        7359.5,
+        7376.1,
+        7392.8,
+        7409.5,
+        7426.1,
+        7442.9,
+        7459.5,
+        7476.2,
+        7492.9,
+        7509.5,
+        7526.2,
+        7542.8,
+        7559.5,
+        7576.1,
+        7592.8,
+        7609.5,
+        7626.2,
+        7642.8,
+        7659.4,
+        7676.2,
+        7692.8,
+        7709.5,
+        7726.1,
+        7742.8,
+        7759.5,
+        7776.2,
+        7792.8,
+        7809.5,
+        7826.2,
+        7842.8,
+        7859.5,
+        7876.2,
+        7892.9,
+        7909.4,
+        7926.1,
+        7942.8,
+        7959.4,
+        7976.2,
+        7992.8,
+        8009.5,
+        8026.2
+      ]
+    ],
+    [
+      "touch raf",
+      "drag",
+      46.03320740340963,
+      [
+        8042.8,
+        8042.8,
+        8059.5,
+        8059.5,
+        8109.5,
+        8109.5,
+        8159.4,
+        8159.4,
+        8209.5,
+        8209.5,
+        8276.2,
+        8276.2,
+        8326.2,
+        8326.2,
+        8392.8,
+        8392.8,
+        8442.8,
+        8442.8,
+        8492.8,
+        8492.8,
+        8542.8,
+        8542.8,
+        8592.8,
+        8592.8,
+        8642.8,
+        8642.8,
+        8692.8,
+        8692.8,
+        8726.2,
+        8726.2,
+        8776.1,
+        8776.1,
+        8826.1,
+        8826.1,
+        8892.8,
+        8892.8,
+        8942.7,
+        8942.7,
+        9026.1,
+        9026.1,
+        9076.1,
+        9076.1,
+        9126.1,
+        9126.1,
+        9176.1,
+        9176.1,
+        9226.1,
+        9226.1,
+        9276.1,
+        9276.1,
+        9309.4,
+        9309.4,
+        9359.4,
+        9359.4,
+        9409.4,
+        9409.4,
+        9459.5,
+        9459.5,
+        9526.1,
+        9526.1,
+        9576.1,
+        9576.1,
+        9626.1,
+        9626.1,
+        9659.4,
+        9659.4,
+        9709.4,
+        9709.4,
+        9742.8,
+        9742.8,
+        9792.7,
+        9792.7,
+        9876,
+        9876,
+        9959.4,
+        9959.4,
+        10026,
+        10026,
+        10126.1,
+        10126.1,
+        10209.4,
+        10209.4,
+        10292.7,
+        10292.7,
+        10376.1,
+        10376.1,
+        10476,
+        10476,
+        10559.3,
+        10559.3,
+        10626,
+        10626,
+        10709.4,
+        10709.4,
+        10726.1,
+        10726.1,
+        10742.7,
+        10742.7,
+        10759.3,
+        10759.3,
+        10776,
+        10776,
+        10792.7,
+        10792.7,
+        10809.4,
+        10809.4,
+        10826,
+        10826,
+        10842.7,
+        10842.7,
+        10859.3,
+        10859.3,
+        10876,
+        10876,
+        10892.6,
+        10892.6,
+        10909.4,
+        10909.4,
+        10926,
+        10926,
+        10942.6,
+        10942.6,
+        10959.3,
+        10959.3,
+        10976,
+        10976,
+        11009.4,
+        11009.4,
+        11026.1,
+        11026.1,
+        11059.4,
+        11059.4,
+        11076,
+        11076,
+        11092.7,
+        11092.7,
+        11109.4,
+        11109.4,
+        11142.7,
+        11142.7,
+        11159.3,
+        11159.3,
+        11176,
+        11176,
+        11192.7,
+        11192.7
+      ]
+    ],
+    [
+      "shot",
+      "T1-drag"
+    ],
+    [
+      "progress",
+      "BA LÁ✦1 / 3\nChọn lá cho “Hiện tại”"
+    ],
+    [
+      "shot",
+      "T2-three"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "shot",
+      "T3-flipped"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "T4-panel"
+    ],
+    [
+      "button",
+      "Gửi"
+    ],
+    [
+      "answers",
+      [
+        "Có điều gì trong nhà mọi người ngầm mong bạn hiểu nhưng chưa ai nói thành lời?\n\nQuá khứ · Bốn Gậy (xuôi)\nNhìn lại chuyện cũ. Một cột mốc chung giúp củng cố cảm giác thuộc về.\n\nHiện tại · Kỵ Sĩ Cốc (xuôi)\nMột lời mời chân thành có thể mở đường đối thoại.\n\nKhả năng phía trước · Ba Cốc (ngược)\nMột khả năng để cân nhắc. Ở giữa đám đông vẫn có thể thiếu kết nối thật.\n\nKỵ Sĩ Cốc (hiện tại) gợi chủ đề “lãng mạn”, còn Ba Cốc (khả năng phía trước) hướng đến “lạc lõng”. Cả hai cùng đặt trọng tâm vào đời sống cảm xúc.\n\nTrong nhà, trách nhiệm nào chưa từng được thỏa thuận rõ?",
+        "Mình chưa hiểu ý này. Bạn có thể hỏi về một lá đã lật, liên kết giữa các lá hoặc một bước thực tế."
+      ]
+    ],
+    [
+      "shot",
+      "T5-reply"
+    ],
+    [
+      "shot",
+      "T6-landscape"
+    ],
+    [
+      "button",
+      "Thu gọn"
+    ],
+    [
+      "shot",
+      "T7-collapse"
+    ],
+    [
+      "button",
+      "Luận giải"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "T1-drag",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nBA LÁ✦1 / 3\nChọn lá cho “Hiện tại”\n\nChạm hoặc kéo một lá ra khỏi bộ\n\nGom bài & về đầu"
+    },
+    {
+      "n": "T2-three",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nBA LÁ✦75 LÁ\nChạm vào từng lá để lật\nLật lá tiếp theo\nGom bài & về đầu"
+    },
+    {
+      "n": "T3-flipped",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nBA LÁ✦75 LÁ\nNhững lá bài của bạn\nXem luận giải\nGom bài & về đầu"
+    },
+    {
+      "n": "T4-panel",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nTôi muốn học nhưng gia đình phản đối, nên làm gì?\n\nCó điều gì trong nhà mọi người ngầm mong bạn hiểu nhưng chưa ai nói thành lời?\n\nQuá khứ · Bốn Gậy (xuôi)\nNhìn lại chuyện cũ. Một cột mốc chung giúp củng cố cảm giác thuộc về.\n\nHiện tại · Kỵ Sĩ Cốc (xuôi)\nMột lời mời chân thành có thể mở đường đối thoại.\n\nKhả năng phía trước · Ba Cốc (ngược)\nMột khả năng để cân nhắc. Ở giữa đám đông vẫn có thể thiếu kết nối thật.\n\nKỵ Sĩ Cốc (hiện tại) gợi chủ đề “lãng mạn”, còn Ba Cốc (khả năng phía trước) hướng đến “lạc lõng”. Cả hai cùng đặt trọng tâm vào đời sống cảm xúc.\n\nTrong nhà, trách nhiệm nào chưa từng được thỏa thuận rõ?\n\n+ Rút thêm\nLưu\nChia sẻ"
+    },
+    {
+      "n": "T5-reply",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "text": "THE ARCANA\nLuận giải\n\nTôi muốn học nhưng gia đình phản đối, nên làm gì?\n\nCó điều gì trong nhà mọi người ngầm mong bạn hiểu nhưng chưa ai nói thành lời?\n\nQuá khứ · Bốn Gậy (xuôi)\nNhìn lại chuyện cũ. Một cột mốc chung giúp củng cố cảm giác thuộc về.\n\nHiện tại · Kỵ Sĩ Cốc (xuôi)\nMột lời mời chân thành có thể mở đường đối thoại.\n\nKhả năng phía trước · Ba Cốc (ngược)\nMột khả năng để cân nhắc. Ở giữa đám đông vẫn có thể thiếu kết nối thật.\n\nKỵ Sĩ Cốc (hiện tại) gợi chủ đề “lãng mạn”, còn Ba Cốc (khả năng phía trước) hướng đến “lạc lõng”. Cả hai cùng đặt trọng tâm vào đời sống cảm xúc.\n\nTrong nhà, trách nhiệm nào chưa từng được thỏa thuận rõ?\n\nNếu ba mẹ vẫn ngăn cản thì sao?\n\nMình chưa hiểu ý này. Bạn có thể hỏi về một lá đã lật, liên kết giữa các lá hoặc một bước thực tế.\n\n+ Rút thêm\nLưu\nChia sẻ"
+    },
+    {
+      "n": "T6-landscape",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nTôi muốn học nhưng gia đình phản đối, nên làm gì?\n\nCó điều gì trong nhà mọi người ngầm mong bạn hiểu nhưng chưa ai nói thành lời?\n\nQuá khứ · Bốn Gậy (xuôi)\nNhìn lại chuyện cũ. Một cột mốc chung giúp củng cố cảm giác thuộc về.\n\nHiện tại · Kỵ Sĩ Cốc (xuôi)\nMột lời mời chân thành có thể mở đường đối thoại.\n\nKhả năng phía trước · Ba Cốc (ngược)\nMột khả năng để cân nhắc. Ở giữa đám đông vẫn có thể thiếu kết nối thật.\n\nKỵ Sĩ Cốc (hiện tại) gợi chủ đề “lãng mạn”, còn Ba Cốc (khả năng phía trước) hướng đến “lạc lõng”. Cả hai cùng đặt trọng tâm vào đời sống cảm xúc.\n\nTrong nhà, trách nhiệm nào chưa từng được thỏa thuận rõ?\n\nNếu ba mẹ vẫn ngăn cản thì sao?\n\nMình chưa hiểu ý này. Bạn có thể hỏi về một lá đã lật, liên kết giữa các lá hoặc một bước thực tế.\n\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu"
+    },
+    {
+      "n": "T7-collapse",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\nGom bài & về đầu"
+    }
+  ],
+  "audio": [],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 39184.741524
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 0
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 238
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 229
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 318
+    },
+    {
+      "name": "Resources",
+      "value": 108
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 7
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 1
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 3
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 11
+    },
+    {
+      "name": "LayoutCount",
+      "value": 31
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 807
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.084341
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.569933
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.146157
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.732733
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000038
+    },
+    {
+      "name": "TaskDuration",
+      "value": 13.267716
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 11.734514
+    },
+    {
+      "name": "ThreadTime",
+      "value": 2.761352
+    },
+    {
+      "name": "ProcessTime",
+      "value": 5.543333
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 8503436
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 12992512
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 39165.862485
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 39165.586146
+    },
+    {
+      "name": "NavigationStart",
+      "value": 39165.490187
+    }
+  ],
+  "external": []
+}

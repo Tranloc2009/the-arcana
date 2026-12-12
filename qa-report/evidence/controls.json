@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-12T02:21:25.984Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {
+    "serviceWorkers": "block"
+  },
+  "console": [
+    [
+      "warning",
+      "Service Worker registration blocked by Playwright"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x623400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x623400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x623400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x623400624800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-e3ldWTuM.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-1WtQ94pp.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BJPesMyL.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BJPesMyL.js",
+      "script"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "/Âm thanh đang tắt/"
+    ],
+    [
+      "button",
+      "/Âm thanh đang bật/"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Bắt đầu trải bài"
+    ],
+    [
+      "button",
+      "Mối quan hệ"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "button",
+      "Chia 2 chồng"
+    ],
+    [
+      "button",
+      "Chia 3 chồng"
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Lật lá tiếp theo"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "shot",
+      "C1-cancel"
+    ],
+    [
+      "button",
+      "/Đang đọc bài/"
+    ],
+    [
+      "cancel",
+      [
+        "Át Kiếm",
+        "Chín Gậy",
+        "Mười Gậy"
+      ],
+      [
+        "Át Kiếm",
+        "Chín Gậy",
+        "Mười Gậy"
+      ],
+      "flip"
+    ],
+    [
+      "button",
+      "Xem luận giải"
+    ],
+    [
+      "retry",
+      "Lá bài không thể xác nhận tình cảm của người khác.\n\nSự im lặng có nhiều cách hiểu. Điều gì đã được nói thẳng và điều gì bạn đang phải tự đoán?\n\nQuá khứ · Át Kiếm (xuôi)\nNhìn lại chuyện cũ. Một câu hỏi chính xác có thể cắt qua tranh cãi dài.\n\nHiện tại · Chín Gậy (xuôi)\nKinh nghiệm vượt khó giúp bạn biết cách đề phòng.\n\nKhả năng phía trước · Mười Gậy (xuôi)\nMột khả năng để cân nhắc. Nhận quá nhiều trách nhiệm dễ che khuất mục đích ban đầu.\n\nChín Gậy (hiện tại) gợi chủ đề “bền chí”, còn Mười Gậy (khả năng phía trước) hướng đến “gánh nặng”. Cả hai cùng đặt trọng tâm vào động lực hành động.\n\nNhững lần chủ động có được đáp lại một cách nhất quán?"
+    ],
+    [
+      "button",
+      "Trải bài"
+    ],
+    [
+      "nav",
+      {
+        "contentMetadata": 5,
+        "contentPacks": 5,
+        "dailyReadings": 0,
+        "journalEntries": 0,
+        "messages": 0,
+        "preferences": 1,
+        "sessionContexts": 0,
+        "sessions": 0
+      }
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Hôm nay"
+    ],
+    [
+      "fresh-private",
+      "Hãy tắt phiên riêng tư để giữ lá bài theo ngày."
+    ],
+    [
+      "button",
+      "Phiên riêng tư"
+    ],
+    [
+      "button",
+      "Đóng"
+    ]
+  ],
+  "shots": [
+    {
+      "n": "C1-cancel",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nLuận giải\n\nTụi em nhắn nhau đều mà anh ấy ít chủ động, có nên tiến thêm?\n\nĐang đọc bài · Hủy\n+ Rút thêm\nLưu\nChia sẻ\nGom bài & về đầu"
+    }
+  ],
+  "audio": [
+    {
+      "contextId": "5c27ff81-2a34-4493-adf7-9951e13b7fd2",
+      "contextType": "realtime",
+      "contextState": "suspended",
+      "callbackBufferSize": 441,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 44100,
+      "renderQuantumSize": 128
+    },
+    "AudioDestination",
+    {
+      "contextId": "5c27ff81-2a34-4493-adf7-9951e13b7fd2",
+      "contextType": "realtime",
+      "contextState": "running",
+      "callbackBufferSize": 441,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 44100,
+      "renderQuantumSize": 128
+    },
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain"
+  ],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 39211.246503
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 16
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 489
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 476
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 788
+    },
+    {
+      "name": "Resources",
+      "value": 14
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 10
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 0
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 1
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 157
+    },
+    {
+      "name": "LayoutCount",
+      "value": 46
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 438
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.073297
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.271084
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.184739
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.358348
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000058
+    },
+    {
+      "name": "TaskDuration",
+      "value": 1.817665
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 0.930139
+    },
+    {
+      "name": "ThreadTime",
+      "value": 1.269273
+    },
+    {
+      "name": "ProcessTime",
+      "value": 3.261169
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 10319440
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 18497536
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 39202.341459
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 39202.262876
+    },
+    {
+      "name": "NavigationStart",
+      "value": 39202.168453
+    }
+  ],
+  "external": []
+}

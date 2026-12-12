@@ -1,0 +1,1028 @@
+{
+  "date": "2026-12-12T02:19:34.759Z",
+  "browser": "160.0.8195.19",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "options": {},
+  "console": [
+    [
+      "warning",
+      "[.WebGL-0x7d4c00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x7d4c00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x7d4c00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    ],
+    [
+      "warning",
+      "[.WebGL-0x7d4c00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    ],
+    [
+      "warning",
+      "The ScriptProcessorNode is deprecated. Use AudioWorkletNode instead. (https://bit.ly/audio-worklet)"
+    ]
+  ],
+  "errors": [],
+  "fail": [],
+  "requests": [
+    [
+      "GET",
+      "http://localhost:4173/",
+      "document"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-e3ldWTuM.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-1WtQ94pp.css",
+      "stylesheet"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/sw.js",
+      "script"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/registerSW.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/manifest.webmanifest",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/index.html",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/back.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/512.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/192.png",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/9.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/8.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/77.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/76.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/75.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/74.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/73.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/72.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/71.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/70.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/7.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/69.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/68.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/67.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/66.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/65.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/64.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/63.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/62.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/61.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/60.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/6.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/59.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/58.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/57.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/56.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/55.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/54.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/room.webp",
+      "image"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/53.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/52.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/51.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/50.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/5.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/49.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/48.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/47.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/46.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/45.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/44.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/43.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/42.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/41.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/40.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "font"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/4.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/39.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/38.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/37.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/36.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/35.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/34.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/33.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/32.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/31.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/30.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/3.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/29.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/28.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/27.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/26.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/25.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/24.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/23.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/22.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/21.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/20.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/2.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/19.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/18.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/17.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/16.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/15.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/14.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/13.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/12.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/11.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/10.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/1.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/cards/0.webp",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/worker-BJPesMyL.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-e3ldWTuM.js",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/index-1WtQ94pp.css",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-vietnamese-500-normal-BZGLGj12.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-vietnamese-400-normal-CRcqvyg1.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/assets/be-vietnam-pro-latin-400-normal-PpnXBOrz.woff2",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ],
+    [
+      "GET",
+      "http://localhost:4173/required.json",
+      "fetch"
+    ]
+  ],
+  "steps": [
+    [
+      "button",
+      "Không gian ASMR"
+    ],
+    [
+      "shot",
+      "A1-asmr"
+    ],
+    [
+      "ambient",
+      {
+        "sec": 1.811156462585034,
+        "rms": 0.005381200536498335,
+        "peak": 0.019329145550727844
+      }
+    ],
+    [
+      "button",
+      "Ẩn giao diện"
+    ],
+    [
+      "shot",
+      "A2-hidden"
+    ],
+    [
+      "button",
+      "/Hiện giao diện/"
+    ],
+    [
+      "button",
+      "Cài đặt"
+    ],
+    [
+      "all-zero",
+      {
+        "sec": 3.8080725623582765,
+        "rms": 0,
+        "peak": 0
+      }
+    ],
+    [
+      "wind",
+      {
+        "sec": 4.504671201814059,
+        "rms": 0.011176312618048106,
+        "peak": 0.04113379865884781
+      }
+    ],
+    [
+      "candle",
+      {
+        "sec": 5.294149659863946,
+        "rms": 0.021356397608856464,
+        "peak": 0.08115410804748535
+      }
+    ],
+    [
+      "rain",
+      {
+        "sec": 5.990748299319728,
+        "rms": 0.035820235608926346,
+        "peak": 0.12338675558567047
+      }
+    ],
+    [
+      "paper-idle",
+      {
+        "sec": 6.733786848072563,
+        "rms": 0.000003801255925887835,
+        "peak": 0.00005081688141217455
+      }
+    ],
+    [
+      "shot",
+      "A3-mixer"
+    ],
+    [
+      "button",
+      "Đóng"
+    ],
+    [
+      "button",
+      "Xào tay"
+    ],
+    [
+      "paper",
+      {
+        "sec": 8.684263038548753,
+        "rms": 0.03394603120692257,
+        "peak": 0.20785094797611237
+      }
+    ],
+    [
+      "button",
+      "Cắt bài"
+    ],
+    [
+      "button",
+      "Trải ra bàn"
+    ],
+    [
+      "shot",
+      "A4-fan"
+    ],
+    [
+      "button",
+      "Gom bài"
+    ],
+    [
+      "shot",
+      "A5-gather"
+    ],
+    [
+      "button",
+      "Âm thanh"
+    ],
+    [
+      "off",
+      {
+        "sec": 13.839092970521541,
+        "rms": 0,
+        "peak": 0
+      }
+    ],
+    [
+      "wav",
+      44100,
+      13.839092970521541
+    ]
+  ],
+  "shots": [
+    {
+      "n": "A1-asmr",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nASMR✦78 LÁ\nXào bộ bài\nXào tay\nXào xen kẽ\nGom bài & về đầu\nẨn giao diện"
+    },
+    {
+      "n": "A2-hidden",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "✧ Hiện giao diện"
+    },
+    {
+      "n": "A3-mixer",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nASMR✦78 LÁ\nXào bộ bài\nXào tay\nXào xen kẽ\nGom bài & về đầu\nẨn giao diện\nCài đặt\n\nTHE ARCANA diễn giải Tarot bằng quy tắc trên thiết bị để bạn suy ngẫm. Bài không thể tiên tri hay đọc suy nghĩ.\n\nPhong cách\nDịu dàng\nHuyền bí\nTrực tiếp\nLạc quan\nPhân tích\nĐộ dài\nNgắn gọn\nTiêu chuẩn\nChuyên sâu\nCho phép bài ngược từ phiên sau\nChế độ nhẹ\nPhiên riêng tư (chọn ở màn hình đầu)\nÂm thanh đang bật\nGió đêm\nNến\nMưa\nGiấy\n\nSẵn sàng sử dụng offline · 93/93 tệp · khoảng 11 MB\n\nKiểm tra và xin lưu bền vững\n\nDữ liệu trình duyệt có thể bị xóa và không được ứng dụng mã hóa. Hãy sao lưu nhật ký.\n\nXóa dữ liệu cá nhân"
+    },
+    {
+      "n": "A4-fan",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nASMR✦78 LÁ\nTrải bài tự do\nGom bài\nGom bài & về đầu\nẨn giao diện"
+    },
+    {
+      "n": "A5-gather",
+      "size": {
+        "width": 1360,
+        "height": 820
+      },
+      "text": "THE ARCANA\nTrải bài\nHôm nay\nNhật ký\nThư viện\nASMR✦78 LÁ\nXào bộ bài\nXào tay\nXào xen kẽ\nGom bài & về đầu\nẨn giao diện"
+    }
+  ],
+  "audio": [
+    {
+      "contextId": "099ffc56-f020-4c35-a481-1d38c95958da",
+      "contextType": "realtime",
+      "contextState": "suspended",
+      "callbackBufferSize": 441,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 44100,
+      "renderQuantumSize": 128
+    },
+    "AudioDestination",
+    {
+      "contextId": "099ffc56-f020-4c35-a481-1d38c95958da",
+      "contextType": "realtime",
+      "contextState": "running",
+      "callbackBufferSize": 441,
+      "maxOutputChannelCount": 2,
+      "sampleRate": 44100,
+      "renderQuantumSize": 128
+    },
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "ScriptProcessor",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "BiquadFilter",
+    "Gain",
+    "Oscillator",
+    "Gain",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter",
+    "AudioBufferSource",
+    "Gain",
+    "BiquadFilter"
+  ],
+  "complete": true,
+  "metrics": [
+    {
+      "name": "Timestamp",
+      "value": 39107.212848
+    },
+    {
+      "name": "AudioHandlers",
+      "value": 17
+    },
+    {
+      "name": "AudioWorkletProcessors",
+      "value": 0
+    },
+    {
+      "name": "Documents",
+      "value": 1
+    },
+    {
+      "name": "Frames",
+      "value": 1
+    },
+    {
+      "name": "JSEventListeners",
+      "value": 335
+    },
+    {
+      "name": "LayoutObjects",
+      "value": 227
+    },
+    {
+      "name": "MediaKeySessions",
+      "value": 0
+    },
+    {
+      "name": "MediaKeys",
+      "value": 0
+    },
+    {
+      "name": "Nodes",
+      "value": 246
+    },
+    {
+      "name": "Resources",
+      "value": 107
+    },
+    {
+      "name": "ContextLifecycleStateObservers",
+      "value": 8
+    },
+    {
+      "name": "V8PerContextDatas",
+      "value": 2
+    },
+    {
+      "name": "WorkerGlobalScopes",
+      "value": 1
+    },
+    {
+      "name": "UACSSResources",
+      "value": 0
+    },
+    {
+      "name": "RTCPeerConnections",
+      "value": 0
+    },
+    {
+      "name": "ResourceFetchers",
+      "value": 3
+    },
+    {
+      "name": "AdSubframes",
+      "value": 0
+    },
+    {
+      "name": "DetachedScriptStates",
+      "value": 0
+    },
+    {
+      "name": "ArrayBufferContents",
+      "value": 18
+    },
+    {
+      "name": "LayoutCount",
+      "value": 29
+    },
+    {
+      "name": "RecalcStyleCount",
+      "value": 269
+    },
+    {
+      "name": "LayoutDuration",
+      "value": 0.068266
+    },
+    {
+      "name": "RecalcStyleDuration",
+      "value": 0.119056
+    },
+    {
+      "name": "DevToolsCommandDuration",
+      "value": 0.379391
+    },
+    {
+      "name": "ScriptDuration",
+      "value": 0.430174
+    },
+    {
+      "name": "V8CompileDuration",
+      "value": 0.000064
+    },
+    {
+      "name": "TaskDuration",
+      "value": 7.747295
+    },
+    {
+      "name": "TaskOtherDuration",
+      "value": 6.750344
+    },
+    {
+      "name": "ThreadTime",
+      "value": 1.447275
+    },
+    {
+      "name": "ProcessTime",
+      "value": 3.15843
+    },
+    {
+      "name": "JSHeapUsedSize",
+      "value": 17775652
+    },
+    {
+      "name": "JSHeapTotalSize",
+      "value": 47796224
+    },
+    {
+      "name": "FirstMeaningfulPaint",
+      "value": 39091.363807
+    },
+    {
+      "name": "DomContentLoaded",
+      "value": 39091.053501
+    },
+    {
+      "name": "NavigationStart",
+      "value": 39090.950993
+    }
+  ],
+  "external": []
+}

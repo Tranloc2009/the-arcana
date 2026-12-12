@@ -1,0 +1,13 @@
+require('./base.cjs')('controls',async({p,c,click,root,snap,step,wait,db,ask})=>{
+await c.route('**/assets/worker-*.js',async r=>{await wait(1800);await r.continue()})
+await p.goto(root);await click('Cài đặt');await click(/Âm thanh đang tắt/);await click(/Âm thanh đang bật/);await p.getByText('Chế độ nhẹ').click();await click('Đóng')
+await p.getByLabel('Câu hỏi').fill('Tụi em nhắn nhau đều mà anh ấy ít chủ động, có nên tiến thêm?')
+await click('Bắt đầu trải bài');await click('Mối quan hệ');await click('Xào tay');await click('Chia 2 chồng');await click('Chia 3 chồng');await click('Cắt bài');await click('Trải ra bàn')
+for(let i=0;i<3;i++)await p.locator('.fan .hit:enabled').last().press('Enter')
+for(let i=0;i<3;i++)await click('Lật lá tiếp theo')
+let labels=()=>p.locator('main>.scene button').evaluateAll(els=>els.map(e=>e.ariaLabel))
+let before=await labels();await click('Xem luận giải');await snap('C1-cancel',80);await click(/Đang đọc bài/);await wait(2050);step('cancel',before,await labels(),await p.locator('main').getAttribute('class'));await click('Xem luận giải');await p.locator('.answer').waitFor();step('retry',await p.locator('.answer').innerText())
+await click('Trải bài');step('nav',await db())
+await click('Cài đặt');await p.locator('input[type=checkbox]').last().check();await click('Đóng');await click('Hôm nay');step('fresh-private',await p.locator('[role=status]').innerText())
+await click('Phiên riêng tư');await click('Đóng')
+},{serviceWorkers:'block'})
